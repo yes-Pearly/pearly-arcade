@@ -2,20 +2,20 @@
 
 **Jouer : https://yes-pearly.github.io/pearly-arcade/**
 
-32 jeux disponibles : 31 jeux locaux et Drive Mad intégré depuis le lien fourni, plus 4 courts-métrages libres diffusés depuis Internet Archive. Aucune publicité ajoutée par le portail.
+33 jeux disponibles : 31 jeux locaux, Drive Mad et Hill Climb Racing Lite intégrés depuis des hébergements externes, plus 4 courts-métrages libres diffusés depuis Internet Archive. Aucune publicité ajoutée par le portail.
 
 ## Catalogue et iPad
 
 - 24 jeux MIT de [mashukui/web-games](https://github.com/mashukui/web-games) : mini-golf, basket, Cross Road, Helix Drop, Fruit Slice, Star Defender, Bubble Shooter, Snake, Block Drop, Breakout, Paddle Duel, Ant Flap, Ant Jump, Water Sort, Gem Match, Air Hockey, bowling, tirs au but, Puissance 4, bataille navale, Sokoban, Sudoku, Mahjong Link et Nonogram.
 - Les 7 jeux déjà présents : Mario World 1-1 (amateur), Geometry Dash (fan), Captain Callisto, Hextris, Tower Building, 2048 et Dino.
-- 32 nouvelles captures réelles, cadrées sur l’action ou le plateau ; images plus grandes, description sous chaque titre et grille de 3 colonnes sur iPad paysage / 2 en portrait. Recherche, catégories et favoris locaux.
-- Détection du tactile, du clavier et de la taille disponible. Touches de déplacement de 92 px sur tablette, boutons d’action de 106 px, joystick avec diagonales et doigts indépendants. Les dispositions téléphone réservent une zone sous le jeu ou utilisent les côtés en paysage.
+- 33 captures réelles, cadrées sur l’action ou le plateau ; images plus grandes, description sous chaque titre et grille de 3 colonnes sur iPad paysage / 2 en portrait. Recherche, catégories et favoris locaux.
+- Détection du tactile, du clavier et de la taille disponible. Touches de déplacement de 92 px sur tablette, boutons d’action de 106 px, joystick à quatre directions exclusives et doigts indépendants. Les dispositions téléphone réservent une zone sous le jeu ou utilisent les côtés en paysage.
 - Aide → Commandes adaptées : disposition automatique ou manuelle et choix « Très grandes », mémorisés sur l’appareil. Les commandes natives de Drive Mad sont agrandies par la mise à l’échelle du lecteur distant.
 - Lecteur adapté aux écrans tactiles. Agrandir dispose d’un repli CSS pour iOS. Le moteur de Tower conserve son viewport lors d’une rotation.
 - Jeux existants intégrés avec les adaptations documentées dans CHANGES-THIRD-PARTY.md, sans réécriture de leurs règles.
 - Manifest pour l’ajout à l’écran d’accueil. Connexion nécessaire au chargement.
 
-L’ancienne adaptation étudiante de Subway Runner a été retirée. Les versions officielles de Subway Surfers et Hill Climb Racing ne sont pas incluses : aucune version permettant leur republication autonome sans publicité n’a été obtenue. Même limite pour Slope IO, Stickman Climb et Moto X3M. Drive Mad est une intégration distante distincte, décrite ci-dessous. Les adaptations Mario et Geometry Dash sont clairement signalées et ne sont pas les versions officielles.
+L’ancienne adaptation étudiante de Subway Runner a été retirée. La version officielle de Subway Surfers n’est pas incluse : aucune version permettant sa republication autonome sans publicité n’a été obtenue. Même limite pour Slope IO, Stickman Climb et Moto X3M. Drive Mad est une intégration distante distincte, décrite ci-dessous. Les adaptations Mario et Geometry Dash sont clairement signalées et ne sont pas les versions officielles.
 
 
 ## Expérience de jeu — 13 novembre 2026
@@ -35,11 +35,20 @@ Intégration de [la version fournie](https://ducky443747.github.io/games/DriveMa
 
 Drive Mad conserve son menu de pause et ses réglages audio. Le lecteur ne prétend pas contrôler un moteur situé sur une autre origine. Connexion à son hébergeur nécessaire ; sa disponibilité et son contenu restent sous le contrôle de cet hébergeur.
 
+### Commandes et Cross Road — 14 novembre 2026
+
+- Captain Callisto : le joystick choisit une seule direction avant/arrière/gauche/droite, avec une petite tolérance entre les axes pour éviter les changements involontaires. Le clavier conserve son fonctionnement.
+- Cross Road : bouton Avancer large, commandes nommées, tap sur le terrain pour avancer, glissement directionnel et maintien avec répétition après 320 ms. Le maintien est annulé à la pause, à la perte du pointeur et au changement de disposition.
+- Cross Road : animations distinctes pour choc routier (écrasement cartoon, rebond, rotation et étoiles) et eau (immersion, éclaboussures et ondes). Le résultat apparaît après l’animation ; la préférence de réduction des animations est respectée.
+- Hill Climb Racing Lite (Fingersoft) : version web chargée dans une iframe depuis https://gn-math.github.io/html/157-fix2.html. Pédales, pause, son et sauvegardes natifs. Aucun moteur/data recopié dans le dépôt, aucune attribution de licence MIT à ce jeu. Le lancement et un trajet ont été testés sans publicité affichée ; l’hébergeur externe peut changer son contenu.
+
 ### Vérifications
 
 Les 31 jeux locaux ont été lancés dans l’aperçu aux dimensions iPad (1024×768 et 768×1024), puis les cadrages problématiques ont été repris. Pause/reprise, commandes tactiles représentatives et le vrai Drive Mad sont vérifiés dans le navigateur. Ces contrôles ne remplacent pas un essai sur un iPad physique.
 
-`node tests/controls.cjs` vérifie les profils tablette/téléphone/clavier, les diagonales et le relâchement indépendant des doigts.
+`node tests/controls.cjs` vérifie les profils tablette/téléphone/clavier, les quatre directions exclusives et le relâchement indépendant des doigts.
+
+`node tests/cross-road.cjs` vérifie les deux animations de mort avant l’écran de résultat, la nouvelle partie, le tap pour avancer et l’arrêt du maintien à la pause.
 
 `node tests/runtime.cjs` vérifie la suspension et la reprise des horloges/temporisations, ainsi que le nombre de pas de la boucle réelle de Geometry Dash à 60 et 120 Hz.
 

@@ -43,3 +43,11 @@ Les nouveaux fichiers de portail et touch-controls.js sont sous licence MIT. Cha
 - Mario, Cross Road, Block Drop, Sokoban et Snake : grandes commandes tactiles et espace de jeu ajusté ; aucune modification des règles. Les boutons des jeux de réflexion sont également agrandis.
 - Drive Mad : mise à l’échelle de l’iframe pour agrandir ses commandes natives sur tactile ; aucune injection dans son moteur et aucun fichier copié.
 - 32 nouvelles captures de parties ou de plateaux, recadrage propre à chaque jeu, grille plus aérée et description visible sous les images.
+
+
+## Callisto, Cross Road et Hill Climb — 14 novembre 2026
+
+- Callisto : adaptateur de joystick limité à une direction cardinale à la fois, axe dominant avec tolérance de 18 % ; le moteur n’est pas changé. Le bouton visuel suit l’axe retenu.
+- Cross Road (mashukui, MIT) : ajout de l’état DYING et d’un rendu de mort cartoon, différent pour voiture/eau. Résultat différé de 1,05 s (0,4 s avec préférence de réduction des animations). Commandes tactiles nommées, grand bouton Avancer, tap pour avancer, glissement et maintien ; relâchement garanti à la pause ou annulation du pointeur. Collisions, cartes, vitesses et scores upstream conservés.
+- Hill Climb Racing Lite : iframe distante vers gn-math.github.io/html/157-fix2.html, version web de Fingersoft. Aucun fichier exécutable ou de données du jeu copié. Menus, commandes et sauvegardes natifs ; origine externe distincte de celle du portail, fenêtres et navigation de la page principale non autorisées. Capture réelle de la course.
+- Lecteur : textes et crédits des jeux externes pilotés par le catalogue, pour conserver les attributions de chaque auteur.

@@ -161,5 +161,22 @@
     "changes": "CHANGES-THIRD-PARTY.md",
     "screenshots": "32 captures réelles renouvelées, cadrage individuel",
     "controls": "Profils tactiles selon appareil et espace, joystick Callisto, commandes natives agrandies, réglages locaux"
+  },
+  "hill-climb-racing": {
+    "url": "https://gn-math.github.io/html/157-fix2.html",
+    "author": "Fingersoft",
+    "official_page": "https://fingersoft.com/games/hill-climb-racing/",
+    "integration": "iframe distante ; aucun runtime/data copié",
+    "license": "Jeu propriétaire ; aucune relicence par ce projet",
+    "retrieved": "2026-11-14",
+    "screenshot": "Capture réelle pendant une course"
+  },
+  "integration_v10": {
+    "date": "2026-11-14",
+    "local_games": 31,
+    "external_games": 2,
+    "changes": "CHANGES-THIRD-PARTY.md",
+    "controls": "Callisto quatre directions, Cross Road tap et grand bouton Avancer",
+    "cross_road": "Animations distinctes de collision et immersion avant le résultat"
   }
 }

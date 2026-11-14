@@ -13,7 +13,7 @@
   const dock=input==='touch'&&!compact?Math.max(stick+30,width<=480?action*2+48:action+36):0;
   return {device,input,size,compact,button,stick,action,dock,gap:device==='tablet'?12:8,width,height};
  }
- function directions(x,y,dead=.25){const r=Math.hypot(x,y);if(r<dead)return[];const out=[];if(Math.abs(x)>.34)out.push(x<0?'left':'right');if(Math.abs(y)>.34)out.push(y<0?'up':'down');return out;}
+ function directions(x,y,dead=.25,previous=null){if(Math.hypot(x,y)<dead)return[];const horizontal=Math.abs(x),vertical=Math.abs(y);let axis=horizontal>vertical?'x':'y';if(previous&&(previous==='left'||previous==='right')&&horizontal*1.18>=vertical)axis='x';if(previous&&(previous==='up'||previous==='down')&&vertical*1.18>=horizontal)axis='y';return[axis==='x'?(x<0?'left':'right'):(y<0?'up':'down')];}
  function keyState(emit){const pointers=new Map();let active=new Set();function update(){const next=new Set([...pointers.values()].flat());for(const key of active)if(!next.has(key))emit(key,'keyup');for(const key of next)if(!active.has(key))emit(key,'keydown');active=next}return{set(id,keys){pointers.set(id,keys);update()},release(id){pointers.delete(id);update()},clear(){pointers.clear();update()}}}
  let prefs={layout:'auto',size:'large'},profile=null,initialized=false;
  function read(){try{const p=JSON.parse(localStorage.getItem('pearly-controls')||'{}');return{layout:['auto','phone','tablet','keyboard'].includes(p.layout)?p.layout:'auto',size:p.size==='xl'?'xl':'large'}}catch(_){return{layout:'auto',size:'large'}}}
