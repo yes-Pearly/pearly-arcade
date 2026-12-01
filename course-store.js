@@ -1,4 +1,4 @@
-/* Private, device-local course packs. MIT. No network request contains a course. */
+/* Public course catalog plus optional device-local packs. MIT. */
 (() => {
  'use strict';
  const SUBJECTS=['physique-chimie','mathematiques','technologie'];
@@ -35,9 +35,19 @@
    if(!safePath(d.download)||!entries.has(d.download)||!/\.(pdf|png|jpe?g)$/i.test(d.download))throw Error('Fichier original manquant.');
   }
  }
+ async function openPublic(manifestUrl,baseLocation=location.href){
+  const address=new URL(manifestUrl,baseLocation),origin=new URL(baseLocation).origin;
+  if(address.origin!==origin)throw Error('Le catalogue doit être hébergé sur ce site.');
+  const response=await fetch(address.href,{cache:'no-cache',credentials:'omit'});if(!response.ok)throw Error('Les cours en ligne ne sont pas disponibles pour le moment.');
+  const manifest=await response.json(),entries=new Set();
+  for(const d of manifest.documents||[]){for(const p of d.pages||[])entries.add(p.file);entries.add(d.download);}
+  validate(manifest,entries);
+  return{manifest,public:true,url(name){if(!safePath(name)||!entries.has(name))throw Error('Fichier de cours introuvable.');return new URL(name.split('/').map(encodeURIComponent).join('/'),address).href;}};
+ }
+ async function getSelection(){const db=await database();try{return await new Promise((resolve,reject)=>{const t=db.transaction('local'),r=t.objectStore('local').get('selected');t.oncomplete=()=>resolve(r.result||null);t.onerror=t.onabort=()=>reject(t.error);});}finally{db.close();}}
  function database(){return new Promise((resolve,reject)=>{const r=indexedDB.open('pearly-private-courses',1);r.onupgradeneeded=()=>r.result.createObjectStore('local');r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(Error('Le stockage des cours n’est pas disponible dans ce navigateur.'));});}
  async function getSaved(){const db=await database();try{return await new Promise((resolve,reject)=>{const t=db.transaction('local'),s=t.objectStore('local'),p=s.get('pack'),c=s.get('selected');t.oncomplete=()=>resolve({file:p.result||null,selected:c.result||null});t.onerror=()=>reject(t.error);});}finally{db.close();}}
  async function savePack(file,selected){const db=await database();try{await new Promise((resolve,reject)=>{const t=db.transaction('local','readwrite');t.objectStore('local').put(file,'pack');t.objectStore('local').put(selected||null,'selected');t.oncomplete=resolve;t.onerror=t.onabort=()=>reject(t.error||Error('Import interrompu.'));});}finally{db.close();}}
  async function saveSelection(selected){const db=await database();try{await new Promise((resolve,reject)=>{const t=db.transaction('local','readwrite');t.objectStore('local').put(selected,'selected');t.oncomplete=resolve;t.onerror=t.onabort=()=>reject(t.error);});}finally{db.close();}}
- window.PearlyCourseFiles={openPack,validate,safePath,getSaved,savePack,saveSelection};
+ window.PearlyCourseFiles={openPublic,openPack,validate,safePath,getSelection,getSaved,savePack,saveSelection};
 })();

@@ -6,7 +6,7 @@ const arrow='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 9 7-9 7Z"
 const cards=document.getElementById('cards'),search=document.getElementById('search'),filterRow=document.getElementById('filters');
 let items=[],category='Tout',favorites=[];
 try{favorites=JSON.parse(localStorage.getItem('pearly-favorites')||'[]');if(!Array.isArray(favorites))favorites=[];}catch(_){}
-const linkFor=g=>isFilm?'watch.html?film='+g.id:'play.html?game='+g.id+'&v=11.1';
+const linkFor=g=>isFilm?'watch.html?film='+g.id:'play.html?game='+g.id+'&v=12';
 const photoFor=g=>isFilm?g.poster:g.thumb;
 function photo(g,large=false){const box=document.createElement('div');box.className='photo';if(!isFilm){box.dataset.framing=g.thumbFit||'contain';box.style.setProperty('--focal',g.thumbPosition||'50% 50%');}box.style.setProperty('--photo','url("'+photoFor(g)+'")');const img=new Image();img.src=photoFor(g);img.alt=(isFilm?'Image du film ':'Capture du jeu ')+g.title+(isFilm?'':' : '+g.desc);img.loading=large?'eager':'lazy';img.decoding='async';box.appendChild(img);return box;}
 function choose(value){category=value;for(const b of filterRow.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.textContent===value));render();}

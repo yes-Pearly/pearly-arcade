@@ -1,0 +1,6 @@
+
+# Documents and raster assets are binary, including ASCII-encoded PDFs.
+*.pdf binary
+*.webp binary
+*.jpg binary
+*.png binary

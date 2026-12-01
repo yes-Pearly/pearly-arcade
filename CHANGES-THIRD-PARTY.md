@@ -59,3 +59,8 @@ Les nouveaux fichiers de portail et touch-controls.js sont sous licence MIT. Cha
 - Les jeux locaux utilisent leur pause commune. Les iframes distantes sont retirées pendant la lecture du cours puis recréées au retour ; leurs menus et sauvegardes restent ceux de leurs auteurs.
 - La permission plein écran des iframes est désactivée pour conserver le bouton Cours ; le plein écran du lecteur reste disponible.
 - Les packs et pages de cours restent uniquement dans le stockage local du navigateur ; aucun contenu scolaire privé n’est ajouté au dépôt.
+
+
+## Cours directement accessibles — 1er décembre 2026
+
+À la demande explicite de l’utilisateur, les fichiers de consultation sont désormais partagés publiquement dans public-courses/. Les copies sont optimisées, leurs métadonnées privées et mentions d’établissement retirées ; la licence MIT du portail ne s’applique pas aux documents. Le lecteur charge le catalogue public en priorité et prépare la première page avant le jeu. Aucun changement de moteur de jeu.

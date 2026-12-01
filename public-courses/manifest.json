@@ -1,0 +1,2165 @@
+{
+  "format": "pearly-courses",
+  "version": 1,
+  "created": "2026-12-01",
+  "subjects": [
+    {
+      "id": "physique-chimie",
+      "title": "Physique-chimie",
+      "folders": []
+    },
+    {
+      "id": "mathematiques",
+      "title": "Mathématiques",
+      "folders": [
+        [
+          "Cours"
+        ]
+      ]
+    },
+    {
+      "id": "technologie",
+      "title": "Technologie",
+      "folders": [
+        [
+          "001. 3Sq2_Diagnostic et réparation d'un robot aspirateur défaillant"
+        ],
+        [
+          "001. 3Sq2_Diagnostic et réparation d'un robot aspirateur défaillant",
+          "Fiche de synthèse"
+        ],
+        [
+          "001. 3Sq2_Diagnostic et réparation d'un robot aspirateur défaillant",
+          "Ressources"
+        ],
+        [
+          "01. OST"
+        ],
+        [
+          "02. Exposés T1"
+        ],
+        [
+          "03. Programmation"
+        ],
+        [
+          "04. IA"
+        ],
+        [
+          "05. PIX"
+        ],
+        [
+          "06. Les Entreprises"
+        ],
+        [
+          "07. Sécurité Informatique"
+        ],
+        [
+          "09. Internet"
+        ]
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "id": "phys-df4eb32e50e7",
+      "subject": "physique-chimie",
+      "title": "Acide et base",
+      "folders": [],
+      "download": "documents/phys-df4eb32e50e7/source.pdf",
+      "downloadName": "Acide et base.pdf",
+      "pages": [
+        {
+          "file": "pages/phys-df4eb32e50e7-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-df4eb32e50e7-2.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-df4eb32e50e7-3.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-df4eb32e50e7-4.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-df4eb32e50e7-5.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-df4eb32e50e7-6.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-df4eb32e50e7-7.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-df4eb32e50e7-8.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-df4eb32e50e7-9.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-df4eb32e50e7-10.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-df4eb32e50e7-11.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-df4eb32e50e7-12.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-df4eb32e50e7-13.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "phys-fb95001f39d1",
+      "subject": "physique-chimie",
+      "title": "Atome et ions",
+      "folders": [],
+      "download": "documents/phys-fb95001f39d1/source.pdf",
+      "downloadName": "Atome et ions.pdf",
+      "pages": [
+        {
+          "file": "pages/phys-fb95001f39d1-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-fb95001f39d1-2.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-fb95001f39d1-3.webp",
+          "width": 1500,
+          "height": 1061
+        },
+        {
+          "file": "pages/phys-fb95001f39d1-4.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-fb95001f39d1-5.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-fb95001f39d1-6.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-fb95001f39d1-7.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-fb95001f39d1-8.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-fb95001f39d1-9.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-fb95001f39d1-10.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-fb95001f39d1-11.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-fb95001f39d1-12.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "phys-5ef8db97228a",
+      "subject": "physique-chimie",
+      "title": "Energie cinétique et potentielle",
+      "folders": [],
+      "download": "documents/phys-5ef8db97228a/source.pdf",
+      "downloadName": "Energie cinétique et potentielle.pdf",
+      "pages": [
+        {
+          "file": "pages/phys-5ef8db97228a-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-5ef8db97228a-2.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-5ef8db97228a-3.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-5ef8db97228a-4.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "phys-0a46ee483b84",
+      "subject": "physique-chimie",
+      "title": "Energie et puissance électrique",
+      "folders": [],
+      "download": "documents/phys-0a46ee483b84/source.pdf",
+      "downloadName": "Energie et puissance électrique.pdf",
+      "pages": [
+        {
+          "file": "pages/phys-0a46ee483b84-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-0a46ee483b84-2.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-0a46ee483b84-3.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-0a46ee483b84-4.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-0a46ee483b84-5.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-0a46ee483b84-6.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-0a46ee483b84-7.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-0a46ee483b84-8.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "phys-73d8bd151987",
+      "subject": "physique-chimie",
+      "title": "Energie nucléaire",
+      "folders": [],
+      "download": "documents/phys-73d8bd151987/source.pdf",
+      "downloadName": "Energie nucléaire.pdf",
+      "pages": [
+        {
+          "file": "pages/phys-73d8bd151987-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-73d8bd151987-2.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-73d8bd151987-3.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "phys-da08e978e03c",
+      "subject": "physique-chimie",
+      "title": "Forces et poids",
+      "folders": [],
+      "download": "documents/phys-da08e978e03c/source.pdf",
+      "downloadName": "Forces et poids.pdf",
+      "pages": [
+        {
+          "file": "pages/phys-da08e978e03c-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-da08e978e03c-2.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-da08e978e03c-3.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-da08e978e03c-4.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-da08e978e03c-5.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-da08e978e03c-6.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-da08e978e03c-7.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-da08e978e03c-8.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-da08e978e03c-9.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-da08e978e03c-10.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "phys-aaf70132812b",
+      "subject": "physique-chimie",
+      "title": "Le son",
+      "folders": [],
+      "download": "documents/phys-aaf70132812b/source.pdf",
+      "downloadName": "Le son.pdf",
+      "pages": [
+        {
+          "file": "pages/phys-aaf70132812b-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-aaf70132812b-2.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-aaf70132812b-3.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-aaf70132812b-4.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-aaf70132812b-5.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-aaf70132812b-6.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-aaf70132812b-7.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-aaf70132812b-8.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-aaf70132812b-9.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-aaf70132812b-10.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-aaf70132812b-11.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-aaf70132812b-12.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-aaf70132812b-13.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-aaf70132812b-14.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-aaf70132812b-15.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-aaf70132812b-16.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-aaf70132812b-17.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "phys-613634a6ff06",
+      "subject": "physique-chimie",
+      "title": "Mouvement et vitesse",
+      "folders": [],
+      "download": "documents/phys-613634a6ff06/source.pdf",
+      "downloadName": "Mouvement et vitesse.pdf",
+      "pages": [
+        {
+          "file": "pages/phys-613634a6ff06-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-613634a6ff06-2.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-613634a6ff06-3.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-613634a6ff06-4.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-613634a6ff06-5.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-613634a6ff06-6.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-613634a6ff06-7.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-613634a6ff06-8.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-613634a6ff06-9.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-613634a6ff06-10.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-613634a6ff06-11.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-613634a6ff06-12.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "phys-d6cce4449295",
+      "subject": "physique-chimie",
+      "title": "Pictogrammes de danger",
+      "folders": [],
+      "download": "documents/phys-d6cce4449295/source.pdf",
+      "downloadName": "Pictogrammes de danger.pdf",
+      "pages": [
+        {
+          "file": "pages/phys-d6cce4449295-1.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "phys-0500e9590929",
+      "subject": "physique-chimie",
+      "title": "Rayonnement et information",
+      "folders": [],
+      "download": "documents/phys-0500e9590929/source.pdf",
+      "downloadName": "Rayonnement et information.pdf",
+      "pages": [
+        {
+          "file": "pages/phys-0500e9590929-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-0500e9590929-2.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-0500e9590929-3.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-0500e9590929-4.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-0500e9590929-5.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-0500e9590929-6.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-0500e9590929-7.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-0500e9590929-8.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-0500e9590929-9.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-0500e9590929-10.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "phys-8795f881cf64",
+      "subject": "physique-chimie",
+      "title": "Reconnaissance ions",
+      "folders": [],
+      "download": "documents/phys-8795f881cf64/source.pdf",
+      "downloadName": "Reconnaissance ions.pdf",
+      "pages": [
+        {
+          "file": "pages/phys-8795f881cf64-1.webp",
+          "width": 1500,
+          "height": 1061
+        }
+      ]
+    },
+    {
+      "id": "phys-4d9495248e5c",
+      "subject": "physique-chimie",
+      "title": "Résistance electrique",
+      "folders": [],
+      "download": "documents/phys-4d9495248e5c/source.pdf",
+      "downloadName": "Résistance electrique.pdf",
+      "pages": [
+        {
+          "file": "pages/phys-4d9495248e5c-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-4d9495248e5c-2.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-4d9495248e5c-3.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-4d9495248e5c-4.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-4d9495248e5c-5.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-4d9495248e5c-6.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-4d9495248e5c-7.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-4d9495248e5c-8.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-4d9495248e5c-9.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "phys-d9d9be801a63",
+      "subject": "physique-chimie",
+      "title": "TD acide base",
+      "folders": [],
+      "download": "documents/phys-d9d9be801a63/source.pdf",
+      "downloadName": "TD acide base.pdf",
+      "pages": [
+        {
+          "file": "pages/phys-d9d9be801a63-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-d9d9be801a63-2.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "phys-341ac49ba999",
+      "subject": "physique-chimie",
+      "title": "TD énergie mécanique",
+      "folders": [],
+      "download": "documents/phys-341ac49ba999/source.pdf",
+      "downloadName": "TD énergie mécanique.pdf",
+      "pages": [
+        {
+          "file": "pages/phys-341ac49ba999-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-341ac49ba999-2.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-341ac49ba999-3.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "phys-3853fcbe2349",
+      "subject": "physique-chimie",
+      "title": "TD ions",
+      "folders": [],
+      "download": "documents/phys-3853fcbe2349/source.pdf",
+      "downloadName": "TD ions.pdf",
+      "pages": [
+        {
+          "file": "pages/phys-3853fcbe2349-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-3853fcbe2349-2.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/phys-3853fcbe2349-3.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "math-thales",
+      "subject": "mathematiques",
+      "title": "3 - Cours-Thales",
+      "folders": [
+        "Cours"
+      ],
+      "download": "documents/math-thales/source.pdf",
+      "downloadName": "3 - Cours-Thales.pdf",
+      "pages": [
+        {
+          "file": "pages/math-thales-1.webp",
+          "width": 1469,
+          "height": 1901
+        },
+        {
+          "file": "pages/math-thales-2.webp",
+          "width": 1469,
+          "height": 1901
+        },
+        {
+          "file": "pages/math-thales-3.webp",
+          "width": 1469,
+          "height": 1901
+        },
+        {
+          "file": "pages/math-thales-4.webp",
+          "width": 1469,
+          "height": 1901
+        },
+        {
+          "file": "pages/math-thales-5.webp",
+          "width": 1469,
+          "height": 1901
+        }
+      ]
+    },
+    {
+      "id": "tech-f3efdb495da2",
+      "subject": "technologie",
+      "title": "3Sq2-E1",
+      "folders": [
+        "001. 3Sq2_Diagnostic et réparation d'un robot aspirateur défaillant"
+      ],
+      "download": "documents/tech-f3efdb495da2/source.pdf",
+      "downloadName": "3Sq2-E1.pdf",
+      "pages": [
+        {
+          "file": "pages/tech-f3efdb495da2-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-f3efdb495da2-2.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "tech-7075357aab3b",
+      "subject": "technologie",
+      "title": "3Sq2-E2",
+      "folders": [
+        "001. 3Sq2_Diagnostic et réparation d'un robot aspirateur défaillant"
+      ],
+      "download": "documents/tech-7075357aab3b/source.pdf",
+      "downloadName": "3Sq2-E2.pdf",
+      "pages": [
+        {
+          "file": "pages/tech-7075357aab3b-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-7075357aab3b-2.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-7075357aab3b-3.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-7075357aab3b-4.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "tech-bd9a14f43d94",
+      "subject": "technologie",
+      "title": "3Sq2-E3",
+      "folders": [
+        "001. 3Sq2_Diagnostic et réparation d'un robot aspirateur défaillant"
+      ],
+      "download": "documents/tech-bd9a14f43d94/source.pdf",
+      "downloadName": "3Sq2-E3.pdf",
+      "pages": [
+        {
+          "file": "pages/tech-bd9a14f43d94-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-bd9a14f43d94-2.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-bd9a14f43d94-3.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-bd9a14f43d94-4.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-bd9a14f43d94-5.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "tech-b4301bf8f1d3",
+      "subject": "technologie",
+      "title": "3Sq2-E4",
+      "folders": [
+        "001. 3Sq2_Diagnostic et réparation d'un robot aspirateur défaillant"
+      ],
+      "download": "documents/tech-b4301bf8f1d3/source.pdf",
+      "downloadName": "3Sq2-E4.pdf",
+      "pages": [
+        {
+          "file": "pages/tech-b4301bf8f1d3-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-b4301bf8f1d3-2.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-b4301bf8f1d3-3.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-b4301bf8f1d3-4.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-b4301bf8f1d3-5.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "tech-34884762a9c2",
+      "subject": "technologie",
+      "title": "3Sq2-E5",
+      "folders": [
+        "001. 3Sq2_Diagnostic et réparation d'un robot aspirateur défaillant"
+      ],
+      "download": "documents/tech-34884762a9c2/source.pdf",
+      "downloadName": "3Sq2-E5.pdf",
+      "pages": [
+        {
+          "file": "pages/tech-34884762a9c2-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-34884762a9c2-2.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "tech-388b3e2e0c9f",
+      "subject": "technologie",
+      "title": "Fiche synthèse_Analyser la demande d'un objet technique",
+      "folders": [
+        "001. 3Sq2_Diagnostic et réparation d'un robot aspirateur défaillant",
+        "Fiche de synthèse"
+      ],
+      "download": "documents/tech-388b3e2e0c9f/source.pdf",
+      "downloadName": "Fiche synthèse_Analyser la demande d'un objet technique.pdf",
+      "pages": [
+        {
+          "file": "pages/tech-388b3e2e0c9f-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-388b3e2e0c9f-2.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "tech-e17eccd03de2",
+      "subject": "technologie",
+      "title": "Fiche synthèse_Détecter le dysfonctionnement d'un objet technique",
+      "folders": [
+        "001. 3Sq2_Diagnostic et réparation d'un robot aspirateur défaillant",
+        "Fiche de synthèse"
+      ],
+      "download": "documents/tech-e17eccd03de2/source.pdf",
+      "downloadName": "Fiche synthèse_Détecter le dysfonctionnement d'un objet technique.pdf",
+      "pages": [
+        {
+          "file": "pages/tech-e17eccd03de2-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-e17eccd03de2-2.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "tech-b41567f43353",
+      "subject": "technologie",
+      "title": "Fiche synthèse_Étude des données d'un OST-Flux et cartographie",
+      "folders": [
+        "001. 3Sq2_Diagnostic et réparation d'un robot aspirateur défaillant",
+        "Fiche de synthèse"
+      ],
+      "download": "documents/tech-b41567f43353/source.pdf",
+      "downloadName": "Fiche synthèse_Étude des données d'un OST-Flux et cartographie.pdf",
+      "pages": [
+        {
+          "file": "pages/tech-b41567f43353-1.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "tech-3c6f63144cc9",
+      "subject": "technologie",
+      "title": "Fiche synthèse_Étude du contexte d'un OST-Capteurs et signaux",
+      "folders": [
+        "001. 3Sq2_Diagnostic et réparation d'un robot aspirateur défaillant",
+        "Fiche de synthèse"
+      ],
+      "download": "documents/tech-3c6f63144cc9/source.pdf",
+      "downloadName": "Fiche synthèse_Étude du contexte d'un OST-Capteurs et signaux.pdf",
+      "pages": [
+        {
+          "file": "pages/tech-3c6f63144cc9-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-3c6f63144cc9-2.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "tech-6181026beb9b",
+      "subject": "technologie",
+      "title": "Fiche synthèse_Rapport SAV et éco-conception",
+      "folders": [
+        "001. 3Sq2_Diagnostic et réparation d'un robot aspirateur défaillant",
+        "Fiche de synthèse"
+      ],
+      "download": "documents/tech-6181026beb9b/source.pdf",
+      "downloadName": "Fiche synthèse_Rapport SAV et éco-conception.pdf",
+      "pages": [
+        {
+          "file": "pages/tech-6181026beb9b-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-6181026beb9b-2.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "tech-a30636b7e953",
+      "subject": "technologie",
+      "title": "Fiche synthèse_Réparer et améliorer un objet technique",
+      "folders": [
+        "001. 3Sq2_Diagnostic et réparation d'un robot aspirateur défaillant",
+        "Fiche de synthèse"
+      ],
+      "download": "documents/tech-a30636b7e953/source.pdf",
+      "downloadName": "Fiche synthèse_Réparer et améliorer un objet technique.pdf",
+      "pages": [
+        {
+          "file": "pages/tech-a30636b7e953-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-a30636b7e953-2.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "tech-429656d0d77b",
+      "subject": "technologie",
+      "title": "Catalogue_Capteurs_Signaux",
+      "folders": [
+        "001. 3Sq2_Diagnostic et réparation d'un robot aspirateur défaillant",
+        "Ressources"
+      ],
+      "download": "documents/tech-429656d0d77b/source.pdf",
+      "downloadName": "Catalogue_Capteurs_Signaux.pdf",
+      "pages": [
+        {
+          "file": "pages/tech-429656d0d77b-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-429656d0d77b-2.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-429656d0d77b-3.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-429656d0d77b-4.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "tech-74c50bd7835b",
+      "subject": "technologie",
+      "title": "Diagramme de contexte_Robot aspirateur",
+      "folders": [
+        "001. 3Sq2_Diagnostic et réparation d'un robot aspirateur défaillant",
+        "Ressources"
+      ],
+      "download": "documents/tech-74c50bd7835b/source.pdf",
+      "downloadName": "Diagramme de contexte_Robot aspirateur.pdf",
+      "pages": [
+        {
+          "file": "pages/tech-74c50bd7835b-1.webp",
+          "width": 1500,
+          "height": 1061
+        }
+      ]
+    },
+    {
+      "id": "tech-1c809efc97cc",
+      "subject": "technologie",
+      "title": "Diagramme des cas d'utilisation_Robot aspirateur",
+      "folders": [
+        "001. 3Sq2_Diagnostic et réparation d'un robot aspirateur défaillant",
+        "Ressources"
+      ],
+      "download": "documents/tech-1c809efc97cc/source.pdf",
+      "downloadName": "Diagramme des cas d'utilisation_Robot aspirateur.pdf",
+      "pages": [
+        {
+          "file": "pages/tech-1c809efc97cc-1.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "tech-b10bbe3e45c4",
+      "subject": "technologie",
+      "title": "Diagramme exigences_Robot aspirateur",
+      "folders": [
+        "001. 3Sq2_Diagnostic et réparation d'un robot aspirateur défaillant",
+        "Ressources"
+      ],
+      "download": "documents/tech-b10bbe3e45c4/source.pdf",
+      "downloadName": "Diagramme exigences_Robot aspirateur.pdf",
+      "pages": [
+        {
+          "file": "pages/tech-b10bbe3e45c4-1.webp",
+          "width": 1500,
+          "height": 1061
+        }
+      ]
+    },
+    {
+      "id": "tech-a14a92cbad4e",
+      "subject": "technologie",
+      "title": "Fonctionnement_du_robot_aspirateur",
+      "folders": [
+        "001. 3Sq2_Diagnostic et réparation d'un robot aspirateur défaillant",
+        "Ressources"
+      ],
+      "download": "documents/tech-a14a92cbad4e/source.jpg",
+      "downloadName": "Fonctionnement_du_robot_aspirateur.jpg",
+      "pages": [
+        {
+          "file": "pages/tech-a14a92cbad4e-1.webp",
+          "width": 1500,
+          "height": 2688
+        }
+      ]
+    },
+    {
+      "id": "tech-0e748ef98b32",
+      "subject": "technologie",
+      "title": "illustration_portail_lave linge",
+      "folders": [
+        "001. 3Sq2_Diagnostic et réparation d'un robot aspirateur défaillant",
+        "Ressources"
+      ],
+      "download": "documents/tech-0e748ef98b32/source.jpg",
+      "downloadName": "illustration_portail_lave linge.jpg",
+      "pages": [
+        {
+          "file": "pages/tech-0e748ef98b32-1.webp",
+          "width": 1500,
+          "height": 818
+        }
+      ]
+    },
+    {
+      "id": "tech-1c6e0ce6eb5a",
+      "subject": "technologie",
+      "title": "E-OST",
+      "folders": [
+        "01. OST"
+      ],
+      "download": "documents/tech-1c6e0ce6eb5a/source.pdf",
+      "downloadName": "E-OST.pdf",
+      "pages": [
+        {
+          "file": "pages/tech-1c6e0ce6eb5a-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-1c6e0ce6eb5a-2.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-1c6e0ce6eb5a-3.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-1c6e0ce6eb5a-4.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "tech-2a794a657a80",
+      "subject": "technologie",
+      "title": "ConsignesET1",
+      "folders": [
+        "02. Exposés T1"
+      ],
+      "download": "documents/tech-2a794a657a80/source.pdf",
+      "downloadName": "ConsignesET1.pdf",
+      "pages": [
+        {
+          "file": "pages/tech-2a794a657a80-1.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "tech-57fdb17c3d99",
+      "subject": "technologie",
+      "title": "3Sq2-E1",
+      "folders": [
+        "03. Programmation"
+      ],
+      "download": "documents/tech-57fdb17c3d99/source.pdf",
+      "downloadName": "3Sq2-E1.pdf",
+      "pages": [
+        {
+          "file": "pages/tech-57fdb17c3d99-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-57fdb17c3d99-2.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "tech-d585a9297f5b",
+      "subject": "technologie",
+      "title": "3Sq2-E2",
+      "folders": [
+        "03. Programmation"
+      ],
+      "download": "documents/tech-d585a9297f5b/source.pdf",
+      "downloadName": "3Sq2-E2.pdf",
+      "pages": [
+        {
+          "file": "pages/tech-d585a9297f5b-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-d585a9297f5b-2.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-d585a9297f5b-3.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-d585a9297f5b-4.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-d585a9297f5b-5.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "tech-df3746b4e155",
+      "subject": "technologie",
+      "title": "3Sq5-E3",
+      "folders": [
+        "03. Programmation"
+      ],
+      "download": "documents/tech-df3746b4e155/source.pdf",
+      "downloadName": "3Sq5-E3.pdf",
+      "pages": [
+        {
+          "file": "pages/tech-df3746b4e155-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-df3746b4e155-2.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "tech-14bdd6db5ac2",
+      "subject": "technologie",
+      "title": "Séance_Scratch_2026v2",
+      "folders": [
+        "03. Programmation"
+      ],
+      "download": "documents/tech-14bdd6db5ac2/source.pdf",
+      "downloadName": "Séance_Scratch_2026v2.pdf",
+      "pages": [
+        {
+          "file": "pages/tech-14bdd6db5ac2-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-14bdd6db5ac2-2.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-14bdd6db5ac2-3.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-14bdd6db5ac2-4.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "tech-a5fb3a7fb026",
+      "subject": "technologie",
+      "title": "C-PPT-IA",
+      "folders": [
+        "04. IA"
+      ],
+      "download": "documents/tech-a5fb3a7fb026/source.pdf",
+      "downloadName": "C-PPT-IA.pdf",
+      "pages": [
+        {
+          "file": "pages/tech-a5fb3a7fb026-1.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-2.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-3.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-4.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-5.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-6.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-7.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-8.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-9.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-10.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-11.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-12.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-13.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-14.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-15.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-16.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-17.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-18.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-19.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-20.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-21.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-22.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-23.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-24.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-25.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-26.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-27.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-28.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-29.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-30.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-31.webp",
+          "width": 1500,
+          "height": 844
+        },
+        {
+          "file": "pages/tech-a5fb3a7fb026-32.webp",
+          "width": 1500,
+          "height": 844
+        }
+      ]
+    },
+    {
+      "id": "tech-e96a6ec1826c",
+      "subject": "technologie",
+      "title": "1 Pix E",
+      "folders": [
+        "05. PIX"
+      ],
+      "download": "documents/tech-e96a6ec1826c/source.jpg",
+      "downloadName": "1 Pix E.jpg",
+      "pages": [
+        {
+          "file": "pages/tech-e96a6ec1826c-1.webp",
+          "width": 1500,
+          "height": 2064
+        }
+      ]
+    },
+    {
+      "id": "tech-b1bca8116d25",
+      "subject": "technologie",
+      "title": "2 Pix E",
+      "folders": [
+        "05. PIX"
+      ],
+      "download": "documents/tech-b1bca8116d25/source.jpg",
+      "downloadName": "2 Pix E.jpg",
+      "pages": [
+        {
+          "file": "pages/tech-b1bca8116d25-1.webp",
+          "width": 1500,
+          "height": 2064
+        }
+      ]
+    },
+    {
+      "id": "tech-d3031bc2fa4e",
+      "subject": "technologie",
+      "title": "3 Pix E",
+      "folders": [
+        "05. PIX"
+      ],
+      "download": "documents/tech-d3031bc2fa4e/source.jpg",
+      "downloadName": "3 Pix E.jpg",
+      "pages": [
+        {
+          "file": "pages/tech-d3031bc2fa4e-1.webp",
+          "width": 1500,
+          "height": 2064
+        }
+      ]
+    },
+    {
+      "id": "tech-d0ec4517fe6a",
+      "subject": "technologie",
+      "title": "4 Pix E",
+      "folders": [
+        "05. PIX"
+      ],
+      "download": "documents/tech-d0ec4517fe6a/source.jpg",
+      "downloadName": "4 Pix E.jpg",
+      "pages": [
+        {
+          "file": "pages/tech-d0ec4517fe6a-1.webp",
+          "width": 1500,
+          "height": 2064
+        }
+      ]
+    },
+    {
+      "id": "tech-fd791dc7810f",
+      "subject": "technologie",
+      "title": "5 Pix E",
+      "folders": [
+        "05. PIX"
+      ],
+      "download": "documents/tech-fd791dc7810f/source.jpg",
+      "downloadName": "5 Pix E.jpg",
+      "pages": [
+        {
+          "file": "pages/tech-fd791dc7810f-1.webp",
+          "width": 1500,
+          "height": 2064
+        }
+      ]
+    },
+    {
+      "id": "tech-f14715a6e74d",
+      "subject": "technologie",
+      "title": "6 Pix E",
+      "folders": [
+        "05. PIX"
+      ],
+      "download": "documents/tech-f14715a6e74d/source.jpg",
+      "downloadName": "6 Pix E.jpg",
+      "pages": [
+        {
+          "file": "pages/tech-f14715a6e74d-1.webp",
+          "width": 1500,
+          "height": 2064
+        }
+      ]
+    },
+    {
+      "id": "tech-86e7b8b05086",
+      "subject": "technologie",
+      "title": "7 Pix E",
+      "folders": [
+        "05. PIX"
+      ],
+      "download": "documents/tech-86e7b8b05086/source.jpg",
+      "downloadName": "7 Pix E.jpg",
+      "pages": [
+        {
+          "file": "pages/tech-86e7b8b05086-1.webp",
+          "width": 1500,
+          "height": 2064
+        }
+      ]
+    },
+    {
+      "id": "tech-9aa8b6444538",
+      "subject": "technologie",
+      "title": "8 Pix E",
+      "folders": [
+        "05. PIX"
+      ],
+      "download": "documents/tech-9aa8b6444538/source.jpg",
+      "downloadName": "8 Pix E.jpg",
+      "pages": [
+        {
+          "file": "pages/tech-9aa8b6444538-1.webp",
+          "width": 1500,
+          "height": 2064
+        }
+      ]
+    },
+    {
+      "id": "tech-bcc12f964b23",
+      "subject": "technologie",
+      "title": "9 Pix E",
+      "folders": [
+        "05. PIX"
+      ],
+      "download": "documents/tech-bcc12f964b23/source.jpg",
+      "downloadName": "9 Pix E.jpg",
+      "pages": [
+        {
+          "file": "pages/tech-bcc12f964b23-1.webp",
+          "width": 1500,
+          "height": 2064
+        }
+      ]
+    },
+    {
+      "id": "tech-6a4904a3b4cb",
+      "subject": "technologie",
+      "title": "90 Pix E",
+      "folders": [
+        "05. PIX"
+      ],
+      "download": "documents/tech-6a4904a3b4cb/source.jpg",
+      "downloadName": "90 Pix E.jpg",
+      "pages": [
+        {
+          "file": "pages/tech-6a4904a3b4cb-1.webp",
+          "width": 1500,
+          "height": 2064
+        }
+      ]
+    },
+    {
+      "id": "tech-655c6b1bb665",
+      "subject": "technologie",
+      "title": "91 Pix E",
+      "folders": [
+        "05. PIX"
+      ],
+      "download": "documents/tech-655c6b1bb665/source.jpg",
+      "downloadName": "91 Pix E.jpg",
+      "pages": [
+        {
+          "file": "pages/tech-655c6b1bb665-1.webp",
+          "width": 1500,
+          "height": 2064
+        }
+      ]
+    },
+    {
+      "id": "tech-727092bf55da",
+      "subject": "technologie",
+      "title": "92 Pix E",
+      "folders": [
+        "05. PIX"
+      ],
+      "download": "documents/tech-727092bf55da/source.jpg",
+      "downloadName": "92 Pix E.jpg",
+      "pages": [
+        {
+          "file": "pages/tech-727092bf55da-1.webp",
+          "width": 1500,
+          "height": 2064
+        }
+      ]
+    },
+    {
+      "id": "tech-465d8eefacbc",
+      "subject": "technologie",
+      "title": "93 Pix E",
+      "folders": [
+        "05. PIX"
+      ],
+      "download": "documents/tech-465d8eefacbc/source.jpg",
+      "downloadName": "93 Pix E.jpg",
+      "pages": [
+        {
+          "file": "pages/tech-465d8eefacbc-1.webp",
+          "width": 1500,
+          "height": 2064
+        }
+      ]
+    },
+    {
+      "id": "tech-82fa9b244995",
+      "subject": "technologie",
+      "title": "94 Pix E",
+      "folders": [
+        "05. PIX"
+      ],
+      "download": "documents/tech-82fa9b244995/source.jpg",
+      "downloadName": "94 Pix E.jpg",
+      "pages": [
+        {
+          "file": "pages/tech-82fa9b244995-1.webp",
+          "width": 1500,
+          "height": 2064
+        }
+      ]
+    },
+    {
+      "id": "tech-4db28050b235",
+      "subject": "technologie",
+      "title": "95 Pix E",
+      "folders": [
+        "05. PIX"
+      ],
+      "download": "documents/tech-4db28050b235/source.jpg",
+      "downloadName": "95 Pix E.jpg",
+      "pages": [
+        {
+          "file": "pages/tech-4db28050b235-1.webp",
+          "width": 1500,
+          "height": 2064
+        }
+      ]
+    },
+    {
+      "id": "tech-7c3d5c50d0c4",
+      "subject": "technologie",
+      "title": "96 Pix E",
+      "folders": [
+        "05. PIX"
+      ],
+      "download": "documents/tech-7c3d5c50d0c4/source.jpg",
+      "downloadName": "96 Pix E.jpg",
+      "pages": [
+        {
+          "file": "pages/tech-7c3d5c50d0c4-1.webp",
+          "width": 1500,
+          "height": 2064
+        }
+      ]
+    },
+    {
+      "id": "tech-39f10968f01e",
+      "subject": "technologie",
+      "title": "3Sq1-E3",
+      "folders": [
+        "06. Les Entreprises"
+      ],
+      "download": "documents/tech-39f10968f01e/source.pdf",
+      "downloadName": "3Sq1-E3.pdf",
+      "pages": [
+        {
+          "file": "pages/tech-39f10968f01e-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-39f10968f01e-2.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-39f10968f01e-3.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-39f10968f01e-4.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-39f10968f01e-5.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "tech-78d967301cbe",
+      "subject": "technologie",
+      "title": "C'est quoi une entreprise",
+      "folders": [
+        "06. Les Entreprises"
+      ],
+      "download": "documents/tech-78d967301cbe/source.pdf",
+      "downloadName": "C'est quoi une entreprise.pdf",
+      "pages": [
+        {
+          "file": "pages/tech-78d967301cbe-1.webp",
+          "width": 986,
+          "height": 1326
+        },
+        {
+          "file": "pages/tech-78d967301cbe-2.webp",
+          "width": 986,
+          "height": 1326
+        },
+        {
+          "file": "pages/tech-78d967301cbe-3.webp",
+          "width": 986,
+          "height": 1326
+        },
+        {
+          "file": "pages/tech-78d967301cbe-4.webp",
+          "width": 986,
+          "height": 1326
+        },
+        {
+          "file": "pages/tech-78d967301cbe-5.webp",
+          "width": 986,
+          "height": 1326
+        },
+        {
+          "file": "pages/tech-78d967301cbe-6.webp",
+          "width": 986,
+          "height": 1326
+        },
+        {
+          "file": "pages/tech-78d967301cbe-7.webp",
+          "width": 986,
+          "height": 1326
+        },
+        {
+          "file": "pages/tech-78d967301cbe-8.webp",
+          "width": 986,
+          "height": 1326
+        },
+        {
+          "file": "pages/tech-78d967301cbe-9.webp",
+          "width": 986,
+          "height": 1326
+        },
+        {
+          "file": "pages/tech-78d967301cbe-10.webp",
+          "width": 986,
+          "height": 1326
+        },
+        {
+          "file": "pages/tech-78d967301cbe-11.webp",
+          "width": 986,
+          "height": 1326
+        },
+        {
+          "file": "pages/tech-78d967301cbe-12.webp",
+          "width": 986,
+          "height": 1326
+        },
+        {
+          "file": "pages/tech-78d967301cbe-13.webp",
+          "width": 986,
+          "height": 1326
+        },
+        {
+          "file": "pages/tech-78d967301cbe-14.webp",
+          "width": 986,
+          "height": 1326
+        },
+        {
+          "file": "pages/tech-78d967301cbe-15.webp",
+          "width": 986,
+          "height": 1326
+        },
+        {
+          "file": "pages/tech-78d967301cbe-16.webp",
+          "width": 986,
+          "height": 1326
+        },
+        {
+          "file": "pages/tech-78d967301cbe-17.webp",
+          "width": 986,
+          "height": 1326
+        },
+        {
+          "file": "pages/tech-78d967301cbe-18.webp",
+          "width": 986,
+          "height": 1326
+        },
+        {
+          "file": "pages/tech-78d967301cbe-19.webp",
+          "width": 986,
+          "height": 1326
+        },
+        {
+          "file": "pages/tech-78d967301cbe-20.webp",
+          "width": 986,
+          "height": 1326
+        },
+        {
+          "file": "pages/tech-78d967301cbe-21.webp",
+          "width": 986,
+          "height": 1326
+        },
+        {
+          "file": "pages/tech-78d967301cbe-22.webp",
+          "width": 986,
+          "height": 1326
+        },
+        {
+          "file": "pages/tech-78d967301cbe-23.webp",
+          "width": 986,
+          "height": 1326
+        },
+        {
+          "file": "pages/tech-78d967301cbe-24.webp",
+          "width": 986,
+          "height": 1326
+        },
+        {
+          "file": "pages/tech-78d967301cbe-25.webp",
+          "width": 986,
+          "height": 1326
+        },
+        {
+          "file": "pages/tech-78d967301cbe-26.webp",
+          "width": 986,
+          "height": 1326
+        },
+        {
+          "file": "pages/tech-78d967301cbe-27.webp",
+          "width": 986,
+          "height": 1326
+        },
+        {
+          "file": "pages/tech-78d967301cbe-28.webp",
+          "width": 986,
+          "height": 1326
+        }
+      ]
+    },
+    {
+      "id": "tech-ec8345762eb5",
+      "subject": "technologie",
+      "title": "3Sq4-E1",
+      "folders": [
+        "07. Sécurité Informatique"
+      ],
+      "download": "documents/tech-ec8345762eb5/source.pdf",
+      "downloadName": "3Sq4-E1.pdf",
+      "pages": [
+        {
+          "file": "pages/tech-ec8345762eb5-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-ec8345762eb5-2.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-ec8345762eb5-3.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "tech-d58937e3b78a",
+      "subject": "technologie",
+      "title": "3Sq4-E2",
+      "folders": [
+        "07. Sécurité Informatique"
+      ],
+      "download": "documents/tech-d58937e3b78a/source.pdf",
+      "downloadName": "3Sq4-E2.pdf",
+      "pages": [
+        {
+          "file": "pages/tech-d58937e3b78a-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-d58937e3b78a-2.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-d58937e3b78a-3.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-d58937e3b78a-4.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "tech-b8851ff06894",
+      "subject": "technologie",
+      "title": "3Sq4-E3",
+      "folders": [
+        "07. Sécurité Informatique"
+      ],
+      "download": "documents/tech-b8851ff06894/source.pdf",
+      "downloadName": "3Sq4-E3.pdf",
+      "pages": [
+        {
+          "file": "pages/tech-b8851ff06894-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-b8851ff06894-2.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-b8851ff06894-3.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-b8851ff06894-4.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-b8851ff06894-5.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "tech-29a91bc1d765",
+      "subject": "technologie",
+      "title": "3Sq4-E4",
+      "folders": [
+        "07. Sécurité Informatique"
+      ],
+      "download": "documents/tech-29a91bc1d765/source.pdf",
+      "downloadName": "3Sq4-E4.pdf",
+      "pages": [
+        {
+          "file": "pages/tech-29a91bc1d765-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-29a91bc1d765-2.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "tech-f417bf2d9c54",
+      "subject": "technologie",
+      "title": "3Sq4-Ev1",
+      "folders": [
+        "07. Sécurité Informatique"
+      ],
+      "download": "documents/tech-f417bf2d9c54/source.pdf",
+      "downloadName": "3Sq4-Ev1.pdf",
+      "pages": [
+        {
+          "file": "pages/tech-f417bf2d9c54-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-f417bf2d9c54-2.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-f417bf2d9c54-3.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-f417bf2d9c54-4.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    },
+    {
+      "id": "tech-b34a979a0ad6",
+      "subject": "technologie",
+      "title": "3Sq4-Fiche ressource",
+      "folders": [
+        "07. Sécurité Informatique"
+      ],
+      "download": "documents/tech-b34a979a0ad6/source.pdf",
+      "downloadName": "3Sq4-Fiche ressource.pdf",
+      "pages": [
+        {
+          "file": "pages/tech-b34a979a0ad6-1.webp",
+          "width": 1429,
+          "height": 2021
+        },
+        {
+          "file": "pages/tech-b34a979a0ad6-2.webp",
+          "width": 1429,
+          "height": 2021
+        }
+      ]
+    }
+  ],
+  "publication": "Documents consultables publiquement ; copies optimisées, métadonnées privées et mentions d’établissement retirées."
+}
