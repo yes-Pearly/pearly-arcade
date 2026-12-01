@@ -51,3 +51,11 @@ Les nouveaux fichiers de portail et touch-controls.js sont sous licence MIT. Cha
 - Cross Road (mashukui, MIT) : ajout de l’état DYING et d’un rendu de mort cartoon, différent pour voiture/eau. Résultat différé de 1,05 s (0,4 s avec préférence de réduction des animations). Commandes tactiles nommées, grand bouton Avancer, tap pour avancer, glissement et maintien ; relâchement garanti à la pause ou annulation du pointeur. Collisions, cartes, vitesses et scores upstream conservés.
 - Hill Climb Racing Lite : iframe distante vers gn-math.github.io/html/157-fix2.html, version web de Fingersoft. Aucun fichier exécutable ou de données du jeu copié. Menus, commandes et sauvegardes natifs ; origine externe distincte de celle du portail, fenêtres et navigation de la page principale non autorisées. Capture réelle de la course.
 - Lecteur : textes et crédits des jeux externes pilotés par le catalogue, pour conserver les attributions de chaque auteur.
+
+
+## Accès aux cours — 1er décembre 2026
+
+- Ajout des modules MIT course-store.js, courses.js et courses.css au portail. Aucun moteur de jeu modifié pour cette fonction.
+- Les jeux locaux utilisent leur pause commune. Les iframes distantes sont retirées pendant la lecture du cours puis recréées au retour ; leurs menus et sauvegardes restent ceux de leurs auteurs.
+- La permission plein écran des iframes est désactivée pour conserver le bouton Cours ; le plein écran du lecteur reste disponible.
+- Les packs et pages de cours restent uniquement dans le stockage local du navigateur ; aucun contenu scolaire privé n’est ajouté au dépôt.

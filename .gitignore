@@ -1,0 +1,6 @@
+
+# Course documents and private device packs must never be published.
+*.pearly-cours
+courses-private/
+.course-pack/
+mes-cours.zip

@@ -52,6 +52,19 @@ Les 31 jeux locaux ont été lancés dans l’aperçu aux dimensions iPad (1024�
 
 `node tests/runtime.cjs` vérifie la suspension et la reprise des horloges/temporisations, ainsi que le nombre de pas de la boucle réelle de Geometry Dash à 60 et 120 Hz.
 
+## Bouton Cours — 1er décembre 2026
+
+- Bouton visible dans le lecteur, y compris via « Agrandir ». Il ouvre le document choisi dans une vue plein écran, avec pages, zoom et lien vers le fichier.
+- Avant une première partie sans cours choisi, le lecteur propose de choisir le document ou de jouer sans cours. Le choix reste mémorisé sur cet appareil.
+- Trois matières carrées : physique-chimie, mathématiques et technologie. Le pack local définit leur ordre et celui des dossiers et documents ; le lecteur les conserve.
+- Importer une fois le pack privé `.zip` ou `.pearly-cours` sur chaque appareil depuis Cours → Importer mes cours. Ce pack contient les pages déjà préparées et les documents à ouvrir. Le pack et le choix sont conservés dans IndexedDB, sans envoi à un serveur. Un navigateur privé ou l’effacement des données du site peut supprimer cet import.
+- La première page du document choisi est décodée avant le lancement. Le bouton affiche ensuite la vue déjà préparée sans requête réseau. Les pages suivantes se chargent localement au fil de la lecture.
+- Les jeux locaux sont réellement mis en pause. Les jeux externes sont arrêtés pour interrompre aussi leur son, puis relancés au retour ; les sauvegardes dépendent du jeu. L’écran de lancement indique ce comportement.
+- Le plein écran natif des iframes est désactivé pour garder le bouton accessible ; utiliser le bouton Agrandir du portail.
+- Aucun cours, nom de fichier privé, compte ÉcoleDirecte ou identifiant scolaire n’est publié dans ce dépôt. Les cours privés doivent rester hors du dépôt public ; les packs sont exclus par `.gitignore`.
+
+Vérification : `node tests/courses.cjs` couvre la lecture des packs et le rejet des archives invalides. Les parcours d’import, de choix avant la partie, de lecture, de retour en pause et de mémorisation sont vérifiés dans le navigateur.
+
 ## Cinéma
 
 Big Buck Bunny (10 min), Sintel (15 min), Elephants Dream (11 min) et Tears of Steel (12 min). Films intégraux avec génériques, lecture native en ligne, sans publicité ajoutée. Les langues sont indiquées dans le catalogue. Les vidéos restent hébergées par Internet Archive et peuvent être indisponibles si ce service ne répond pas ou est inaccessible sur le réseau utilisé. Un lien vers la copie autorisée est proposé en cas d’échec.

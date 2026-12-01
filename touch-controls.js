@@ -1,6 +1,6 @@
 /* Pearly Arcade: large controls, pointer capture and independent fingers. MIT. */
 (() => {const source=document.currentScript;
-function run(){PearlyInput.init();if(!document.querySelector('link[href*="touch-controls.css"]')){const link=document.createElement('link');link.rel='stylesheet';link.href=new URL('touch-controls.css?v=10',source.src).href;document.head.appendChild(link)}
+function run(){PearlyInput.init();if(!document.querySelector('link[href*="touch-controls.css"]')){const link=document.createElement('link');link.rel='stylesheet';link.href=new URL('touch-controls.css?v=11',source.src).href;document.head.appendChild(link)}
 
  const layout=source.dataset.layout,bindings={left:['ArrowLeft','ArrowLeft',37],right:['ArrowRight','ArrowRight',39],up:['ArrowUp','ArrowUp',38],down:['ArrowDown','ArrowDown',40],jump:[' ','Space',32],jet:['Shift','ShiftLeft',16],start:['Enter','Enter',13],pause:['Escape','Escape',27]};
  const pad=document.createElement('div');pad.className='pearly-pad';pad.setAttribute('aria-label','Commandes tactiles');
@@ -17,5 +17,5 @@ function run(){PearlyInput.init();if(!document.querySelector('link[href*="touch-
  for(const type of ['blur','pearly:release-controls','pearly:controls-change'])window.addEventListener(type,()=>{reset();stickPointer=null;stickDirection=null});document.addEventListener('visibilitychange',()=>{if(document.hidden)reset()});
 
 }
-if(window.PearlyInput)run();else{const helper=document.createElement('script');helper.src=new URL('input-profile.js?v=10',source.src).href;helper.onload=run;document.head.appendChild(helper)}
+if(window.PearlyInput)run();else{const helper=document.createElement('script');helper.src=new URL('input-profile.js?v=11',source.src).href;helper.onload=run;document.head.appendChild(helper)}
 })();
