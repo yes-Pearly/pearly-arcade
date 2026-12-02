@@ -52,16 +52,16 @@ Les 31 jeux locaux ont été lancés dans l’aperçu aux dimensions iPad (1024�
 
 `node tests/runtime.cjs` vérifie la suspension et la reprise des horloges/temporisations, ainsi que le nombre de pas de la boucle réelle de Geometry Dash à 60 et 120 Hz.
 
-## Bouton Cours — accès public
+## Fichiers des matières et bouton Cours
 
-- Les trois matières et les supports sont disponibles directement sur le site, sans connexion ni importation. Le catalogue et les fichiers de consultation se trouvent dans `public-courses/`.
-- Les dossiers gardent l’ordre du catalogue. Le document choisi est mémorisé sur l’appareil ; aucune pièce jointe scolaire ni identifiant de compte n’est envoyé par le navigateur.
-- Le choix d’un cours est proposé avant une partie lorsqu’aucun document n’est prédéfini. La première page est téléchargée et décodée avant le lancement pour que le bouton Cours affiche immédiatement la vue préparée. Les pages suivantes se chargent à la demande ; les PDF et images sont également accessibles via Ouvrir le fichier.
-- Les jeux locaux sont réellement mis en pause. Les jeux externes sont arrêtés pendant le cours puis relancés au retour. Le bouton Agrandir du portail conserve l’accès à Cours.
-- Les supports de consultation sont des copies optimisées : métadonnées inutiles retirées et mentions d’établissement supprimées. Les contenus pédagogiques, formules et schémas sont conservés. Le code du lecteur est MIT ; cette licence ne s’applique pas aux documents de cours.
-- Les anciens packs locaux restent utilisables comme solution de repli, mais ne sont plus nécessaires pour consulter les cours publiés.
+- 173 fichiers des trois espaces de travail : 16 en physique-chimie, 11 en mathématiques et 146 en technologie. Le catalogue et les fichiers publics sont dans `public-courses/`, sans compte ni importation.
+- Au catalogue, Cours ouvre une fenêtre de fichiers : les trois matières sont des dossiers, puis chaque dossier s’ouvre dans la même fenêtre. Chemin de navigation, retour au parent, recherche et vues en icônes ou en liste. Les noms et l’ordre des dossiers sont conservés, y compris les niveaux et le projet robotique en technologie.
+- Les 512 pages de documents et d’images ont des aperçus réels. Les 18 vidéos sont proposées en MP4 H.264/AAC avec lecture intégrée sur iPad ; le petit fichier AVI conserve aussi son original. Les 8 projets mBlock sont téléchargeables, les 2 liens web ouvrables à la demande et les 2 activités HTML fonctionnent dans un cadre isolé. Les fichiers Word et PowerPoint conservent une source téléchargeable et une copie PDF de lecture.
+- Sans fichier prédéfini, le choix est proposé avant une partie. La première page ou l’affiche de la vidéo est décodée avant le jeu. Le choix reste mémorisé par appareil ; le bouton Cours affiche le fichier préparé et met le jeu local en pause. Les jeux externes sont arrêtés pendant la lecture et relancés au retour.
+- Aucun identifiant de connexion ÉcoleDirecte n’est inclus. Les codes d’accès présents dans la capture des campagnes PIX sont masqués dans la copie publique. La licence MIT du portail ne s’applique pas aux documents et ressources pédagogiques.
+- Les anciens packs locaux restent pris en charge comme solution de repli.
 
-Vérification : `node tests/courses.cjs` couvre le catalogue public, les chemins de fichiers, la lecture des packs et les archives invalides. Les parcours sans import, le choix avant la partie et la lecture préchargée sont vérifiés dans le navigateur.
+Vérification : `node tests/courses.cjs` couvre les packs et le catalogue ; `node tests/course-files.cjs` vérifie les 173 fichiers, les formats, les chemins et les liens. Navigation, choix avant le jeu, vidéos, activité interactive et adaptation iPad/téléphone vérifiés dans le navigateur.
 
 ## Cinéma
 

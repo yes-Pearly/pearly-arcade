@@ -64,3 +64,10 @@ Les nouveaux fichiers de portail et touch-controls.js sont sous licence MIT. Cha
 ## Cours directement accessibles — 1er décembre 2026
 
 À la demande explicite de l’utilisateur, les fichiers de consultation sont désormais partagés publiquement dans public-courses/. Les copies sont optimisées, leurs métadonnées privées et mentions d’établissement retirées ; la licence MIT du portail ne s’applique pas aux documents. Le lecteur charge le catalogue public en priorité et prépare la première page avant le jeu. Aucun changement de moteur de jeu.
+
+## Explorateur et ressources complètes — 2 décembre 2026
+
+- Fenêtre de fichiers par matière, dossiers, navigation par chemin, recherche, icônes et liste. Les contrôles et les aperçus sont adaptés aux écrans tactiles.
+- 173 fichiers : exercices, évaluations, corrigés, documents, vidéos, projets mBlock, liens et activités HTML des trois espaces. Les Word/PowerPoint sont téléchargeables avec copie PDF ; les vidéos sont converties pour Safari iPad, sans réécriture des contenus.
+- Les deux activités HTML conservent leurs interactions : typographies distantes retirées, politique réseau restrictive et cadre isolé. Codes de campagnes masqués dans la capture PIX publique.
+- Aucun moteur de jeu modifié. Le fichier choisi reste préparé pour le bouton Cours pendant la partie.

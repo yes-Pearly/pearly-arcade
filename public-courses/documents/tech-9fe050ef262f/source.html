@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Schématise l'IHM du SAC</title>
+
+
+<style>
+  :root{
+    --cream:#FAF6EC;
+    --paper:#FFFFFF;
+    --ink:#10243F;
+    --ink-soft:#3C5471;
+    --blueprint:#163A5C;
+    --blueprint-line:rgba(250,246,236,0.38);
+    --terracotta:#B5471B;
+    --terracotta-soft:#F4E3DA;
+    --green:#2E7D32;
+    --green-soft:#E9F5EA;
+    --red:#B3261E;
+    --red-soft:#FBEAE9;
+    --amber:#9A6B00;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:
+      linear-gradient(var(--cream),var(--cream));
+    background-color:var(--cream);
+    color:var(--ink);
+    font-family:'Archivo',Arial,sans-serif;
+    padding:28px 18px 60px;
+    min-height:100vh;
+  }
+  .page{ max-width:920px; margin:0 auto; }
+
+  /* ---------- header ---------- */
+  .eyebrow{
+    font-family:'Space Mono',monospace;
+    font-size:12px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--terracotta);
+    font-weight:700;
+    margin-bottom:6px;
+  }
+  h1{
+    font-size:clamp(24px,4vw,32px);
+    line-height:1.15;
+    margin:0 0 10px;
+    font-weight:800;
+    letter-spacing:-0.01em;
+  }
+  .intro{
+    font-size:15px;
+    line-height:1.55;
+    color:var(--ink-soft);
+    max-width:62ch;
+    margin:0 0 4px;
+  }
+  .rules{
+    font-family:'Space Mono',monospace;
+    font-size:12.5px;
+    color:var(--ink-soft);
+    background:var(--paper);
+    border:1px dashed #C7B9A6;
+    border-radius:10px;
+    padding:12px 14px;
+    margin:18px 0 26px;
+    line-height:1.6;
+  }
+  .rules b{color:var(--ink);}
+
+  /* ---------- workspace ---------- */
+  .workspace{
+    display:grid;
+    grid-template-columns:230px 1fr;
+    gap:22px;
+    align-items:start;
+  }
+  @media (max-width:680px){
+    .workspace{ grid-template-columns:1fr; }
+  }
+
+  .tray{
+    background:var(--paper);
+    border:1px solid #E4DACB;
+    border-radius:14px;
+    padding:16px;
+  }
+  .tray h2, .panel-card h3, .internal-card h3{
+    font-family:'Space Mono',monospace;
+    font-size:11.5px;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+    margin:0 0 12px;
+    font-weight:700;
+  }
+  .chips{ display:flex; flex-direction:column; gap:9px; }
+
+  .chip{
+    font-family:'Archivo',Arial,sans-serif;
+    font-size:13.5px;
+    font-weight:600;
+    text-align:left;
+    color:var(--ink);
+    background:var(--terracotta-soft);
+    border:1.5px solid var(--terracotta);
+    border-radius:8px;
+    padding:9px 10px;
+    cursor:pointer;
+    transition:transform .12s ease, box-shadow .12s ease, opacity .15s ease;
+  }
+  .chip:hover{ transform:translateY(-1px); box-shadow:0 3px 0 rgba(181,71,27,.18); }
+  .chip:focus-visible{ outline:3px solid var(--terracotta); outline-offset:2px; }
+  .chip.selected{
+    background:var(--terracotta);
+    color:#fff;
+    box-shadow:0 3px 0 rgba(181,71,27,.35);
+    transform:translateY(-1px);
+  }
+  .chip.placed{ display:none; }
+  .tray-empty{
+    font-family:'Space Mono',monospace;
+    font-size:12px;
+    color:#9C9485;
+    padding:8px 2px;
+  }
+
+  /* ---------- diagram side ---------- */
+  .diagram{ display:flex; flex-direction:column; gap:18px; }
+
+  .panel-card{
+    background:var(--blueprint);
+    border-radius:14px;
+    padding:18px 18px 22px;
+    position:relative;
+    overflow:hidden;
+  }
+  .panel-card::before{
+    content:"";
+    position:absolute; inset:0;
+    background-image:
+      linear-gradient(var(--blueprint-line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--blueprint-line) 1px, transparent 1px);
+    background-size:18px 18px;
+    opacity:.16;
+    pointer-events:none;
+  }
+  .panel-card h3{ color:#CFE0EF; position:relative; }
+  .panel-card .subnote{
+    font-family:'Space Mono',monospace;
+    font-size:11px;
+    color:#9FB7CE;
+    position:relative;
+    margin:-8px 0 14px;
+  }
+
+  .panel{
+    position:relative;
+    border:2px dashed #DCE7F1;
+    border-radius:10px;
+    padding:18px 16px;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+  }
+
+  .slot{
+    font-family:'Space Mono',monospace;
+    background:rgba(250,246,236,0.06);
+    border:1.5px dashed #7E9DBA;
+    border-radius:8px;
+    min-height:54px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    cursor:pointer;
+    padding:8px 10px;
+    transition:border-color .15s ease, background .15s ease, transform .1s ease;
+    position:relative;
+  }
+  .slot:hover{ background:rgba(250,246,236,0.12); }
+  .slot:focus-visible{ outline:3px solid #CFE0EF; outline-offset:2px; }
+  .slot-hint{
+    color:#7E9DBA;
+    font-size:11.5px;
+    letter-spacing:.05em;
+    text-transform:uppercase;
+  }
+  .slot .chip-in-slot{
+    background:#fff;
+    border:1.5px solid var(--terracotta);
+    color:var(--ink);
+    border-radius:7px;
+    padding:7px 10px;
+    font-family:'Archivo',Arial,sans-serif;
+    font-size:13px;
+    font-weight:600;
+    cursor:pointer;
+  }
+  .slot.correct{ border-color:var(--green); background:rgba(46,125,50,.18); }
+  .slot.correct .chip-in-slot{ border-color:var(--green); }
+  .slot.incorrect{ border-color:var(--red); background:rgba(179,38,30,.18); animation:shake .3s; }
+  .slot.incorrect .chip-in-slot{ border-color:var(--red); }
+  .slot.empty-flag{ border-color:#E8A33D; }
+
+  @keyframes shake{
+    0%,100%{ transform:translateX(0); }
+    25%{ transform:translateX(-4px); }
+    75%{ transform:translateX(4px); }
+  }
+
+  .internal-card{
+    background:var(--paper);
+    border:1px solid #E4DACB;
+    border-radius:14px;
+    padding:16px 18px 18px;
+  }
+  .internal-row{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:10px;
+  }
+  .internal-row .slot{
+    background:var(--cream);
+    border:1.5px dashed #C7B9A6;
+    min-height:50px;
+  }
+  .internal-row .slot:hover{ background:#F2ECDD; }
+  .internal-row .slot .slot-hint{ color:#9C9485; }
+  .internal-row .slot.correct{ border-color:var(--green); background:var(--green-soft); }
+  .internal-row .slot.incorrect{ border-color:var(--red); background:var(--red-soft); }
+
+  /* ---------- controls ---------- */
+  .controls{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    flex-wrap:wrap;
+    margin-top:22px;
+  }
+  button.action{
+    font-family:'Archivo',Arial,sans-serif;
+    font-weight:700;
+    font-size:14px;
+    border-radius:9px;
+    padding:11px 18px;
+    cursor:pointer;
+    border:1.5px solid transparent;
+    transition:transform .12s ease, opacity .15s ease;
+  }
+  button.action:hover{ transform:translateY(-1px); }
+  button.action:focus-visible{ outline:3px solid var(--ink); outline-offset:2px; }
+  #checkBtn{ background:var(--ink); color:#fff; }
+  #resetBtn{ background:transparent; color:var(--ink-soft); border-color:#CBBFA9; }
+  .score{
+    font-family:'Space Mono',monospace;
+    font-size:13.5px;
+    color:var(--ink-soft);
+    margin-left:auto;
+  }
+  .score b{ color:var(--ink); }
+
+  /* ---------- feedback ---------- */
+  .feedback{
+    margin-top:18px;
+    background:var(--paper);
+    border-left:4px solid var(--ink);
+    border-radius:0 10px 10px 0;
+    padding:16px 18px;
+    font-size:14px;
+    line-height:1.6;
+  }
+  .feedback.all-correct{ border-left-color:var(--green); }
+  .feedback h4{
+    margin:0 0 8px;
+    font-family:'Space Mono',monospace;
+    font-size:12px;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+  }
+  .feedback ul{ margin:10px 0 0; padding-left:20px; }
+  .feedback li{ margin-bottom:4px; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="eyebrow">Système d'Alerte Canicule</div>
+
+  <div class="rules">
+    <b>Comment faire :</b> clique sur un composant dans la liste pour le sélectionner, puis clique sur l'emplacement où tu veux le poser. Pour retirer un composant déjà placé, clique simplement dessus.
+  </div>
+
+  <div class="workspace">
+    <section class="tray" aria-label="Composants à placer">
+      <h2>Composants à placer</h2>
+      <div class="chips" id="trayChips"></div>
+      <div class="tray-empty" id="trayEmptyMsg" hidden>Tous les composants ont été placés.</div>
+    </section>
+
+    <section class="diagram">
+      <div class="panel-card">
+        <h3>Façade du boîtier — IHM</h3>
+        <div class="subnote">// ce que l'utilisateur voit, entend ou actionne</div>
+        <div class="panel">
+          <button class="slot" type="button" data-slot="display"><span class="slot-hint">Écran</span></button>
+          <button class="slot" type="button" data-slot="knob"><span class="slot-hint">Réglage</span></button>
+          <button class="slot" type="button" data-slot="buzzer"><span class="slot-hint">Son</span></button>
+        </div>
+      </div>
+
+      <div class="internal-card">
+        <h3>Composants internes (hors IHM)</h3>
+        <div class="internal-row">
+          <button class="slot" type="button" data-slot="hors1"><span class="slot-hint">—</span></button>
+          <button class="slot" type="button" data-slot="hors2"><span class="slot-hint">—</span></button>
+          <button class="slot" type="button" data-slot="hors3"><span class="slot-hint">—</span></button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="controls">
+    <button class="action" id="checkBtn" type="button">Vérifier mon schéma</button>
+    <button class="action" id="resetBtn" type="button">Réinitialiser</button>
+    <div class="score" id="scoreDisplay"></div>
+  </div>
+
+  <div class="feedback" id="feedbackPanel" hidden></div>
+
+</div>
+
+<script>
+(function(){
+  // category: 'display' | 'knob' | 'buzzer'  -> exact IHM slot expected
+  // category: 'hors' -> any of the three "hors IHM" slots
+  const CHIPS = [
+    { id:"c-display", label:"Afficheur à bargraphe", category:"display",
+      note:"Il restitue l'information à l'utilisateur : il fait partie du bloc « communiquer » de la chaîne d'information, côté IHM." },
+    { id:"c-knob", label:"Bouton de réglage du seuil", category:"knob",
+      note:"C'est l'utilisateur qui agit dessus pour régler le système : il fait partie de l'IHM, côté entrée utilisateur." },
+    { id:"c-buzzer", label:"Buzzer (signal sonore)", category:"buzzer",
+      note:"Il alerte l'utilisateur par le son : il fait partie du bloc « communiquer » de la chaîne d'information, côté IHM." },
+    { id:"c-sensor", label:"Capteur de température", category:"hors",
+      note:"Il mesure la chaleur de la pièce mais n'est pas manipulé par l'utilisateur : il appartient au bloc « acquérir », interne au système." },
+    { id:"c-mcu", label:"Carte de traitement (microcontrôleur)", category:"hors",
+      note:"Elle traite les données en interne, invisible pour l'utilisateur : bloc « traiter », hors IHM." },
+    { id:"c-battery", label:"Alimentation (pile)", category:"hors",
+      note:"Elle fournit l'énergie au système mais n'est pas un point d'interaction avec l'utilisateur : hors IHM." },
+  ];
+
+  const trayEl = document.getElementById("trayChips");
+  const trayEmptyMsg = document.getElementById("trayEmptyMsg");
+  const slots = Array.from(document.querySelectorAll(".slot"));
+  const checkBtn = document.getElementById("checkBtn");
+  const resetBtn = document.getElementById("resetBtn");
+  const scoreDisplay = document.getElementById("scoreDisplay");
+  const feedbackPanel = document.getElementById("feedbackPanel");
+
+  let selectedChipId = null;
+  // placements: slotName -> chipId
+  let placements = {};
+
+  function chipById(id){ return CHIPS.find(c => c.id === id); }
+
+  function renderTray(){
+    trayEl.innerHTML = "";
+    const placedIds = new Set(Object.values(placements));
+    const remaining = CHIPS.filter(c => !placedIds.has(c.id));
+    remaining.forEach(c => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "chip";
+      btn.textContent = c.label;
+      btn.dataset.id = c.id;
+      if (c.id === selectedChipId) btn.classList.add("selected");
+      btn.addEventListener("click", () => onChipClick(c.id));
+      trayEl.appendChild(btn);
+    });
+    trayEmptyMsg.hidden = remaining.length > 0;
+  }
+
+  function renderSlots(){
+    slots.forEach(slotEl => {
+      const slotName = slotEl.dataset.slot;
+      slotEl.classList.remove("correct","incorrect","empty-flag");
+      const chipId = placements[slotName];
+      if (chipId){
+        const c = chipById(chipId);
+        slotEl.innerHTML = `<span class="chip-in-slot">${c.label}</span>`;
+      } else {
+        const hintText = slotEl.querySelector(".slot-hint") ? slotEl.querySelector(".slot-hint").textContent : "—";
+        const labelMap = { display:"Écran", knob:"Réglage", buzzer:"Son" };
+        slotEl.innerHTML = `<span class="slot-hint">${labelMap[slotName] || "—"}</span>`;
+      }
+    });
+  }
+
+  function onChipClick(id){
+    selectedChipId = (selectedChipId === id) ? null : id;
+    renderTray();
+  }
+
+  function placeInSlot(slotName){
+    if (!selectedChipId) {
+      // if slot already has a chip and nothing selected, take it back to tray
+      if (placements[slotName]){
+        delete placements[slotName];
+        renderTray();
+        renderSlots();
+      }
+      return;
+    }
+    // remove this chip from any previous slot
+    Object.keys(placements).forEach(k => { if (placements[k] === selectedChipId) delete placements[k]; });
+    placements[slotName] = selectedChipId;
+    selectedChipId = null;
+    renderTray();
+    renderSlots();
+  }
+
+  slots.forEach(slotEl => {
+    slotEl.addEventListener("click", () => placeInSlot(slotEl.dataset.slot));
+  });
+
+  function isSlotCorrect(slotName, chipId){
+    const c = chipById(chipId);
+    if (!c) return false;
+    if (slotName === "display" || slotName === "knob" || slotName === "buzzer"){
+      return c.category === slotName;
+    }
+    // hors1/hors2/hors3
+    return c.category === "hors";
+  }
+
+  function check(){
+    let correctCount = 0;
+    let filledCount = 0;
+    const wrongNotes = [];
+
+    slots.forEach(slotEl => {
+      const slotName = slotEl.dataset.slot;
+      const chipId = placements[slotName];
+      slotEl.classList.remove("correct","incorrect","empty-flag");
+      if (!chipId){
+        slotEl.classList.add("empty-flag");
+        return;
+      }
+      filledCount++;
+      const ok = isSlotCorrect(slotName, chipId);
+      if (ok){
+        slotEl.classList.add("correct");
+        correctCount++;
+      } else {
+        slotEl.classList.add("incorrect");
+        wrongNotes.push(chipById(chipId).label);
+      }
+    });
+
+    scoreDisplay.innerHTML = `Score : <b>${correctCount} / ${CHIPS.length}</b>`;
+
+    feedbackPanel.hidden = false;
+    feedbackPanel.classList.toggle("all-correct", correctCount === CHIPS.length && filledCount === CHIPS.length);
+
+    if (filledCount < CHIPS.length){
+      feedbackPanel.innerHTML = `<h4>À compléter</h4><p>Il reste des composants non placés (zones en orange). Place-les tous avant la vérification finale.</p>`;
+      return;
+    }
+
+    if (correctCount === CHIPS.length){
+      feedbackPanel.innerHTML = `<h4>Schéma correct</h4><p>Tous les composants sont bien placés. L'IHM du SAC est constituée de l'afficheur, du bouton de réglage et du buzzer : ce sont les seuls éléments avec lesquels l'utilisateur interagit directement. Le capteur, la carte de traitement et l'alimentation sont des composants internes, nécessaires au fonctionnement du système mais non visibles ni manipulés par l'utilisateur.</p>`;
+    } else {
+      const items = CHIPS.map(c => `<li><b>${c.label}</b> — ${c.note}</li>`).join("");
+      feedbackPanel.innerHTML = `<h4>À corriger</h4><p>Certains emplacements sont en rouge. Voici un rappel du rôle de chaque composant pour t'aider à corriger ton schéma :</p><ul>${items}</ul>`;
+    }
+  }
+
+  function reset(){
+    placements = {};
+    selectedChipId = null;
+    scoreDisplay.textContent = "";
+    feedbackPanel.hidden = true;
+    feedbackPanel.classList.remove("all-correct");
+    renderTray();
+    renderSlots();
+  }
+
+  checkBtn.addEventListener("click", check);
+  resetBtn.addEventListener("click", reset);
+
+  renderTray();
+  renderSlots();
+})();
+</script>
+</body>
+</html>

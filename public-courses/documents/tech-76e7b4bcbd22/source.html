@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exercice — Chaîne d'information du SAC</title>
+<style>
+  :root {
+    --bleu: #1A4E8C;
+    --bleu-clair: #D6E4F7;
+    --vert: #1A7A4A;
+    --vert-clair: #E1F5EE;
+    --vert-bord: #1D9E75;
+    --corail: #D85A30;
+    --corail-clair: #FAECE7;
+    --ambre: #BA7517;
+    --ambre-clair: #FAEEDA;
+    --gris-texte: #444441;
+    --gris-clair: #F1EFE8;
+    --erreur: #E24B4A;
+    --succes: #1D9E75;
+    --fond: #FFFFFF;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #F7F7F5;
+    color: #222;
+    margin: 0;
+    padding: 24px 16px 60px;
+    line-height: 1.5;
+  }
+
+  .conteneur {
+    max-width: 920px;
+    margin: 0 auto;
+    background: var(--fond);
+    border-radius: 14px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    overflow: hidden;
+  }
+
+  .bandeau {
+    background: var(--bleu);
+    color: white;
+    padding: 22px 28px;
+  }
+
+  .bandeau .seq {
+    font-size: 13px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    opacity: 0.75;
+    margin: 0 0 4px;
+  }
+
+  .bandeau h1 {
+    margin: 0 0 4px;
+    font-size: 22px;
+    font-weight: 600;
+  }
+
+  .bandeau .sous-titre {
+    font-size: 14px;
+    font-style: italic;
+    opacity: 0.85;
+    margin: 0;
+  }
+
+  .corps {
+    padding: 24px 28px 32px;
+  }
+
+  .consigne {
+    background: var(--bleu-clair);
+    border-left: 4px solid var(--bleu);
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin: 0 0 24px;
+    font-size: 15px;
+    color: #14376b;
+  }
+
+  .consigne strong { color: var(--bleu); }
+
+  #banque {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 16px;
+    margin-bottom: 24px;
+    background: var(--gris-clair);
+    border-radius: 10px;
+    min-height: 56px;
+    align-items: center;
+  }
+
+  #banque .vide-msg {
+    font-size: 13px;
+    color: #888780;
+    font-style: italic;
+  }
+
+  .chip {
+    padding: 9px 14px;
+    border-radius: 8px;
+    font-size: 13.5px;
+    font-weight: 600;
+    cursor: grab;
+    user-select: none;
+    border: 1.5px solid transparent;
+    white-space: nowrap;
+    transition: opacity 0.15s, transform 0.1s;
+    touch-action: none;
+  }
+  .chip:active { cursor: grabbing; transform: scale(0.97); }
+  .chip.dragging { opacity: 0.35; }
+
+  .chip.couleur-vert  { background: var(--vert-clair);  border-color: var(--vert-bord); color: #04342C; }
+  .chip.couleur-corail{ background: var(--corail-clair); border-color: var(--corail);    color: #4A1B0C; }
+  .chip.couleur-ambre { background: var(--ambre-clair);  border-color: var(--ambre);     color: #412402; }
+
+  .chaine {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-bottom: 8px;
+  }
+
+  .colonne {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    position: relative;
+  }
+
+  .colonne-titre {
+    text-align: center;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: white;
+    background: var(--gris-texte);
+    border-radius: 6px;
+    padding: 7px 4px;
+    letter-spacing: 0.02em;
+  }
+
+  .colonne:nth-child(1) .colonne-titre { background: #1D9E75; }
+  .colonne:nth-child(2) .colonne-titre { background: var(--bleu); }
+  .colonne:nth-child(3) .colonne-titre { background: var(--corail); }
+  .colonne:nth-child(4) .colonne-titre { background: var(--gris-texte); }
+
+  .fleche {
+    display: none;
+  }
+
+  .slot {
+    border: 2px dashed #CCCBC0;
+    border-radius: 8px;
+    min-height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px;
+    text-align: center;
+    font-size: 12px;
+    color: #9B9A92;
+    transition: border-color 0.15s, background 0.15s, box-shadow 0.15s;
+  }
+  .slot.petit { min-height: 44px; font-size: 11.5px; }
+  .slot.survol { border-color: var(--bleu); background: var(--bleu-clair); }
+  .slot.rempli { border-style: solid; padding: 4px; }
+  .slot .chip { width: 100%; }
+
+  .slot.correct {
+    box-shadow: 0 0 0 2px var(--succes);
+    border-color: var(--succes);
+  }
+  .slot.incorrect {
+    box-shadow: 0 0 0 2px var(--erreur);
+    border-color: var(--erreur);
+  }
+
+  .barre-action {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 28px;
+    flex-wrap: wrap;
+  }
+
+  button {
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 22px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: opacity 0.15s, transform 0.05s;
+  }
+  button:active { transform: scale(0.97); }
+
+  #btn-verifier {
+    background: var(--bleu);
+    color: white;
+  }
+  #btn-verifier:hover { opacity: 0.9; }
+
+  #btn-reset {
+    background: white;
+    color: var(--gris-texte);
+    border: 1.5px solid #D3D1C7;
+  }
+  #btn-reset:hover { background: var(--gris-clair); }
+
+  #feedback {
+    font-size: 14.5px;
+    font-weight: 700;
+  }
+  #feedback.succes { color: var(--succes); }
+  #feedback.partiel { color: #854F0B; }
+
+  .legende {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-top: 28px;
+    padding-top: 18px;
+    border-top: 1px solid #E8E7E1;
+    font-size: 12.5px;
+    color: #5F5E5A;
+  }
+  .legende-item { display: flex; align-items: center; gap: 6px; }
+  .pastille { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+
+  .pied {
+    text-align: center;
+    font-size: 11.5px;
+    color: #B4B2A9;
+    padding: 16px 0 4px;
+  }
+
+  @media (max-width: 720px) {
+    .chaine { grid-template-columns: repeat(2, 1fr); }
+    .bandeau { padding: 18px 20px; }
+    .corps { padding: 18px 20px 26px; }
+  }
+
+  @media (max-width: 480px) {
+    .chaine { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<div class="conteneur">
+
+
+    <p class="consigne">
+      <strong>Consigne :</strong> fais glisser chaque étiquette de la banque vers la case correspondante.
+      Place dans chaque colonne le <strong>composant</strong> (ou l'acteur) puis le <strong>type de donnée</strong> échangée à cette étape de la chaîne d'information du Système d'Alerte Canicule.
+    </p>
+
+    <div id="banque"></div>
+
+    <div class="chaine">
+
+      <div class="colonne">
+        <div class="colonne-titre">ACQUÉRIR</div>
+        <div class="slot" data-reponse="capteur" data-defaut="Composant">Composant</div>
+        <div class="slot petit" data-reponse="analogique" data-defaut="Type de donnée">Type de donnée</div>
+      </div>
+
+      <div class="colonne">
+        <div class="colonne-titre">TRAITER</div>
+        <div class="slot" data-reponse="microbit" data-defaut="Composant">Composant</div>
+        <div class="slot petit" data-reponse="numerique" data-defaut="Type de donnée">Type de donnée</div>
+      </div>
+
+      <div class="colonne">
+        <div class="colonne-titre">COMMUNIQUER</div>
+        <div class="slot" data-reponse="leds_buzzer" data-defaut="Composants">Composants</div>
+        <div class="slot petit" data-reponse="numerique2" data-defaut="Type de donnée">Type de donnée</div>
+      </div>
+
+      <div class="colonne">
+        <div class="colonne-titre">DESTINATION</div>
+        <div class="slot" data-reponse="utilisateur" data-defaut="Acteur">Acteur</div>
+        <div class="slot petit" style="visibility:hidden;"></div>
+      </div>
+
+    </div>
+
+    <div class="barre-action">
+      <button id="btn-verifier">Vérifier</button>
+      <button id="btn-reset">Réinitialiser</button>
+      <span id="feedback"></span>
+    </div>
+
+
+<script>
+(function () {
+  const items = [
+    { id: "capteur",     label: "Capteur de température intégré",                couleur: "vert"   },
+    { id: "microbit",    label: "Carte micro:bit (microcontrôleur)",             couleur: "vert"   },
+    { id: "leds_buzzer", label: "Matrice de LEDs + Haut parleur",       couleur: "vert"   },
+    { id: "utilisateur", label: "Utilisateur",                 couleur: "corail" },
+    { id: "analogique",  label: "Analogique (tension)",        couleur: "ambre"  },
+    { id: "numerique",   label: "Numérique (T° en °C)",        couleur: "ambre"  },
+    { id: "numerique2",  label: "Numérique (niveau d'alerte)",        couleur: "ambre"  }
+  ];
+
+  const banque = document.getElementById("banque");
+  const slots = Array.from(document.querySelectorAll(".slot[data-reponse]"));
+  const feedback = document.getElementById("feedback");
+  let dragId = null;
+
+  function melanger(tableau) {
+    const a = [...tableau];
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+
+  function creerChip(item) {
+    const chip = document.createElement("div");
+    chip.className = "chip couleur-" + item.couleur;
+    chip.textContent = item.label;
+    chip.dataset.id = item.id;
+    chip.draggable = true;
+
+    chip.addEventListener("dragstart", (e) => {
+      dragId = item.id;
+      e.dataTransfer.setData("text/plain", item.id);
+      setTimeout(() => chip.classList.add("dragging"), 0);
+    });
+    chip.addEventListener("dragend", () => chip.classList.remove("dragging"));
+
+    chip.addEventListener("touchstart", () => { dragId = item.id; }, { passive: true });
+
+    return chip;
+  }
+
+  function viderBanqueMessage() {
+    if (banque.children.length === 0) {
+      const msg = document.createElement("span");
+      msg.className = "vide-msg";
+      msg.textContent = "Toutes les étiquettes ont été placées.";
+      banque.appendChild(msg);
+    }
+  }
+
+  function retirerMessageBanque() {
+    const msg = banque.querySelector(".vide-msg");
+    if (msg) msg.remove();
+  }
+
+  function remplirBanque() {
+    banque.innerHTML = "";
+    melanger(items).forEach((item) => banque.appendChild(creerChip(item)));
+  }
+
+  function reinitialiserSlot(slot) {
+    slot.innerHTML = "";
+    slot.classList.remove("rempli", "correct", "incorrect");
+    slot.removeAttribute("data-rempli");
+    slot.textContent = slot.dataset.defaut;
+  }
+
+  function placerDansSlot(slot, item) {
+    slot.innerHTML = "";
+    const chip = creerChip(item);
+    slot.appendChild(chip);
+    slot.classList.add("rempli");
+    slot.classList.remove("correct", "incorrect");
+    slot.dataset.rempli = item.id;
+  }
+
+  function libererAncienSlot(id, slotActuel) {
+    slots.forEach((s) => {
+      if (s.dataset.rempli === id && s !== slotActuel) {
+        reinitialiserSlot(s);
+      }
+    });
+  }
+
+  slots.forEach((slot) => {
+    slot.addEventListener("dragover", (e) => { e.preventDefault(); slot.classList.add("survol"); });
+    slot.addEventListener("dragleave", () => slot.classList.remove("survol"));
+    slot.addEventListener("drop", (e) => {
+      e.preventDefault();
+      slot.classList.remove("survol");
+      const id = e.dataTransfer.getData("text/plain") || dragId;
+      const item = items.find((i) => i.id === id);
+      if (!item) return;
+
+      const chipDansBanque = banque.querySelector('[data-id="' + id + '"]');
+      if (chipDansBanque) {
+        chipDansBanque.remove();
+        retirerMessageBanque();
+      }
+
+      libererAncienSlot(id, slot);
+      placerDansSlot(slot, item);
+      feedback.textContent = "";
+      feedback.className = "";
+      viderBanqueMessage();
+    });
+  });
+
+  banque.addEventListener("dragover", (e) => e.preventDefault());
+  banque.addEventListener("drop", (e) => {
+    e.preventDefault();
+    const id = e.dataTransfer.getData("text/plain") || dragId;
+    const slotSource = slots.find((s) => s.dataset.rempli === id);
+    if (slotSource) reinitialiserSlot(slotSource);
+    const item = items.find((i) => i.id === id);
+    if (item && !banque.querySelector('[data-id="' + id + '"]')) {
+      retirerMessageBanque();
+      banque.appendChild(creerChip(item));
+    }
+  });
+
+  document.getElementById("btn-verifier").addEventListener("click", () => {
+    let correct = 0;
+    slots.forEach((slot) => {
+      const attendu = slot.dataset.reponse;
+      const rempli = slot.dataset.rempli;
+      slot.classList.remove("correct", "incorrect");
+      if (rempli && rempli === attendu) {
+        correct++;
+        slot.classList.add("correct");
+      } else if (rempli) {
+        slot.classList.add("incorrect");
+      }
+    });
+    feedback.className = correct === slots.length ? "succes" : "partiel";
+    feedback.textContent = correct === slots.length
+      ? "✓ Chaîne complète et correcte !"
+      : correct + " / " + slots.length + " cases correctes";
+  });
+
+  document.getElementById("btn-reset").addEventListener("click", () => {
+    slots.forEach(reinitialiserSlot);
+    feedback.textContent = "";
+    feedback.className = "";
+    remplirBanque();
+  });
+
+  remplirBanque();
+})();
+</script>
+
+</body>
+</html>

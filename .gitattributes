@@ -4,3 +4,11 @@
 *.webp binary
 *.jpg binary
 *.png binary
+
+*.mp4 binary
+*.avi binary
+*.doc binary
+*.docx binary
+*.ppt binary
+*.pptx binary
+*.mblock binary
