@@ -38,3 +38,11 @@
 [data-input=touch][data-game=cross-road] .pearly-canvas-root{width:min(calc(100dvh - var(--control-size)*2 - var(--control-gap) - 100px),calc(100vw - 28px))!important}
 @media(min-aspect-ratio:6/5){[data-input=touch][data-game=cross-road] .pearly-canvas-root{width:min(calc(100dvh - 32px),calc(100vw - var(--control-size)*3 - var(--control-gap)*2 - 70px))!important}}
 @media(max-height:420px){[data-input=touch][data-game=cross-road] .control-tip{display:none}}
+
+/* Racing/platform controls leave the central action visible and support two thumbs. */
+.pearly-split-left,.pearly-split-right{position:absolute;bottom:max(18px,env(safe-area-inset-bottom));display:flex;gap:var(--control-gap)}
+.pearly-split-left{left:max(18px,env(safe-area-inset-left))}.pearly-split-right{right:max(18px,env(safe-area-inset-right))}
+.pearly-split-left button,.pearly-split-right button{width:var(--control-size);height:var(--control-size);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.pearly-split-right button small{font:700 14px system-ui}.pearly-split-right [data-key=up]{background:#b7d1ff;color:#14243e;border-color:#ecf4ff}
+.pearly-pad[data-layout=racing]:after,.pearly-pad[data-layout=platform]:after{height:calc(var(--control-size) + 32px)}
+@media(max-width:500px){.pearly-split-left{left:10px}.pearly-split-right{right:10px}.pearly-split-left button,.pearly-split-right button{width:min(var(--control-size),calc((100vw - 52px)/4));height:min(var(--control-size),calc((100vw - 52px)/4))}.pearly-split-right button small{font-size:12px}}

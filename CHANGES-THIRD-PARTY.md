@@ -71,3 +71,12 @@ Les nouveaux fichiers de portail et touch-controls.js sont sous licence MIT. Cha
 - 173 fichiers : exercices, évaluations, corrigés, documents, vidéos, projets mBlock, liens et activités HTML des trois espaces. Les Word/PowerPoint sont téléchargeables avec copie PDF ; les vidéos sont converties pour Safari iPad, sans réécriture des contenus.
 - Les deux activités HTML conservent leurs interactions : typographies distantes retirées, politique réseau restrictive et cadre isolé. Codes de campagnes masqués dans la capture PIX publique.
 - Aucun moteur de jeu modifié. Le fichier choisi reste préparé pour le bouton Cours pendant la partie.
+
+
+## v14 — 2 décembre 2026
+
+Sept jeux originaux ajoutés avec leurs versions et auteurs dans SOURCES.json. PolyTrack : fichiers 0.6.3 conservés, bootstrap de réhébergement prévu par Kodub, adaptation du lecteur/pause/stockage/commandes, indexation désactivée et attribution Kodub/CrazyGames ; aucune modification des règles ou des liens natifs. Autres moteurs : chargeurs HTML locaux et assets distants épinglés, sans les scripts publicitaires des pages miroir. La compatibilité de plateforme est écrite pour le portail et n’affiche aucune annonce ; les récompenses publicitaires sont refusées. Aucune restriction de domaine n’est modifiée. La première build Subway San Francisco, incompatible avec ce domaine, n’est pas livrée ; la distribution Zurich existante est utilisée.
+
+Moto X3M : sons OGG transcodés AAC pour Safari iPad, interception de leurs seules URL M4A. Les fichiers de jeu restent sous les droits de MadPuffers. PolyTrack, Level Devil et Short Life : commandes tactiles complémentaires, même moteur de jeu. Drive Mad : huit mondes contenus dans les données originales (Classic 200, Construction, Cyber, Medieval, Monster Trucks, Science, Space, Winter).
+
+Intégration : namespace stable par jeu pour localStorage et IndexedDB, copies locales et export/import JSON. La pause de consultation des fichiers conserve désormais les iframes des nouveaux jeux ; l’ancienne intégration externe garde sa carte afin de retrouver ses données. Aucune prétention de transfert automatique entre origines ni de sauvegarde de la position exacte en milieu de niveau.

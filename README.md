@@ -2,20 +2,20 @@
 
 **Jouer : https://yes-pearly.github.io/pearly-arcade/**
 
-33 jeux disponibles : 31 jeux locaux, Drive Mad et Hill Climb Racing Lite intégrés depuis des hébergements externes, plus 4 courts-métrages libres diffusés depuis Internet Archive. Aucune publicité ajoutée par le portail.
+40 jeux disponibles : 31 jeux libres déjà présents, sept nouveaux chargeurs de jeux originaux, ainsi que l’ancien Drive Mad et Hill Climb Racing Lite intégrés depuis des hébergements externes, plus 4 courts-métrages libres diffusés depuis Internet Archive. Aucune publicité ajoutée par le portail.
 
 ## Catalogue et iPad
 
 - 24 jeux MIT de [mashukui/web-games](https://github.com/mashukui/web-games) : mini-golf, basket, Cross Road, Helix Drop, Fruit Slice, Star Defender, Bubble Shooter, Snake, Block Drop, Breakout, Paddle Duel, Ant Flap, Ant Jump, Water Sort, Gem Match, Air Hockey, bowling, tirs au but, Puissance 4, bataille navale, Sokoban, Sudoku, Mahjong Link et Nonogram.
 - Les 7 jeux déjà présents : Mario World 1-1 (amateur), Geometry Dash (fan), Captain Callisto, Hextris, Tower Building, 2048 et Dino.
-- 33 captures réelles, cadrées sur l’action ou le plateau ; images plus grandes, description sous chaque titre et grille de 3 colonnes sur iPad paysage / 2 en portrait. Recherche, catégories et favoris locaux.
+- 40 captures réelles, cadrées sur l’action ou le plateau ; images plus grandes, description sous chaque titre et grille de 3 colonnes sur iPad paysage / 2 en portrait. Recherche, catégories et favoris locaux.
 - Détection du tactile, du clavier et de la taille disponible. Touches de déplacement de 92 px sur tablette, boutons d’action de 106 px, joystick à quatre directions exclusives et doigts indépendants. Les dispositions téléphone réservent une zone sous le jeu ou utilisent les côtés en paysage.
 - Aide → Commandes adaptées : disposition automatique ou manuelle et choix « Très grandes », mémorisés sur l’appareil. Les commandes natives de Drive Mad sont agrandies par la mise à l’échelle du lecteur distant.
 - Lecteur adapté aux écrans tactiles. Agrandir dispose d’un repli CSS pour iOS. Le moteur de Tower conserve son viewport lors d’une rotation.
 - Jeux existants intégrés avec les adaptations documentées dans CHANGES-THIRD-PARTY.md, sans réécriture de leurs règles.
 - Manifest pour l’ajout à l’écran d’accueil. Connexion nécessaire au chargement.
 
-L’ancienne adaptation étudiante de Subway Runner a été retirée. La version officielle de Subway Surfers n’est pas incluse : aucune version permettant sa republication autonome sans publicité n’a été obtenue. Même limite pour Slope IO, Stickman Climb et Moto X3M. Drive Mad est une intégration distante distincte, décrite ci-dessous. Les adaptations Mario et Geometry Dash sont clairement signalées et ne sont pas les versions officielles.
+Les adaptations Mario et Geometry Dash sont clairement signalées et ne sont pas les versions officielles. L’ancien Subway Runner étudiant reste retiré ; le catalogue propose désormais le vrai moteur Unity de Subway Surfers.
 
 
 ## Expérience de jeu — 13 novembre 2026
@@ -82,3 +82,14 @@ GitHub Pages : Settings → Pages → Deploy from a branch → main → / (root)
 `python3 -m http.server 8080`
 
 Aucun build ni paquet nécessaire. Les jeux et les flux vidéo sont chargés à la demande.
+
+
+## Mise à jour du 2 décembre 2026 — jeux et sauvegardes (v14)
+
+- PolyTrack 0.6.3 (Kodub), Drive Mad 200 niveaux classiques et huit mondes, Subway Surfers Zurich, Moto X3M (25 pistes), Stickman Hook, Level Devil et Short Life. Les moteurs et règles restent ceux des auteurs.
+- PolyTrack est réhébergé selon les conditions non commerciales de Kodub, sans publicité, avec attribution et lien vers la version officielle CrazyGames. Avis et liens intégrés conservés. Le serveur de classement peut refuser les connexions depuis ce domaine ; circuits et records locaux restent utilisables.
+- Les six autres jeux ont un chargeur local et des ressources distantes épinglées à une révision publique. Pas de SDK publicitaire ; une compatibilité locale termine les pauses commerciales sans afficher d’annonce et refuse les récompenses publicitaires. La licence MIT du portail ne s’applique pas à leurs moteurs ou assets propriétaires.
+- Les nouvelles parties sont stockées sur la même origine que le portail, avec un espace localStorage/IndexedDB par jeu. Cela évite de dépendre d’un stockage tiers en iframe sur Safari. Les anciennes parties du fournisseur externe ne peuvent pas être lues automatiquement ; sa carte est conservée.
+- Ouvrir les fichiers met les nouveaux jeux en pause sans détruire leur iframe. Export/import JSON limité au jeu sélectionné, copie automatique et copie précédente. Aucune sauvegarde de compte ou serveur. La position exacte en cours de niveau dépend du moteur ; niveaux validés, records et déblocages sont les données durables visées.
+- Sons Moto X3M convertis d’OGG vers AAC pour iPad, sans modification sonore ; chargeur intercepte uniquement ses URL M4A manquantes. Contrôles supplémentaires de grande taille pour PolyTrack, Level Devil et Short Life, multidoigts et réinitialisation à la pause.
+- Captures réelles des sept jeux. Les 173 fichiers scolaires et leur organisation restent inchangés.

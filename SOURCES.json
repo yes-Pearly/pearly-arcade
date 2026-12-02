@@ -71,9 +71,6 @@
     ],
     "retrieved": "2026-11-12"
   },
-  "subway_removed": {
-    "reason": "Retrait de l’adaptation étudiante à la demande de l’utilisateur. Aucune copie de la version officielle de SYBO ajoutée."
-  },
   "films": [
     {
       "id": "bunny",
@@ -178,5 +175,60 @@
     "changes": "CHANGES-THIRD-PARTY.md",
     "controls": "Callisto quatre directions, Cross Road tap et grand bouton Avancer",
     "cross_road": "Animations distinctes de collision et immersion avant le résultat"
+  },
+  "drive-mad-200": {
+    "repository": "https://github.com/SnakierdoorCode/GAMES",
+    "commit": "eb0f84b069135be2e87f65901114f98cca325174",
+    "author": "Martin Magni / Fancade",
+    "retrieved": "2026-12-02",
+    "integration": "Chargeur local ; runtime original, sans réécriture du jeu. Droits du jeu conservés par ses auteurs."
+  },
+  "polytrack": {
+    "repository": "https://github.com/StaticQuasar931/PolyTrack-0.6.3",
+    "commit": "baa365faa7be059c746249f9d21e333652c89e78",
+    "author": "Kodub",
+    "retrieved": "2026-12-02",
+    "integration": "Chargeur local ; runtime original, sans réécriture du jeu. Droits du jeu conservés par ses auteurs.",
+    "terms": "https://www.kodub.com/terms/polytrack"
+  },
+  "subway-surfers": {
+    "repository": "https://github.com/bubbls/subwaysurfersmerge",
+    "commit": "1e55627fc90e4d8b2cd80a2804ab3aa8ee4b37a6",
+    "author": "SYBO / Kiloo",
+    "retrieved": "2026-12-02",
+    "integration": "Chargeur local ; runtime original, sans réécriture du jeu. Droits du jeu conservés par ses auteurs."
+  },
+  "moto-x3m": {
+    "repository": "https://github.com/bobydob/JSEngine",
+    "commit": "0e96212fb7b2e7aa0a310d3ebe3a8ab01a114b4b",
+    "author": "MadPuffers",
+    "retrieved": "2026-12-02",
+    "integration": "Chargeur local ; runtime original, sans réécriture du jeu. Droits du jeu conservés par ses auteurs.",
+    "assets": {
+      "repository": "https://github.com/Rabbibo/moto",
+      "commit": "35b09901c725d990145f7b305cbcb42ddcee4782",
+      "audio": "OGG convertis en AAC pour Safari iPad, sons inchangés."
+    }
+  },
+  "stickman-hook": {
+    "repository": "https://github.com/taskmaster773/google-class",
+    "commit": "60509e8164a239d3285f7700518d7b5c6a396cb8",
+    "author": "Madbox",
+    "retrieved": "2026-12-02",
+    "integration": "Chargeur local ; runtime original, sans réécriture du jeu. Droits du jeu conservés par ses auteurs."
+  },
+  "level-devil": {
+    "repository": "https://github.com/gameinclassroom/level-devil",
+    "commit": "0a85f5b32454a8628d8f09c86a262618b8bb7cd3",
+    "author": "Unept",
+    "retrieved": "2026-12-02",
+    "integration": "Chargeur local ; runtime original, sans réécriture du jeu. Droits du jeu conservés par ses auteurs."
+  },
+  "short-life": {
+    "repository": "https://github.com/gertdoro/IoC-framework",
+    "commit": "c576767b02bbd79a8386dbf1cb5281c424de9791",
+    "author": "Gametornado",
+    "retrieved": "2026-12-02",
+    "integration": "Chargeur local ; runtime original, sans réécriture du jeu. Droits du jeu conservés par ses auteurs."
   }
 }
