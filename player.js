@@ -2,7 +2,7 @@
 (() => {const source=document.currentScript;
 function run(){
 const $=id=>document.getElementById(id),key=new URLSearchParams(location.search).get('game');
-const shell=$('shell'),layout=$('play-layout');let frame=null,game=null,focus=false,paused=false,muted=false,started=false,ready=false,observer=null,loadTimer=null,fitFrame=null,courseExternalStopped=false,failed=false;
+const shell=$('shell'),layout=$('play-layout');let frame=null,game=null,focus=false,paused=false,muted=false,started=false,ready=false,observer=null,loadTimer=null,fitFrame=null,courseExternalStopped=false,studyOpen=false,failed=false;
 try{muted=localStorage.getItem('pearly-muted')==='true'}catch(_){}
 PearlyInput.init();
 const send=(type,value)=>{if(frame)frame.contentWindow.postMessage({type:'pearly:'+type,value},location.origin)};
@@ -20,7 +20,7 @@ function controls(){const p=PearlyInput.profile;if(game){const hint=p.input==='k
 const preferences=PearlyInput.read();if($('controls-layout'))$('controls-layout').value=preferences.layout;if($('controls-size'))$('controls-size').value=preferences.size;
 for(const id of ['controls-layout','controls-size'])if($(id))$(id).onchange=()=>{PearlyInput.setOptions({layout:$('controls-layout').value,size:$('controls-size').value},true);controls()};
 window.addEventListener('pearly:controls-change',controls);
-function readyFrame(){if(!started||!frame||ready||failed)return;clearTimeout(loadTimer);ready=true;$('loading').hidden=true;$('pause').disabled=Boolean(game.external);if(!game.external){controls();send('mute',muted);send('start')}frame.contentWindow.focus();if(document.hidden)setPause(true);}
+function readyFrame(){if(!started||!frame||ready||failed)return;clearTimeout(loadTimer);ready=true;$('loading').hidden=true;$('pause').disabled=Boolean(game.external);if(!game.external){controls();send('mute',muted);send('start')}frame.contentWindow.focus();if(document.hidden||studyOpen)setPause(true);}
 function start(){if(!game)return;if(game.id==='callisto'&&!document.createElement('canvas').getContext('webgl2')){error('Captain Callisto demande WebGL 2. Essaie un autre jeu dans ce navigateur.');return}
  started=true;ready=false;failed=false;paused=false;$('pause').disabled=true;$('pause').setAttribute('aria-pressed','false');$('pause').querySelector('.label').textContent='Pause';$('pause-panel').hidden=true;$('restart-panel').hidden=true;$('help').hidden=true;$('launch-panel').hidden=true;$('loading').hidden=false;$('loading').textContent='Chargement du jeu…';$('error').hidden=true;
  observer?.disconnect();fitFrame=null;frame?.remove();clearTimeout(loadTimer);frame=document.createElement('iframe');frame.title=game.title+' — jeu';frame.width=String(shell.clientWidth);frame.height=String(shell.clientHeight);frame.src=game.external?game.path:game.path+'?v=15.2&lang=fr';frame.allow=game.external?"fullscreen 'none'; gamepad":"fullscreen 'none'; autoplay; gamepad";if(game.external){frame.setAttribute('sandbox','allow-scripts allow-same-origin allow-pointer-lock');frame.referrerPolicy='no-referrer';const loadingFrame=frame;frame.addEventListener('load',()=>{if(frame===loadingFrame)readyFrame()})}shell.prepend(frame);frame.addEventListener('error',()=>error('Le jeu ne répond pas. Ouvre l’aide pour recommencer.'));
@@ -30,7 +30,7 @@ function start(){if(!game)return;if(game.id==='callisto'&&!document.createElemen
 }
 window.addEventListener('message',e=>{if(e.origin!==location.origin||e.source!==frame?.contentWindow||e.data?.id!==game?.id)return;const m=e.data;if(m.type==='pearly:ready')readyFrame();if(m.type==='pearly:progress'&&!ready){$('loading').textContent=m.message||('Chargement du jeu : '+Math.round(Math.max(0,Math.min(100,Number(m.progress)||0)))+' %');}if(m.type==='pearly:error'){error(m.message||'Le moteur du jeu n’a pas pu démarrer. Réessaie le chargement.');}if(m.type==='pearly:paused')setPause(m.paused,false);if(m.type==='pearly:muted'){muted=m.muted;updateMute()}});
 $('retry-game').onclick=start;window.PearlyGamePause=()=>setPause(true);window.addEventListener('pearly:restore-game',start);
-window.PearlyCourses?.configure({onOpen(){if(game?.external&&started){courseExternalStopped=true;clearTimeout(loadTimer);observer?.disconnect();fitFrame=null;frame?.remove();frame=null;started=false;ready=false;}else if(started)setPause(true);},onClose(){if(courseExternalStopped){courseExternalStopped=false;start();}}});
+window.PearlyCourses?.configure({onOpen(){studyOpen=true;if(game?.external&&started){courseExternalStopped=true;clearTimeout(loadTimer);observer?.disconnect();fitFrame=null;frame?.remove();frame=null;started=false;ready=false;}else if(started)setPause(true);},onClose(){studyOpen=false;if(courseExternalStopped){courseExternalStopped=false;start();}}});
 $('launch').onclick=async()=>{if(!game)return;$('launch').disabled=true;try{if(await(window.PearlyCourses?.beforeGame()??true))start();}finally{$('launch').disabled=false;}};$('pause').onclick=()=>setPause(!paused);$('resume').onclick=()=>setPause(false);$('sound').onclick=()=>{muted=!muted;updateMute();send('mute',muted);if(started&&!paused)frame?.contentWindow.focus()};
 $('info').onclick=()=>help($('help').hidden);$('close-help').onclick=()=>help(false);$('foot-help').onclick=()=>help(true);
 function confirmRestart(){help(false);setPause(true);$('restart-panel').hidden=false;$('confirm-restart').focus()}
