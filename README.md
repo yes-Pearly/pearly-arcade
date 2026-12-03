@@ -2,7 +2,7 @@
 
 **Jouer : https://yes-pearly.github.io/pearly-arcade/**
 
-44 jeux disponibles : 31 jeux libres déjà présents, sept chargeurs de jeux originaux, l’ancien Drive Mad et Hill Climb Racing Lite intégrés depuis des hébergements externes, quatre Wordle bilingues, plus 4 courts-métrages libres diffusés depuis Internet Archive. Aucune publicité ajoutée par le portail.
+41 jeux dans le catalogue : 31 jeux libres déjà présents, sept chargeurs de jeux originaux, l’ancien Drive Mad et Hill Climb Racing Lite intégrés depuis des hébergements externes, un dossier Wordle bilingue regroupant quatre modes, plus 4 courts-métrages libres diffusés depuis Internet Archive. Aucune publicité ajoutée par le portail.
 
 ## Catalogue et iPad
 
@@ -114,7 +114,7 @@ Sur Level Devil, Moto X3M et PolyTrack, le portail ne crée plus de pavé de com
 
 ## Wordle bilingue et variantes (v17)
 
-Quatre jeux : Wordle (1 mot / 6 essais), Duo (2 mots / 7 essais), Quatro (4 mots / 9 essais) et Octo (8 mots / 13 essais). Chacun possède une version française et une version anglaise, accessibles par FR / EN. Chaque proposition est appliquée à toutes les grilles non résolues. Le clavier suit la grille sélectionnée ; les numéros permettent de naviguer entre les grilles sur tablette et téléphone.
+Quatre modes réunis dans une seule carte Wordle : Solo (1 mot / 6 essais), Duo (2 mots / 7 essais), Quatro (4 mots / 9 essais) et Octo (8 mots / 13 essais). Chacun possède une version française et une version anglaise, accessibles par FR / EN. Chaque proposition est appliquée à toutes les grilles non résolues. Le clavier suit la grille sélectionnée ; les numéros permettent de naviguer entre les grilles sur tablette et téléphone.
 
 Aucune limite quotidienne : chaque nouvelle partie tire des réponses aléatoires dans un sac mélangé, sans répétition avant épuisement, avec des mots distincts entre les grilles. Le mode Entraînement retire aussi la limite d’essais. La partie classique conserve les règles habituelles.
 
@@ -125,3 +125,7 @@ Les parties françaises et anglaises sont sauvegardées séparément par variant
 Moteur MIT d’Alperen Erbay conservé dans `games/wordle/upstream/`. Interface et adaptateurs MIT propres au portail. Lexique 3.83 (français), ESDB/SCOWL (anglais), fréquences Hermit Dave / OpenSubtitles 2018 : attributions, révisions et licences dans `games/wordle/ABOUT.html` et `games/wordle/data/sources.json`. Le script `games/wordle/data/build.py` reproduit les sélections depuis les sources épinglées.
 
 Vérifications : `node tests/wordle.cjs` couvre les doublons, les deux dictionnaires, les quatre nombres de grilles, le tirage sans répétition, les budgets d’essais, l’entraînement et la restauration. Les captures du catalogue sont prises dans les jeux. Les essais navigateur aux dimensions tablette et téléphone ne remplacent pas un test sur iPad physique.
+
+## Dossier Wordle (v18)
+
+Une seule carte Wordle ouvre une fenêtre de dossier avec Solo, Duo, Quatro et Octo. Les autres cartes Wordle sont masquées du catalogue ; la recherche et les anciens favoris retrouvent le dossier. Le bouton Modes dans le lecteur retourne au choix des quatre variantes. Les liens directs, sauvegardes et statistiques de chaque mode restent compatibles.

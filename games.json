@@ -18,7 +18,37 @@
     "firstPartySave": true,
     "thumb": "assets/screens/wordle.jpg?v=17",
     "thumbFit": "cover",
-    "thumbPosition": "50% 50%"
+    "thumbPosition": "50% 50%",
+    "folder": {
+      "title": "Wordle",
+      "desc": "Solo, Duo, Quatro ou Octo : ouvre le dossier et choisis ton mode, en français ou en anglais.",
+      "modes": [
+        {
+          "id": "wordle",
+          "label": "Solo",
+          "words": 1,
+          "attempts": 6
+        },
+        {
+          "id": "wordle-duo",
+          "label": "Duo",
+          "words": 2,
+          "attempts": 7
+        },
+        {
+          "id": "wordle-quatro",
+          "label": "Quatro",
+          "words": 4,
+          "attempts": 9
+        },
+        {
+          "id": "wordle-octo",
+          "label": "Octo",
+          "words": 8,
+          "attempts": 13
+        }
+      ]
+    }
   },
   {
     "id": "wordle-duo",
@@ -39,7 +69,8 @@
     "firstPartySave": true,
     "thumb": "assets/screens/wordle-duo.jpg?v=17",
     "thumbFit": "cover",
-    "thumbPosition": "50% 50%"
+    "thumbPosition": "50% 50%",
+    "parent": "wordle"
   },
   {
     "id": "wordle-quatro",
@@ -60,7 +91,8 @@
     "firstPartySave": true,
     "thumb": "assets/screens/wordle-quatro.jpg?v=17",
     "thumbFit": "cover",
-    "thumbPosition": "50% 50%"
+    "thumbPosition": "50% 50%",
+    "parent": "wordle"
   },
   {
     "id": "wordle-octo",
@@ -81,7 +113,8 @@
     "firstPartySave": true,
     "thumb": "assets/screens/wordle-octo.jpg?v=17",
     "thumbFit": "cover",
-    "thumbPosition": "50% 50%"
+    "thumbPosition": "50% 50%",
+    "parent": "wordle"
   },
   {
     "id": "drive-mad-200",

@@ -103,3 +103,7 @@ Les fichiers game-engine.js et word-manager.js de Word Guess Game (Alperen Erbay
 Nouvelle interface bilingue, claviers natifs au jeu (AZERTY/QWERTY), historique, couleurs accessibles, entraînement sans limite d’essais et sauvegardes par langue. Aucune surcouche touch-controls.js. Les sélections lexicales de cinq lettres et leurs transformations sont documentées dans games/wordle/data/sources.json : français Lexique 3.83, anglais ESDB/SCOWL, fréquences anglaises Hermit Dave / OpenSubtitles. Licences des données conservées séparément de la licence MIT du code.
 
 Aucun moteur, document scolaire ou espace de sauvegarde existant n’est modifié. Catalogue de 44 jeux, nouvelles captures authentiques et liens de version actualisés.
+
+## v18 — Dossier Wordle
+
+Regroupement des quatre variantes sous une seule carte et fenêtre de choix. Navigation Modes dans le lecteur. Aucun moteur, dictionnaire ou espace de sauvegarde modifié.
