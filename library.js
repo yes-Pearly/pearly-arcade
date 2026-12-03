@@ -38,7 +38,7 @@ function feature(main,side){
 }
 search.addEventListener('input',render);document.getElementById('reset').onclick=()=>{search.value='';choose('Tout');search.focus();};
 document.querySelector('[data-nav="'+view+'"]').setAttribute('aria-current','page');
-fetch((isFilm?'films.json':'games.json')+'?v=15.2').then(r=>{if(!r.ok)throw Error();return r.json();}).then(data=>{
+fetch((isFilm?'films.json':'games.json')+'?v=16').then(r=>{if(!r.ok)throw Error();return r.json();}).then(data=>{
  items=data;
  document.getElementById('total-count').textContent=items.length;
  if(isFilm){document.getElementById('page-kicker').textContent='LE PLAISIR DE REGARDER';document.getElementById('page-title').innerHTML='Installe-toi.<br>Le film commence.';document.getElementById('page-intro').innerHTML='Des courts-métrages libres à découvrir.<br>Le cinéma, sans abonnement.';document.getElementById('catalogue-kicker').textContent='UN AUTRE REGARD';document.getElementById('catalogue-title').firstChild.textContent='Les courts-métrages ';search.placeholder='Rechercher un film…';document.getElementById('bottom-note').innerHTML='<strong>Du cinéma à partager librement.</strong><span>Films complets sous licence Creative Commons. Lecture en ligne, dans la langue indiquée.</span>';feature(items[0],items.slice(1,3));}

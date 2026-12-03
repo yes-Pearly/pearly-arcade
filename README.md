@@ -105,3 +105,8 @@ Aucun build ni paquet nécessaire. Les jeux et les flux vidéo sont chargés à 
 - Tests : `node tests/game-ready.cjs`, `node tests/unity-loader.cjs`, `node tests/controls.cjs`, `node tests/runtime.cjs`, `node tests/course-files.cjs`. Les dimensions iPad sont vérifiées dans le navigateur ; aucun essai sur iPad physique n’est revendiqué.
 
 Les espaces de sauvegarde existants sont conservés. Les deux anciennes intégrations externes restent dépendantes de leur hébergeur.
+
+
+## Commandes mobiles sans doublons (v16)
+
+Sur Level Devil, Moto X3M et PolyTrack, le portail ne crée plus de pavé de commandes supplémentaire. Leurs commandes tactiles intégrées restent seules disponibles. PolyTrack les active au premier contact tactile ; Moto X3M reconnaît aussi les iPad utilisant un agent utilisateur Mac. Les jeux sans boutons mobiles intégrés conservent leurs adaptateurs, notamment le joystick cardinal de Callisto et les touches de Short Life. Les moteurs et sauvegardes ne sont pas modifiés.

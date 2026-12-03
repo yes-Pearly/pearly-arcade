@@ -89,3 +89,8 @@ Ressources locales de Drive Mad 200, Short Life, Subway Surfers, Moto X3M, Stick
 Subway utilise un seul framework, celui de `4399.z.js` déjà utilisé dans v14, renommé `UnityModule`. Le chargeur Unity est harmonisé avec ce nom, les erreurs sont transmises au portail et les URL WASM locales sont résolues correctement. L’écran initial de date de naissance est conservé. Aucune saisie ni contournement de cet écran n’a été réalisé pendant les essais. La résolution Retina est plafonnée par le paramètre Module.devicePixelRatio.
 
 Les moteurs signalent la fin réelle de leur initialisation au lecteur avant d’autoriser sa pause ; données, gameplay, niveaux et espaces de sauvegarde sont conservés. Commandes ajoutées autour de Level Devil (validation Espace) et Moto X3M (flèches clavier, affichées uniquement dans l’état gameplay). Short Life conserve son cadrage paysage. Le code de ces adaptateurs reste sous MIT ; les droits des jeux restent ceux de leurs auteurs.
+
+
+## v16 — suppression des commandes en double
+
+Retrait du chargement de touch-controls.js dans les wrappers Level Devil, Moto X3M et PolyTrack, qui possèdent leurs propres commandes mobiles. L’adaptateur Moto devenu inutile est supprimé. Les fichiers des moteurs et leurs commandes natives restent inchangés. Consignes du catalogue et URL de version du lecteur actualisées.
