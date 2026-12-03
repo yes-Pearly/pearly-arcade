@@ -1,0 +1,1513 @@
+{
+  "note": "Sources publiques épinglées ; les auteurs conservent leurs droits. Les fichiers JS/CSS comportent les adaptations de chemins documentées dans CHANGES-THIRD-PARTY.md.",
+  "files": [
+    {
+      "game": "drive-mad-200",
+      "path": "cover.jpg",
+      "url": "https://raw.githubusercontent.com/SnakierdoorCode/GAMES/eb0f84b069135be2e87f65901114f98cca325174/RIPS/poki/Drivemad/webapp/cover.jpg",
+      "size": 16724,
+      "bytes": 16724,
+      "sha256": "31b97a9b8177eb9b0f52ab38e72b1e62834ce3f690ffa824c7027858fbb4155e"
+    },
+    {
+      "game": "drive-mad-200",
+      "path": "fancade.css",
+      "url": "https://raw.githubusercontent.com/SnakierdoorCode/GAMES/eb0f84b069135be2e87f65901114f98cca325174/RIPS/poki/Drivemad/webapp/fancade.css",
+      "size": 40409,
+      "bytes": 40409,
+      "sha256": "4b8d50647a4c7ff8b3b245ecf364cf4b911e7b629ce32cdd2ed5673bdbd36710"
+    },
+    {
+      "game": "drive-mad-200",
+      "path": "index.data",
+      "url": "https://raw.githubusercontent.com/SnakierdoorCode/GAMES/eb0f84b069135be2e87f65901114f98cca325174/RIPS/poki/Drivemad/webapp/index.data",
+      "size": 2793084,
+      "bytes": 2793084,
+      "sha256": "adb98f74a63c9d5d0284b1506bbda7554b8dc8fbb198939f9251418acd23b122"
+    },
+    {
+      "game": "drive-mad-200",
+      "path": "index.js",
+      "url": "https://raw.githubusercontent.com/SnakierdoorCode/GAMES/eb0f84b069135be2e87f65901114f98cca325174/RIPS/poki/Drivemad/webapp/index.js",
+      "size": 299517,
+      "bytes": 299517,
+      "sha256": "58a0a8d632a33cac3c490a8513341e3f191aa6a8c00942360df09e56183dfa11"
+    },
+    {
+      "game": "drive-mad-200",
+      "path": "index.wasm",
+      "url": "https://raw.githubusercontent.com/SnakierdoorCode/GAMES/eb0f84b069135be2e87f65901114f98cca325174/RIPS/poki/Drivemad/webapp/index.wasm",
+      "size": 2152407,
+      "bytes": 2152407,
+      "sha256": "cfe6643685af756cc7dc38c0abdbc1359ff9bfbcbffbe50ba69cffaca38d0e0f"
+    },
+    {
+      "game": "drive-mad-200",
+      "path": "source_min.js",
+      "url": "https://raw.githubusercontent.com/SnakierdoorCode/GAMES/eb0f84b069135be2e87f65901114f98cca325174/RIPS/poki/Drivemad/webapp/source_min.js",
+      "size": 35352,
+      "bytes": 35352,
+      "sha256": "b22224693387c0f6f5857ab121142d89f2db09f9cb24f4278492456dc40e0ec5"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "bundle.js",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/bundle.js",
+      "size": 1216817,
+      "bytes": 1216817,
+      "sha256": "1022ae002395b485b3d213a0ed186bf13014f2662288f8f12d5c4a8342843a5e"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "fonts/JUNEGULL.ttf",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/fonts/JUNEGULL.ttf",
+      "size": 95764,
+      "bytes": 95764,
+      "sha256": "69bf2de67ef7d52c440776c4df1d2c274b1520e74512c1225ef2c338aed5d2dd"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "fonts/Odin-Rounded-Bold.ttf",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/fonts/Odin-Rounded-Bold.ttf",
+      "size": 100572,
+      "bytes": 100572,
+      "sha256": "702e8ac810bd69f52b98dcb42a21f2ec0b760cc2983fe708d4566179b7dd38eb"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/01434c96a36c2c33d787073809c13b8b-CHAR_SuperStick_Miniature.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/01434c96a36c2c33d787073809c13b8b-CHAR_SuperStick_Miniature.png",
+      "size": 4982,
+      "bytes": 4982,
+      "sha256": "b264859e812a863a8e01a8147be8795d9694abe5f5f7da085821eb1fceffb0fa"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/03b7dd5d1ae7134731c278c21bb06289-CHAR_EvilStick.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/03b7dd5d1ae7134731c278c21bb06289-CHAR_EvilStick.png",
+      "size": 69546,
+      "bytes": 69546,
+      "sha256": "3542b56a8e29451017a026e4c415154162e0e63d955660d2b192998e40eb976f"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/040f73e99e3473c54f2c9a9f1d88ec9f-CHAR_HotDog_Miniature.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/040f73e99e3473c54f2c9a9f1d88ec9f-CHAR_HotDog_Miniature.png",
+      "size": 4670,
+      "bytes": 4670,
+      "sha256": "352641fc5bec3534d9ea09280bda87645c15aec0374d6492b2e8469df7f820dd"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/04184d3d7203cb3de14a0a404a84bf97-CHAR_Classic_Miniature.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/04184d3d7203cb3de14a0a404a84bf97-CHAR_Classic_Miniature.png",
+      "size": 3946,
+      "bytes": 3946,
+      "sha256": "50b4867b3735d138d75db29c222b63957572f4efbde111d083b4ab9d36632421"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/1635fd44544c14a10472da2ec5d39197-madbox_blackBG.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/1635fd44544c14a10472da2ec5d39197-madbox_blackBG.png",
+      "size": 4676,
+      "bytes": 4676,
+      "sha256": "485172013ebbf96558c6e40c1ece9e2e1246e2ac0a9826f0b42e59ca5634edfc"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/1f8794216bbd48e1185deeeafd38e37f-CHAR_AngelStick.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/1f8794216bbd48e1185deeeafd38e37f-CHAR_AngelStick.png",
+      "size": 90774,
+      "bytes": 90774,
+      "sha256": "768e8cf504432180203e2297451bcab8875f512e7a79a32be5cecc0a1dedcf05"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/27f62cb7fcc15256d379f7e940d7fc35-titlepow2.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/27f62cb7fcc15256d379f7e940d7fc35-titlepow2.png",
+      "size": 11410,
+      "bytes": 11410,
+      "sha256": "11bf73929a9a85e6c3d58d989c3a63532a1048ec8480597f46a9a45e9aa5984a"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/28506e14838e4d45f80d079fe1d2b110-CHAR_Unicorn_Miniature.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/28506e14838e4d45f80d079fe1d2b110-CHAR_Unicorn_Miniature.png",
+      "size": 4496,
+      "bytes": 4496,
+      "sha256": "cc238e44ff1567d2658b8d31e66d184662a1f0ac6d6fb2b1fd46d723aab52a74"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/2c29c41a85e52e34092591b37aaaa278-CHAR_Sheep.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/2c29c41a85e52e34092591b37aaaa278-CHAR_Sheep.png",
+      "size": 84874,
+      "bytes": 84874,
+      "sha256": "df8244eb5f307644bbb14a3422207819c70c64dc0bda32e596d8c54ec706aa0f"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/2d47eed71e4381405080714e00ec6ad9-CHAR_EvilStick_Miniature.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/2d47eed71e4381405080714e00ec6ad9-CHAR_EvilStick_Miniature.png",
+      "size": 4432,
+      "bytes": 4432,
+      "sha256": "fa2b58a2623bb4bf89b5d452320abc13f0af089b67761e836353fa9516556309"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/325db0a37f265c4934bbe2dd1e2f3d3f-CHAR_KingStick.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/325db0a37f265c4934bbe2dd1e2f3d3f-CHAR_KingStick.png",
+      "size": 56536,
+      "bytes": 56536,
+      "sha256": "f1cfedcf140d2c402ac6f5a370e9782f4e6cf44b6ab228d668309648759be27f"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/34b2b8621726d53802db6f864b49cd90-CHAR_TikiMan.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/34b2b8621726d53802db6f864b49cd90-CHAR_TikiMan.png",
+      "size": 110844,
+      "bytes": 110844,
+      "sha256": "2326760e43012771a97821667dc0cd6a6bce10dc47df20a1d6f024ae227ba414"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/368f37cb016283b9e9dee8c14fab9ad4-CHAR_Plant.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/368f37cb016283b9e9dee8c14fab9ad4-CHAR_Plant.png",
+      "size": 81492,
+      "bytes": 81492,
+      "sha256": "b9548b4d196d8dec2a10518df954cfc40a5e8863bf208b4d5f21749cd5127bad"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/3a44cbb3a12ca246c94cc8a421f62a9a-CHAR_Banana_Miniature.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/3a44cbb3a12ca246c94cc8a421f62a9a-CHAR_Banana_Miniature.png",
+      "size": 5522,
+      "bytes": 5522,
+      "sha256": "39b17cfef92278c2559b0f7b6afeb9e6ef385bbbdcbeac9d1e90b6dcc9dec86a"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/3de7d310811b58b61509ccdbc6d52797-CHAR_Ninja.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/3de7d310811b58b61509ccdbc6d52797-CHAR_Ninja.png",
+      "size": 81222,
+      "bytes": 81222,
+      "sha256": "b318a0944fb590d8574f8d5d74778cf554bfdcdf1e434dbc2d3e7030a3cdc11d"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/3e903b257d861f09cba9b42a601309c2-CHAR_Classic.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/3e903b257d861f09cba9b42a601309c2-CHAR_Classic.png",
+      "size": 100258,
+      "bytes": 100258,
+      "sha256": "0dd76f72ba68c91d09bc1bd153393c221074075581b96668dede81812dcc848f"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/3f8e3b577ebcb0720aa183ffa614f39f-CHAR_StickOuech_Miniature.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/3f8e3b577ebcb0720aa183ffa614f39f-CHAR_StickOuech_Miniature.png",
+      "size": 3564,
+      "bytes": 3564,
+      "sha256": "7c7e6d6e064678c8fc0af9717a2eb9ae40343ecc7805785de6d7c1f7cf7589ec"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/42d5a0d39256b37cf6708139269f3c03-CHAR_Momie_Miniature.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/42d5a0d39256b37cf6708139269f3c03-CHAR_Momie_Miniature.png",
+      "size": 4556,
+      "bytes": 4556,
+      "sha256": "548f90b109bd3416e8fa40905c3b83b5e2192386fc39a20f6ac42d49bc2824a3"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/43373af2c85cc40390455124c8916b67-BumperLarge.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/43373af2c85cc40390455124c8916b67-BumperLarge.png",
+      "size": 6734,
+      "bytes": 6734,
+      "sha256": "176a014949f5b226a099fdff0a7af8814a2131cfee6878afbc36a2a3a76a8b1c"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/44c268a5c1540584f0d010b1c5ef9a7d-CHAR_TikiMan_Miniature.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/44c268a5c1540584f0d010b1c5ef9a7d-CHAR_TikiMan_Miniature.png",
+      "size": 6274,
+      "bytes": 6274,
+      "sha256": "fcc8edc7468bc31cd3a0412c63dc6cd0e7e4fbcf954c8a7a019dfc6ce953df45"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/48b008015901097a88b7803f4ad868da-title.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/48b008015901097a88b7803f4ad868da-title.png",
+      "size": 11278,
+      "bytes": 11278,
+      "sha256": "6fc34f5c06e407378ef87dea9b8d7788333a42964534cc3cae2cad169577ee0b"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/49e3dae36bca650873d849bb87b3890b-CHAR_SuperStick.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/49e3dae36bca650873d849bb87b3890b-CHAR_SuperStick.png",
+      "size": 69488,
+      "bytes": 69488,
+      "sha256": "ad88de7d9ebb9261779fd37437b11194900c9345f1fa17cc91acd815dbbcea51"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/4ad6740ee1c9057ba7ed74460be8950a-CHAR_RobotMan_Miniature.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/4ad6740ee1c9057ba7ed74460be8950a-CHAR_RobotMan_Miniature.png",
+      "size": 3496,
+      "bytes": 3496,
+      "sha256": "caf900bff6fe50393935573a91089058ba67eca7c821fa35c778c94a7d0052d7"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/4f337cbf23b4fd91307352b5f9a2d5de-CHAR_LemonMan.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/4f337cbf23b4fd91307352b5f9a2d5de-CHAR_LemonMan.png",
+      "size": 62132,
+      "bytes": 62132,
+      "sha256": "0c0a8755f15aa2b406a12810872e2fd3e00a899c6fbf10d28f5723bbe8a6d9f1"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/50a9bb3e272fc5be76bc8968f704e959-FinishPlatform.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/50a9bb3e272fc5be76bc8968f704e959-FinishPlatform.png",
+      "size": 8724,
+      "bytes": 8724,
+      "sha256": "17024b344c2cbbcc349f54165ee567caabc593c64bdd6a21e2e09e9bf444cf79"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/54e99c08dfada2fdd1e3b94b699360a4-btn_play.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/54e99c08dfada2fdd1e3b94b699360a4-btn_play.png",
+      "size": 5846,
+      "bytes": 5846,
+      "sha256": "93d3b855772522cbda6b46109635f7a48f17324eced03c3bd1823e2e72888553"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/5eb119962664142b51b839f8ffc53e15-CHAR_RainbowStick.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/5eb119962664142b51b839f8ffc53e15-CHAR_RainbowStick.png",
+      "size": 41764,
+      "bytes": 41764,
+      "sha256": "0bda384f1609d916d5cafd823ada1c91a1261c2e454bc7797ef6a587594e7e4e"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/601a0de398a32bd53366c6fee57ea531-CHAR_Dragon_Miniature.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/601a0de398a32bd53366c6fee57ea531-CHAR_Dragon_Miniature.png",
+      "size": 4362,
+      "bytes": 4362,
+      "sha256": "934808734c387319c77d87b831680d2e5e7d0d7104d1da825466d2d8755af8e3"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/61f8a43a4891731ae3b68bb41346767f-CHAR_KingStick_Miniature.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/61f8a43a4891731ae3b68bb41346767f-CHAR_KingStick_Miniature.png",
+      "size": 5620,
+      "bytes": 5620,
+      "sha256": "63ed7a1254a3ed0cb8346c8848021a826e5b0c5714d7cc32344f5d4701b83a8c"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/77faf6c9730991489534659f010dfa9b-CHAR_Cactus_Miniature.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/77faf6c9730991489534659f010dfa9b-CHAR_Cactus_Miniature.png",
+      "size": 4844,
+      "bytes": 4844,
+      "sha256": "f11c06e99a902986a90dcf82796e8eb1f40807e846e6a737f0a7924573d25649"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/78696f12a3c6e8ed46cc5184cc505bcb-CHAR_Banana.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/78696f12a3c6e8ed46cc5184cc505bcb-CHAR_Banana.png",
+      "size": 85978,
+      "bytes": 85978,
+      "sha256": "8f5ecf1370831a1e8d250a9da56134bb0e82ee6b67728efa71ca31598dd5e6ea"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/7b99e73b8249767bd829cd4c07f9d0ac-CHAR_Burger.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/7b99e73b8249767bd829cd4c07f9d0ac-CHAR_Burger.png",
+      "size": 74566,
+      "bytes": 74566,
+      "sha256": "5b4c2ac9eb0090e2c3951d3a604c0e814d70e7ee2a77b679fd8159cc7bf5f74f"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/82d481b0f0594b10f47878452ccb3f6e-CHAR_RobotMan.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/82d481b0f0594b10f47878452ccb3f6e-CHAR_RobotMan.png",
+      "size": 67122,
+      "bytes": 67122,
+      "sha256": "d5452b0779c61411e2bd962ed34123aaa82a093b7d32dd5973ca4711791ca235"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/857eb4f13173bab620d058806de00f44-CHAR_Momie.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/857eb4f13173bab620d058806de00f44-CHAR_Momie.png",
+      "size": 43028,
+      "bytes": 43028,
+      "sha256": "73c567437b825c1588f48300b540834ace69d04f3f2380d4d6556c7a137f6c38"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/8aca225d45e83ac265aec132085a8b71-CHAR_Dragon.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/8aca225d45e83ac265aec132085a8b71-CHAR_Dragon.png",
+      "size": 79340,
+      "bytes": 79340,
+      "sha256": "fc6f6022a39816d0a8da049ccc59ac8302b7a7f36b49aa22f02f8210f0aca05c"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/8bcf52d4fa476d7409be921ceabea58b-CHAR_Unicorn.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/8bcf52d4fa476d7409be921ceabea58b-CHAR_Unicorn.png",
+      "size": 91176,
+      "bytes": 91176,
+      "sha256": "f087ba065e11dd19080c9ed228f2f6b8a884dac795884685f6ae315a514453e4"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/8c92b88b23a65aece8ad09c9fb12a398-B_PlayButton.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/8c92b88b23a65aece8ad09c9fb12a398-B_PlayButton.png",
+      "size": 2680,
+      "bytes": 2680,
+      "sha256": "4fe261def5f4fbd1df2bbac312655f3c7884500fa3df38a513aaec2352b87423"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/8d8328c8a5f7e4e701d5a1c98ff4660b-CHAR_Corgi.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/8d8328c8a5f7e4e701d5a1c98ff4660b-CHAR_Corgi.png",
+      "size": 67320,
+      "bytes": 67320,
+      "sha256": "fc94a2fb432df2a5dba0111fe6cb0d1352ac105a1aa8b620c9044dfe1ad0b6e7"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/8e1269876513676187aec62722d9c236-CHAR_RainbowStick_Miniature.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/8e1269876513676187aec62722d9c236-CHAR_RainbowStick_Miniature.png",
+      "size": 4242,
+      "bytes": 4242,
+      "sha256": "19feca2b9857ccea251d6033e19104c85b47fb94a20009fe94d83f3877483755"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/8fa30d5272fb19c67d5e279222f7b794-CHAR_Burger_Miniature.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/8fa30d5272fb19c67d5e279222f7b794-CHAR_Burger_Miniature.png",
+      "size": 4150,
+      "bytes": 4150,
+      "sha256": "8a7deb248c494ccc33b4e3429dcbe4700df43ce57291536843de464db05ad386"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/93b6dcc1155241b085d711c509eaeafa-CHAR_StickPlant.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/93b6dcc1155241b085d711c509eaeafa-CHAR_StickPlant.png",
+      "size": 74128,
+      "bytes": 74128,
+      "sha256": "e1fe1e941824c7836d4814046a96e9989d66b693dbaab4342cf954450b0eb9bf"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/93ff3fc5d168e31f731739824e0659b3-SHOP_UI0005.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/93ff3fc5d168e31f731739824e0659b3-SHOP_UI0005.png",
+      "size": 13936,
+      "bytes": 13936,
+      "sha256": "45c089aea96bf894ff1a9552924a23c67ba85c7dae379461626a88dc29df33ea"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/95eae8386a9fa35681d9259a90cfe08e-CHAR_Sheep_Miniature.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/95eae8386a9fa35681d9259a90cfe08e-CHAR_Sheep_Miniature.png",
+      "size": 4454,
+      "bytes": 4454,
+      "sha256": "a4251dbe811abcd96cbb72a096c995e6809d3704d5e4a58140eae5fdcc63f22b"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/a05fd91e4801f756cf9f0dcb4e5517f8-CHAR_Harry_Miniature.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/a05fd91e4801f756cf9f0dcb4e5517f8-CHAR_Harry_Miniature.png",
+      "size": 4832,
+      "bytes": 4832,
+      "sha256": "1fcfe24656c16393819f5fb84144cee89185e2eaedd6eb18536bbc385d06a81c"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/a5940ffe13ef294f944076aa73ef715a-CHAR_StickPlant_Miniature.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/a5940ffe13ef294f944076aa73ef715a-CHAR_StickPlant_Miniature.png",
+      "size": 4504,
+      "bytes": 4504,
+      "sha256": "d7693533de84fe746ee7b28358c3e6c8a7e1b7be81942c88c953e6bce904be3a"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/b29eb22ba46e706f4964c7becd276ae2-CHAR_Panda.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/b29eb22ba46e706f4964c7becd276ae2-CHAR_Panda.png",
+      "size": 77616,
+      "bytes": 77616,
+      "sha256": "caae5cbe70360bba926afd059b2f8c628339d24ae9762e8c64255ca7290566b5"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/b5716296e3556e7ba7293148c682d305-CHAR_LemonMan_Miniature.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/b5716296e3556e7ba7293148c682d305-CHAR_LemonMan_Miniature.png",
+      "size": 4916,
+      "bytes": 4916,
+      "sha256": "8edde4bc28bc5a3081955e71d223c95ce24e62972da398ed8387fe1706e4aa28"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/b6a61ef922faf37de190abe915c17dec-FX_Spawn.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/b6a61ef922faf37de190abe915c17dec-FX_Spawn.png",
+      "size": 24572,
+      "bytes": 24572,
+      "sha256": "d1d0a1a6826bdae237b2ea449585e5d26b3339cd75cc7db8e0e901f1823055f0"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/c40aa8ce16dc9ca63a65736aa1123119-CHAR_Ninja_Miniature.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/c40aa8ce16dc9ca63a65736aa1123119-CHAR_Ninja_Miniature.png",
+      "size": 4602,
+      "bytes": 4602,
+      "sha256": "6b0ba075059d9311bbbe99886f70d1e5805f01a6e16bd660beca4a69f1f968b8"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/c8266212e222c99b3f36be97519fe984-CHAR_Cactus.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/c8266212e222c99b3f36be97519fe984-CHAR_Cactus.png",
+      "size": 70250,
+      "bytes": 70250,
+      "sha256": "72b74040ca183d2cb6a45488120b3ce62c0a9a907f0b6efa3bd2bebc0ff70db7"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/cb00f3da7bca38a121a28feac4b4d9ea-CHAR_HotDog.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/cb00f3da7bca38a121a28feac4b4d9ea-CHAR_HotDog.png",
+      "size": 55230,
+      "bytes": 55230,
+      "sha256": "4cbb5fb73f6b659f0edcf3e41c50faaa9c25ef896a0b37d8759a4b15333bdfba"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/dc7ebdf3f8d4dcb71c7a59bbf3d11619-CHAR_StickOuech.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/dc7ebdf3f8d4dcb71c7a59bbf3d11619-CHAR_StickOuech.png",
+      "size": 55022,
+      "bytes": 55022,
+      "sha256": "a26101e4d2ac679830553ffba1503f05d0874f0eb9e727800e9b02ceb855eab5"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/e05408b9bd045ed3e43a969146823019-CHAR_AngelStick_Miniature.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/e05408b9bd045ed3e43a969146823019-CHAR_AngelStick_Miniature.png",
+      "size": 4730,
+      "bytes": 4730,
+      "sha256": "173a4626411bbe47b0e9849861ef51f39cb8ff0b4ee4b5985f3b36e72d64c05e"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/fac3f46ae48d845f47e31b60b8ea3127-CHAR_Plant_Miniature.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/fac3f46ae48d845f47e31b60b8ea3127-CHAR_Plant_Miniature.png",
+      "size": 6634,
+      "bytes": 6634,
+      "sha256": "c024e5c868472665818ab820cb35e295d3857f328bd02e259a10f18a640c4b1f"
+    },
+    {
+      "game": "stickman-hook",
+      "path": "images/fcd3dbdb6348beb40a3122f7eeae8cbd-CHAR_Panda_Miniature.png",
+      "url": "https://raw.githubusercontent.com/taskmaster773/google-class/60509e8164a239d3285f7700518d7b5c6a396cb8/stickman-hook/images/fcd3dbdb6348beb40a3122f7eeae8cbd-CHAR_Panda_Miniature.png",
+      "size": 4770,
+      "bytes": 4770,
+      "sha256": "59826130796872c6a4ddf1452c73543955556915410b2878b0bb382170df3093"
+    },
+    {
+      "game": "level-devil",
+      "path": "Level Devil.js",
+      "url": "https://raw.githubusercontent.com/gameinclassroom/level-devil/0a85f5b32454a8628d8f09c86a262618b8bb7cd3/Level%20Devil.js",
+      "size": 2846900,
+      "bytes": 2846900,
+      "sha256": "6c9359d87a517504056e5f5af1743957587feff1def21dd09f73344a1d7d5324"
+    },
+    {
+      "game": "level-devil",
+      "path": "assets/sfx/sound-565.mp3",
+      "url": "https://raw.githubusercontent.com/gameinclassroom/level-devil/0a85f5b32454a8628d8f09c86a262618b8bb7cd3/assets/sfx/sound-565.mp3",
+      "size": 3134,
+      "bytes": 3134,
+      "sha256": "70c19b43081c722ab26833b49046054ac3626c6f3b15a596dfafabde6b6d4d27"
+    },
+    {
+      "game": "level-devil",
+      "path": "assets/sfx/sound-566.mp3",
+      "url": "https://raw.githubusercontent.com/gameinclassroom/level-devil/0a85f5b32454a8628d8f09c86a262618b8bb7cd3/assets/sfx/sound-566.mp3",
+      "size": 8150,
+      "bytes": 8150,
+      "sha256": "9e60d8b131b558d82234a40060005c608322edb4bb2e8b17b4d1ddae0b25c7a2"
+    },
+    {
+      "game": "level-devil",
+      "path": "assets/sfx/sound-568.mp3",
+      "url": "https://raw.githubusercontent.com/gameinclassroom/level-devil/0a85f5b32454a8628d8f09c86a262618b8bb7cd3/assets/sfx/sound-568.mp3",
+      "size": 16300,
+      "bytes": 16300,
+      "sha256": "00e021690ee9d5f52b98f235b4d1e28bb5261cf9a0ede643568fb37f7dba90c5"
+    },
+    {
+      "game": "level-devil",
+      "path": "assets/sfx/sound-720.mp3",
+      "url": "https://raw.githubusercontent.com/gameinclassroom/level-devil/0a85f5b32454a8628d8f09c86a262618b8bb7cd3/assets/sfx/sound-720.mp3",
+      "size": 1567,
+      "bytes": 1567,
+      "sha256": "abf4ec239a237cb5855b298589a7a728b6bc00dc469e91c45fb6b8fbaaab9083"
+    },
+    {
+      "game": "level-devil",
+      "path": "assets/sfx/sound-721.mp3",
+      "url": "https://raw.githubusercontent.com/gameinclassroom/level-devil/0a85f5b32454a8628d8f09c86a262618b8bb7cd3/assets/sfx/sound-721.mp3",
+      "size": 1880,
+      "bytes": 1880,
+      "sha256": "209fa4c05b98590220b66a350728bbf63f024aac2f465dc717648b56bad2e91d"
+    },
+    {
+      "game": "level-devil",
+      "path": "assets/sfx/sound-726.mp3",
+      "url": "https://raw.githubusercontent.com/gameinclassroom/level-devil/0a85f5b32454a8628d8f09c86a262618b8bb7cd3/assets/sfx/sound-726.mp3",
+      "size": 5955,
+      "bytes": 5955,
+      "sha256": "104be40c1df598283037787215e849ddab83b2ee919651d7116c6158461d6407"
+    },
+    {
+      "game": "level-devil",
+      "path": "assets/sfx/sound-727.mp3",
+      "url": "https://raw.githubusercontent.com/gameinclassroom/level-devil/0a85f5b32454a8628d8f09c86a262618b8bb7cd3/assets/sfx/sound-727.mp3",
+      "size": 2821,
+      "bytes": 2821,
+      "sha256": "5f252ed834becc8a6c3db87fa889ec9aa6978c407884aef332f7deae25920b3a"
+    },
+    {
+      "game": "level-devil",
+      "path": "assets/sfx/sound-730.mp3",
+      "url": "https://raw.githubusercontent.com/gameinclassroom/level-devil/0a85f5b32454a8628d8f09c86a262618b8bb7cd3/assets/sfx/sound-730.mp3",
+      "size": 9090,
+      "bytes": 9090,
+      "sha256": "1b59ad130bce76cfe054127425db5465e38aea8b38122458c90428b96989da9c"
+    },
+    {
+      "game": "level-devil",
+      "path": "assets/sfx/sound-731.mp3",
+      "url": "https://raw.githubusercontent.com/gameinclassroom/level-devil/0a85f5b32454a8628d8f09c86a262618b8bb7cd3/assets/sfx/sound-731.mp3",
+      "size": 3134,
+      "bytes": 3134,
+      "sha256": "93c960fb6c8bbcdbae80b1e6243f0bbc077adf2f1f7f432c3c35a1a9fe118eb6"
+    },
+    {
+      "game": "level-devil",
+      "path": "assets/sfx/sound-732.mp3",
+      "url": "https://raw.githubusercontent.com/gameinclassroom/level-devil/0a85f5b32454a8628d8f09c86a262618b8bb7cd3/assets/sfx/sound-732.mp3",
+      "size": 2507,
+      "bytes": 2507,
+      "sha256": "cef942121c665cc21a5399d14ae5f124c146634cdb71efde5fdc10f0c2d309de"
+    },
+    {
+      "game": "level-devil",
+      "path": "assets/sfx/sound-733.mp3",
+      "url": "https://raw.githubusercontent.com/gameinclassroom/level-devil/0a85f5b32454a8628d8f09c86a262618b8bb7cd3/assets/sfx/sound-733.mp3",
+      "size": 5015,
+      "bytes": 5015,
+      "sha256": "8c8a961de00384545390c7df43004c1f06a800fbe142a397f339ad1f30e7d454"
+    },
+    {
+      "game": "level-devil",
+      "path": "assets/sfx/sound-734.mp3",
+      "url": "https://raw.githubusercontent.com/gameinclassroom/level-devil/0a85f5b32454a8628d8f09c86a262618b8bb7cd3/assets/sfx/sound-734.mp3",
+      "size": 9717,
+      "bytes": 9717,
+      "sha256": "5749473edf0afb2bfe81b7527fec6729786f5d75f3f14cdcd06a7e1bb6ba8bbf"
+    },
+    {
+      "game": "level-devil",
+      "path": "assets/sfx/sound-735.mp3",
+      "url": "https://raw.githubusercontent.com/gameinclassroom/level-devil/0a85f5b32454a8628d8f09c86a262618b8bb7cd3/assets/sfx/sound-735.mp3",
+      "size": 4075,
+      "bytes": 4075,
+      "sha256": "06da1252861f36d74f95646d8004a902196a97ca86872cf5534520f745e00b5a"
+    },
+    {
+      "game": "level-devil",
+      "path": "assets/sfx/sound-736.mp3",
+      "url": "https://raw.githubusercontent.com/gameinclassroom/level-devil/0a85f5b32454a8628d8f09c86a262618b8bb7cd3/assets/sfx/sound-736.mp3",
+      "size": 10971,
+      "bytes": 10971,
+      "sha256": "b66c16703d79b96a6d03a11120db78ab04c8002b01f67e9c6782d5909ac7b5c8"
+    },
+    {
+      "game": "level-devil",
+      "path": "assets/sfx/sound-741.mp3",
+      "url": "https://raw.githubusercontent.com/gameinclassroom/level-devil/0a85f5b32454a8628d8f09c86a262618b8bb7cd3/assets/sfx/sound-741.mp3",
+      "size": 2507,
+      "bytes": 2507,
+      "sha256": "cef942121c665cc21a5399d14ae5f124c146634cdb71efde5fdc10f0c2d309de"
+    },
+    {
+      "game": "level-devil",
+      "path": "assets/sfx/sound-742.mp3",
+      "url": "https://raw.githubusercontent.com/gameinclassroom/level-devil/0a85f5b32454a8628d8f09c86a262618b8bb7cd3/assets/sfx/sound-742.mp3",
+      "size": 11284,
+      "bytes": 11284,
+      "sha256": "54c466334e79b72f18ddf777bbef35e6bce33bfbe5a427a910d29562ed3886a8"
+    },
+    {
+      "game": "level-devil",
+      "path": "lib/default.pak",
+      "url": "https://raw.githubusercontent.com/gameinclassroom/level-devil/0a85f5b32454a8628d8f09c86a262618b8bb7cd3/lib/default.pak",
+      "size": 797123,
+      "bytes": 797123,
+      "sha256": "7eb8d774f795d1eb919ecfaf6f44e63e4385bd2b0076258b87e587fe06749361"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/atlases/x1/cars_game.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/atlases/x1/cars_game.json",
+      "size": 6346,
+      "bytes": 6346,
+      "sha256": "9ef80474e8b68a0b1b7222db92d9dd779bdf75b310f4a41001c802878659bf6e"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/atlases/x1/cars_game.png",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/atlases/x1/cars_game.png",
+      "size": 54243,
+      "bytes": 54243,
+      "sha256": "ea415a3b11ba7cf35afbaa458bbe9c54703eff3c8a4e0292dd1e0438435f428e"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/atlases/x1/garage.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/atlases/x1/garage.json",
+      "size": 8771,
+      "bytes": 8771,
+      "sha256": "9fc946bf441b89f6b76cfc11e2829e3a35c6524e50484046db51435d401768c1"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/atlases/x1/garage.png",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/atlases/x1/garage.png",
+      "size": 782186,
+      "bytes": 782186,
+      "sha256": "911153cd71f56a10df3b40da776bdba22ddd130d1dbafa7cd6fa819ebdb6fa61"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/atlases/x1/theme0.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/atlases/x1/theme0.json",
+      "size": 25488,
+      "bytes": 25488,
+      "sha256": "bffb02f274cd7dcf71ccbd831e0d29808d5732edfde67e956ff2f3472b0bf963"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/atlases/x1/theme0.png",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/atlases/x1/theme0.png",
+      "size": 686250,
+      "bytes": 686250,
+      "sha256": "c63b8316a3dce9c26fd016abb95d2575fb2262349d46a197e31521c6417fb73c"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/atlases/x1/theme1.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/atlases/x1/theme1.json",
+      "size": 30422,
+      "bytes": 30422,
+      "sha256": "b76ca37524bbbe0af452ce9eec73bd12f4262a5c1e22dc7d54bd1cadd4985960"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/atlases/x1/theme1.png",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/atlases/x1/theme1.png",
+      "size": 788352,
+      "bytes": 788352,
+      "sha256": "a883d884e8c14cd258c2136b6bdfe59a111b1d019dc0203da10a42a43909f777"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/atlases/x1/theme2.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/atlases/x1/theme2.json",
+      "size": 26163,
+      "bytes": 26163,
+      "sha256": "79ed7f38d65084932d9e63cd05b35eedb49b731fbeeb537887eec1815555cd61"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/atlases/x1/theme2.png",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/atlases/x1/theme2.png",
+      "size": 493798,
+      "bytes": 493798,
+      "sha256": "087be997261d90571cff8dfee95cea6274fe3bb4458a06be32abfcc19ad9cf37"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/box2dweb/dragonBones.min.js",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/box2dweb/dragonBones.min.js",
+      "size": 189336,
+      "bytes": 189336,
+      "sha256": "82fd9eb27fc120de11eff1204ecc39c07cd471dbcd113f881e71900b413be779"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/css/AllerDisplay.css",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/css/AllerDisplay.css",
+      "size": 457,
+      "bytes": 457,
+      "sha256": "8f2ccccc7534eb3fc6ead4e0eacf42611ffc745561a5a3eb10393ed2f7d72dec"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/css/CfCrackBold.css",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/css/CfCrackBold.css",
+      "size": 461,
+      "bytes": 461,
+      "sha256": "7f89737b0f4bef53f936af88edcdf10ae41a43ce849f271a1f95edfa0b3809c8"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/css/app.css",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/css/app.css",
+      "size": 1946,
+      "bytes": 1946,
+      "sha256": "ad8abcc6a736f7a6e65facbaaae11b731a4e9e1dcfc5c878c9f545dab4cad01a"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/css/impact.css",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/css/impact.css",
+      "size": 396,
+      "bytes": 396,
+      "sha256": "a898d6dc85ca1dfa6d0eef7db47593ed3d4ac21c36e5d53132538ed4a6b72fcb"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/fonts/AllerDisplay/AllerDisplay.woff",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/fonts/AllerDisplay/AllerDisplay.woff",
+      "size": 13996,
+      "bytes": 13996,
+      "sha256": "c8669779da3e34ddaca97b765de5ff83618faf377390538df4e597a9700f0a1a"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/fonts/CfCrackBold/cfcrackandbold.woff",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/fonts/CfCrackBold/cfcrackandbold.woff",
+      "size": 57060,
+      "bytes": 57060,
+      "sha256": "3cbf3bb4cd4d86796929c03bd4dc1e57d64876db341c9072b3c86090bf5c4ca8"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/fonts/Impact/impact.woff",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/fonts/Impact/impact.woff",
+      "size": 68564,
+      "bytes": 68564,
+      "sha256": "a238b1ca4def2588d3298b1e595cd186c6e8451fc3ce1b163502c784ac94d1e9"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/images/rotate.png",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/images/rotate.png",
+      "size": 5725,
+      "bytes": 5725,
+      "sha256": "90bb75919d5050341f4e3286ee051e8091b35ffbe944ac6fbb034ef2ba1f2dc4"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/images/x1/bikes_texture.png",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/images/x1/bikes_texture.png",
+      "size": 48793,
+      "bytes": 48793,
+      "sha256": "6a23c1f67f608aecae8f3dbfd039a4c0694c7c11a50d066092d7416e739b96a5"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/images/x1/menu_texture.png",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/images/x1/menu_texture.png",
+      "size": 140752,
+      "bytes": 140752,
+      "sha256": "7d95a730f4fead9dadc62f486fb1b3abd070bbedb47f7a5ccce965cbee8afdb3"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/1.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/1.json",
+      "size": 949,
+      "bytes": 949,
+      "sha256": "5f49447eb98a69168823b1ab9e9f73f014830dfa1615731c1f64e6ec7163a7d7"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/bike.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/bike.json",
+      "size": 1236,
+      "bytes": 1236,
+      "sha256": "93dd18dee439742adb066d0cab9f8ce8a6694779f36290d38cb2fa88dc667be0"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/bikes_skeleton.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/bikes_skeleton.json",
+      "size": 38256,
+      "bytes": 38256,
+      "sha256": "a64c560a03372f666f169f580f00ea0034b7d7cdfd62933bd849487de457c54c"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/bikes_texture.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/bikes_texture.json",
+      "size": 3327,
+      "bytes": 3327,
+      "sha256": "ff7fd9ee5108191519880af0eac3f05e5e92e9142de37c92f517add06e6c33dc"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/map1.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/map1.json",
+      "size": 29469,
+      "bytes": 29469,
+      "sha256": "ca4a9ca979feb4b90ad70ac1535801a0cb7b3e174543c5630a8e5af6a65134b2"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/map10.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/map10.json",
+      "size": 29195,
+      "bytes": 29195,
+      "sha256": "502460e6886ae1fb3a3f47cc958890d09c9be99eb21d28ab63144df677a68a59"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/map11.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/map11.json",
+      "size": 39982,
+      "bytes": 39982,
+      "sha256": "2e054dbc92d047fa64bd5500c58b76f3a068eb935cf328cf91f635accc690238"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/map12.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/map12.json",
+      "size": 16484,
+      "bytes": 16484,
+      "sha256": "14cdc52c22bf73e989fff540007782c4decda79e81a629158421f0e5a2d08505"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/map13.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/map13.json",
+      "size": 25411,
+      "bytes": 25411,
+      "sha256": "59144a3b6e39121037a0ce9d94fe870aa24b01e5e7bd379bb516f8b7adc85923"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/map14.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/map14.json",
+      "size": 38364,
+      "bytes": 38364,
+      "sha256": "4b1a2831521928c56a8496eb1d2ebdcaad6a16a9065b3b7e5e8e7a5b05885c2d"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/map15.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/map15.json",
+      "size": 27920,
+      "bytes": 27920,
+      "sha256": "1401dc84aea39dd4836cf5a370b76a9ceffb44ba131cf25a9dbe0d01e1b1ac1e"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/map16.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/map16.json",
+      "size": 35596,
+      "bytes": 35596,
+      "sha256": "9e94515664bca8d9fca3f7b1d3a7f4aa0ac756a25336d368daf884d7b670998c"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/map17.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/map17.json",
+      "size": 22713,
+      "bytes": 22713,
+      "sha256": "ec0e2c76ccac9a0d08352d206c4165d7e66aedb4c08dd3b651d32aec3a60aa73"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/map18.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/map18.json",
+      "size": 21162,
+      "bytes": 21162,
+      "sha256": "137bae01b6d945fab9998bb5862d9d6b5c1fd35b638cc3726d261a05d3f62459"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/map19.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/map19.json",
+      "size": 23120,
+      "bytes": 23120,
+      "sha256": "5cf36fbf0e7b2c9bc581365f73f5731d8d1ef90889862fd7782fcf7c56cee57d"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/map2.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/map2.json",
+      "size": 54158,
+      "bytes": 54158,
+      "sha256": "65c7f9665465d6c276e6e976a201601906c79ecf181087e6215e49f45c9451e2"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/map20.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/map20.json",
+      "size": 41978,
+      "bytes": 41978,
+      "sha256": "6b43f83063ce3da3ec5bc70e47cba7ac3ffb246bce091cafeabfca0f5dbe9de3"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/map21.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/map21.json",
+      "size": 36397,
+      "bytes": 36397,
+      "sha256": "e24a51c017108dec9103f4e16cacd80c6ca5143d7995d341d66baedf0d2b0e86"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/map22.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/map22.json",
+      "size": 39659,
+      "bytes": 39659,
+      "sha256": "2f7ac96e4ca055c2a9866a025fd5026efa42211d2fb1fd366731a4c33dfb60e0"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/map23.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/map23.json",
+      "size": 32863,
+      "bytes": 32863,
+      "sha256": "e6467ee2f532e2632140c734abc0d52c067908502cce7841b62725aff1b617b5"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/map24.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/map24.json",
+      "size": 41446,
+      "bytes": 41446,
+      "sha256": "4a723580c594df1a2c6a6e7e28ba92cb1b8d427c2a2508d70f4ae0f4af02f34e"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/map25.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/map25.json",
+      "size": 37033,
+      "bytes": 37033,
+      "sha256": "21746c5386654becb56befe974b8f0107c00663bf08a3f6fd00796b2bf5e2f9e"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/map3.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/map3.json",
+      "size": 35558,
+      "bytes": 35558,
+      "sha256": "359b68e58bc2f99929bf838b3ee76b305d49a2513928643586e9034996aa7196"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/map4.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/map4.json",
+      "size": 29512,
+      "bytes": 29512,
+      "sha256": "60689fae5b70aee12ab97a7a9bd67ef8a12c8ba77ddcc25a9ccee7e46d7174b4"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/map5.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/map5.json",
+      "size": 25774,
+      "bytes": 25774,
+      "sha256": "d6d705b9b3f1e4e7d49a4846dd1f2421bea03e581723088c76e40092c4977e68"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/map6.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/map6.json",
+      "size": 32072,
+      "bytes": 32072,
+      "sha256": "6ff54f36560b14adebcfb4c6befef7752db5cc6810aed1c891082a31a661c177"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/map7.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/map7.json",
+      "size": 22971,
+      "bytes": 22971,
+      "sha256": "9d84fafb5bbcd4aa3e49d5d1024ca68c6a7ee9577a4662e6eabf693bdb63f7a0"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/map8.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/map8.json",
+      "size": 39949,
+      "bytes": 39949,
+      "sha256": "7686f567fe989c070873d8973722f1b99629d3d6304825b9b97384acdd08ca8c"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/map9.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/map9.json",
+      "size": 22165,
+      "bytes": 22165,
+      "sha256": "c24e76e8782fd01e96f2e56ab94ffe596fc6835f56250cf9195cc86fa0650658"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/menu_skeleton.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/menu_skeleton.json",
+      "size": 15277,
+      "bytes": 15277,
+      "sha256": "621f962f0dae7f494c4a6fff3f8f7fe026ad1823eb5d7574e3e8670e43562895"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/menu_texture.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/menu_texture.json",
+      "size": 999,
+      "bytes": 999,
+      "sha256": "cc3f51e273d24e41b0fdd65f030e5dc5923fe93b35ac3af9920da96e0a74467c"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/levels/objects.json",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/levels/objects.json",
+      "size": 10029,
+      "bytes": 10029,
+      "sha256": "463557f8d2e0d0bb6cb9f36291ace6a0d39990684640c91e9853858b5887f8b1"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/lib/bluebird.min.js",
+      "url": "https://cdn.jsdelivr.net/gh/Stypical/lacklack@0959ed15fc96078cbb053e4e3c259a62b3e9e296/motox3m/assets/lib/bluebird.min.js",
+      "size": 76637,
+      "bytes": 76637,
+      "sha256": "ea9c8e1ea0a84e4471bc59e9e6d403a318be4166ed317eb26b101a0d9f8d4672"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/lib/easeljs-0.8.2.combined.js",
+      "url": "https://cdn.jsdelivr.net/gh/Stypical/lacklack@0959ed15fc96078cbb053e4e3c259a62b3e9e296/motox3m/assets/lib/easeljs-0.8.2.combined.js",
+      "size": 471168,
+      "bytes": 471168,
+      "sha256": "e50b56a2a0905b2e10cd2ce30ecd76f7e2e37807042ecfb68148e4904101fef2"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/lib/jquery-3.1.1.min.js",
+      "url": "https://cdn.jsdelivr.net/gh/Stypical/lacklack@0959ed15fc96078cbb053e4e3c259a62b3e9e296/motox3m/assets/lib/jquery-3.1.1.min.js",
+      "size": 86713,
+      "bytes": 86713,
+      "sha256": "1cf30e59d21d4ae560af7143f5913efcc8222bcaa4fcc7508eb802b5faa9e94e"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/lib/nape.min.js",
+      "url": "https://cdn.jsdelivr.net/gh/Stypical/lacklack@0959ed15fc96078cbb053e4e3c259a62b3e9e296/motox3m/assets/lib/nape.min.js",
+      "size": 1775999,
+      "bytes": 1775999,
+      "sha256": "33a5441b0906732f17c8ef35961e5a7a6379f7c8788aedec39d12183c6517347"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/lib/phaser-cachebuster.min.js",
+      "url": "https://cdn.jsdelivr.net/npm/@orange-games/phaser-cachebuster@2.0.0/build/phaser-cachebuster.min.js",
+      "size": 969,
+      "bytes": 969,
+      "sha256": "2d72c03e41c44988c2679e6cf3f534676a04c477d7f204ee56f4bec37c041d0e"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/lib/phaser-super-storage.min.js",
+      "url": "https://cdn.jsdelivr.net/npm/@orange-games/phaser-super-storage@1.0.4/build/phaser-super-storage.min.js",
+      "size": 10717,
+      "bytes": 10717,
+      "sha256": "1c4dba377a10edd3f3991d37a423a831e19216c30e5ed23d040759bda1a29dca"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/accel01.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/accel01.ogg",
+      "size": 25207,
+      "bytes": 25207,
+      "sha256": "1b58da19bb9defce42255974e998b05d972b08470dc57bbfa815fd4c57173a19"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/accel02.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/accel02.ogg",
+      "size": 27577,
+      "bytes": 27577,
+      "sha256": "d0aef5381e03adfe081380b86c1d607fc4f292cd72aeb7bb7cb72c9c9d1b0475"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/accel03.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/accel03.ogg",
+      "size": 50567,
+      "bytes": 50567,
+      "sha256": "218a84ef7d5fefe96150a2c896809bd7ba1e62f1cfa53033e1491838ef7f743b"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/accel04.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/accel04.ogg",
+      "size": 27140,
+      "bytes": 27140,
+      "sha256": "c787241657e011df47872e898ccf0ad0484416221536416826dda1e364aa9d0c"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/barrel_hit0.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/barrel_hit0.ogg",
+      "size": 8330,
+      "bytes": 8330,
+      "sha256": "abd0d56f54650d5e7519786327e9f5e74472673392b56865b301ec23028e1c39"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/barrel_hit1.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/barrel_hit1.ogg",
+      "size": 8257,
+      "bytes": 8257,
+      "sha256": "fd307300d0a17b3a0ea1e4a12a9f8dcfcbd1c10a17da5a0775978178071d8f2b"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/button.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/button.ogg",
+      "size": 5595,
+      "bytes": 5595,
+      "sha256": "3923b3966a3c209221594b880165573eef1b9cb8feb795e59b2a6a2c209cd853"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/dead_01.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/dead_01.ogg",
+      "size": 7043,
+      "bytes": 7043,
+      "sha256": "d6f2eb9792a330deb4fb231882bb2ada08233a652b847eb5ca3e230c69a0765e"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/dead_02.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/dead_02.ogg",
+      "size": 8118,
+      "bytes": 8118,
+      "sha256": "d31977ee556cad1ab25e3aa7c957c02a4bd226e27e51a89c555705eb1d0bde34"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/dead_03.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/dead_03.ogg",
+      "size": 9257,
+      "bytes": 9257,
+      "sha256": "f7f4e1e5616a8dc749380de401e297dce2eb5b29d388a9c5b0911ec15fb96198"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/dead_04.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/dead_04.ogg",
+      "size": 7946,
+      "bytes": 7946,
+      "sha256": "e86bec36f3ffea8e6eb3c389c8980e12752d1cd34117f897ab7658e05c09f826"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/dead_05.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/dead_05.ogg",
+      "size": 7227,
+      "bytes": 7227,
+      "sha256": "5379c501b8271db480cf544903cae0abd46c0838d9c89a8533294fbdbd08617f"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/dead_06.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/dead_06.ogg",
+      "size": 6628,
+      "bytes": 6628,
+      "sha256": "987dc30ff95967f98e97762f8b5e84c60675cb1f4b504a7fb788452b2e406a40"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/driver_spikes.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/driver_spikes.ogg",
+      "size": 8886,
+      "bytes": 8886,
+      "sha256": "4effd20b61c4cb22be789f6741edb2a4404dee564e78a2a23581e45e94b86942"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/eng_loop.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/eng_loop.ogg",
+      "size": 21031,
+      "bytes": 21031,
+      "sha256": "2cbfff431ff01978ea2e6637075178f7167baef9b8b4d8cbde291d5579868680"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/engine_finish.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/engine_finish.ogg",
+      "size": 27717,
+      "bytes": 27717,
+      "sha256": "a79a7bf73e5a6d928356e2c6f821b624a478141246da823fb73100087176dd15"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/engine_start.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/engine_start.ogg",
+      "size": 24643,
+      "bytes": 24643,
+      "sha256": "68f92f9302d95e4daf23b82bb0f04323e55c6fca2ee8ee75443f32185f868ecd"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/explode1.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/explode1.ogg",
+      "size": 12850,
+      "bytes": 12850,
+      "sha256": "61c37dd4684c73b5e3a85e1a8593966bf7fd7db82e0df9b50a905a6dd5e7c0cf"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/explode2.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/explode2.ogg",
+      "size": 13146,
+      "bytes": 13146,
+      "sha256": "572ac3462ba7561ebebc0347f56f91bfb2e31915dfa9ad05831ca6a301550116"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/flip_01.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/flip_01.ogg",
+      "size": 11133,
+      "bytes": 11133,
+      "sha256": "11fd764e04de8fa6f601db6a9686970da4155b4c362a4862109e073697d4722d"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/flip_02.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/flip_02.ogg",
+      "size": 6736,
+      "bytes": 6736,
+      "sha256": "f3ce8c07d0d0e5f5eec8d37e2f30bb04552d96a530ccfb7e44a2a6e388e18495"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/flip_03.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/flip_03.ogg",
+      "size": 9613,
+      "bytes": 9613,
+      "sha256": "467db790d7d0ca459c180d58b179578a890f498370b5189bb5a384d3636ffe00"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/flip_04.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/flip_04.ogg",
+      "size": 9991,
+      "bytes": 9991,
+      "sha256": "9fc467bcf3ac8e45b90c00c26b7be8fed0cbdae80ac7e7d95ba3b0185ab132d1"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/flip_05.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/flip_05.ogg",
+      "size": 7716,
+      "bytes": 7716,
+      "sha256": "af1cd472979a77c30cdb468734a3b8f4b4c84aaae66447a13f78456235fd737c"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/flip_06.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/flip_06.ogg",
+      "size": 9045,
+      "bytes": 9045,
+      "sha256": "96bca43f4416f174324b3ed0f91da8d68f9113c816867353f85c21609037f467"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/fly_01.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/fly_01.ogg",
+      "size": 11471,
+      "bytes": 11471,
+      "sha256": "f7c74a55ee6948c3567765627f9845444d222a04e37b8f21c7351c86263ac4f6"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/fly_02.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/fly_02.ogg",
+      "size": 14497,
+      "bytes": 14497,
+      "sha256": "f28bba40fc826a220d0ab25320068ba82f0dd41ff9363e42674eab971a76443b"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/fly_03.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/fly_03.ogg",
+      "size": 10266,
+      "bytes": 10266,
+      "sha256": "8f0f2a47eb0c49eef601a9f3c14e646cee34fa0d9242691a97017e432107260d"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/game_track.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/game_track.ogg",
+      "size": 784968,
+      "bytes": 784968,
+      "sha256": "726ef72fc6c7b2e59c914a1470dab81a7d29a544bafa0e7db7f6809fedf3eebc"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/landing.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/landing.ogg",
+      "size": 4834,
+      "bytes": 4834,
+      "sha256": "1efb1cd17fd9c582574e0ec6859925f661414d2fb4ae2a1166bf1f181c6dc593"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/menu_track_1.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/menu_track_1.ogg",
+      "size": 915974,
+      "bytes": 915974,
+      "sha256": "5d92445fceeda91cefda6f638cfc23ee638323dc05aa536e8ac16ea7a063a72b"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/motor.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/motor.ogg",
+      "size": 39729,
+      "bytes": 39729,
+      "sha256": "d14a3618df7479227d42bf68bcea7759a7771972206b617d6b04031987154ae9"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/safepoint.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/safepoint.ogg",
+      "size": 4895,
+      "bytes": 4895,
+      "sha256": "754c4c2b5e00d9933ebab9edfc4f99e660c913b6bfe05d719a8499dfa7d638c1"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/stones.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/stones.ogg",
+      "size": 15979,
+      "bytes": 15979,
+      "sha256": "1bcebf199ae881edb1302f3139723a29cd2329b101131070f7ce2d43ab3a477e"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/wendy.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/wendy.ogg",
+      "size": 22326,
+      "bytes": 22326,
+      "sha256": "910bf3b559433beefc0e4f3f9bf77143de22d230dae5c31aa39a2b3ade1cdf21"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "assets/sound/wood_hit0.ogg",
+      "url": "https://cdn.jsdelivr.net/gh/Rabbibo/moto@35b09901c725d990145f7b305cbcb42ddcee4782/assets/sound/wood_hit0.ogg",
+      "size": 7077,
+      "bytes": 7077,
+      "sha256": "1d008bfdb26aabaf2b130007458b908d15cc7e877764904c44d7ff749bd74566"
+    },
+    {
+      "game": "moto-x3m",
+      "path": "engine/m3m.min.js",
+      "url": "https://cdn.jsdelivr.net/gh/bobydob/JSEngine@0e96212fb7b2e7aa0a310d3ebe3a8ab01a114b4b/build/m3m/m3m.min.js",
+      "size": 1086427,
+      "bytes": 1086427,
+      "sha256": "106958ecdbebea2784a656e74359a134105f4858ec67f0bb439cc2399c93574b"
+    }
+  ],
+  "unity": [
+    {
+      "game": "short-life",
+      "path": "short.js",
+      "url": "https://cdn.jsdelivr.net/gh/gertdoro/IoC-framework@c576767b02bbd79a8386dbf1cb5281c424de9791/ProjectSettings/Short/short.js",
+      "bytes": 155979,
+      "sha256": "a7718574411758dd18423583bfd061dd5e4350b90d39fb3c48c2eaacfe6f23f3"
+    },
+    {
+      "game": "short-life",
+      "path": "short-life.data",
+      "url": "https://cdn.jsdelivr.net/gh/gertdoro/IoC-framework@c576767b02bbd79a8386dbf1cb5281c424de9791/ProjectSettings/Short/short-life.data",
+      "bytes": 10832668,
+      "sha256": "11bbdb43f17fbb9ce4eb1f1fa828796df700bf3c23b612b7ee9866f27e65f5df"
+    },
+    {
+      "game": "short-life",
+      "path": "short-life.asm.code",
+      "url": "https://cdn.jsdelivr.net/gh/gertdoro/IoC-framework@c576767b02bbd79a8386dbf1cb5281c424de9791/ProjectSettings/Short/short-life.asm.code",
+      "bytes": 6189108,
+      "sha256": "224098513206431d09dccfbaea3418ffac38bf0189d580fc3cfb80ef4fac85b9"
+    },
+    {
+      "game": "short-life",
+      "path": "short-life.asm.memory",
+      "url": "https://cdn.jsdelivr.net/gh/gertdoro/IoC-framework@c576767b02bbd79a8386dbf1cb5281c424de9791/ProjectSettings/Short/short-life.asm.memory",
+      "bytes": 520715,
+      "sha256": "c90979a56ed91bee13ead4d49554286e2dea8ad1f9dd889515f7060e88c89037"
+    },
+    {
+      "game": "short-life",
+      "path": "short-life.asm.framework",
+      "url": "https://cdn.jsdelivr.net/gh/gertdoro/IoC-framework@c576767b02bbd79a8386dbf1cb5281c424de9791/ProjectSettings/Short/short-life.asm.framework",
+      "bytes": 93154,
+      "sha256": "0cb2e526d3393996378b5f993e2cfd3b17420a75ee1b1b800b75ef40f671d939"
+    },
+    {
+      "game": "subway-surfers",
+      "path": "UnityLoader.2019.2.js",
+      "url": "https://cdn.jsdelivr.net/gh/bubbls/subwaysurfersmerge@1e55627fc90e4d8b2cd80a2804ab3aa8ee4b37a6/UnityLoader.2019.2.js",
+      "bytes": 232768,
+      "sha256": "952acb7b4db096b00c6225251d00779e6dae053875614bc4c1a5fbf24e0966a1"
+    },
+    {
+      "game": "subway-surfers",
+      "path": "ZurichNewPrivacy.wasm.framework.unityweb",
+      "url": "https://cdn.jsdelivr.net/gh/bubbls/subwaysurfersmerge@1e55627fc90e4d8b2cd80a2804ab3aa8ee4b37a6/ZurichNewPrivacy.wasm.framework.unityweb",
+      "bytes": 521663,
+      "sha256": "08fbd78769cae238592651e5651d1b9a8cad32de9f4e66157523270f3e7b95ae"
+    },
+    {
+      "game": "subway-surfers",
+      "path": "ZurichNewPrivacy.data.unityweb.part1",
+      "url": "https://cdn.jsdelivr.net/gh/bubbls/subwaysurfersmerge@1e55627fc90e4d8b2cd80a2804ab3aa8ee4b37a6/ZurichNewPrivacy.data.unityweb.part1",
+      "bytes": 19922944,
+      "sha256": "c0cdd1ed9aef7544801acff59ee751fb183afeea4f3678010e1feec10276a74f"
+    },
+    {
+      "game": "subway-surfers",
+      "path": "ZurichNewPrivacy.data.unityweb.part2",
+      "url": "https://cdn.jsdelivr.net/gh/bubbls/subwaysurfersmerge@1e55627fc90e4d8b2cd80a2804ab3aa8ee4b37a6/ZurichNewPrivacy.data.unityweb.part2",
+      "bytes": 9065886,
+      "sha256": "a71bf94f657ebca1cfc3c463942e38729769198a810ab2b623083eebae8ccf22"
+    },
+    {
+      "game": "subway-surfers",
+      "path": "ZurichNewPrivacy.wasm.code.unityweb.part1",
+      "url": "https://cdn.jsdelivr.net/gh/bubbls/subwaysurfersmerge@1e55627fc90e4d8b2cd80a2804ab3aa8ee4b37a6/ZurichNewPrivacy.wasm.code.unityweb.part1",
+      "bytes": 19922944,
+      "sha256": "34e318e36af9f59a7fb94f6a74a3f134665bf3823cf63f32a412e4cc824e5922"
+    },
+    {
+      "game": "subway-surfers",
+      "path": "ZurichNewPrivacy.wasm.code.unityweb.part2",
+      "url": "https://cdn.jsdelivr.net/gh/bubbls/subwaysurfersmerge@1e55627fc90e4d8b2cd80a2804ab3aa8ee4b37a6/ZurichNewPrivacy.wasm.code.unityweb.part2",
+      "bytes": 5844187,
+      "sha256": "01e2b10deb41a1527f73ac8f3c8af75e0c870e93bb427cd494b1c418beab6c4f"
+    }
+  ],
+  "subwayFramework": {
+    "url": "https://raw.githubusercontent.com/bubbls/subwaysurfersmerge/1e55627fc90e4d8b2cd80a2804ab3aa8ee4b37a6/4399.z.js",
+    "sha256": "5082b18b029717a5489de2d5aa64edb42776d5f530b26285d201a9f70d0f995e",
+    "integration": "Distribution déjà utilisée en v14 ; module renommé UnityModule pour charger un seul framework. Écran initial de date de naissance conservé."
+  }
+}

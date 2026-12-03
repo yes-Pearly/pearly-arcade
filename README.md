@@ -93,3 +93,15 @@ Aucun build ni paquet nécessaire. Les jeux et les flux vidéo sont chargés à 
 - Ouvrir les fichiers met les nouveaux jeux en pause sans détruire leur iframe. Export/import JSON limité au jeu sélectionné, copie automatique et copie précédente. Aucune sauvegarde de compte ou serveur. La position exacte en cours de niveau dépend du moteur ; niveaux validés, records et déblocages sont les données durables visées.
 - Sons Moto X3M convertis d’OGG vers AAC pour iPad, sans modification sonore ; chargeur intercepte uniquement ses URL M4A manquantes. Contrôles supplémentaires de grande taille pour PolyTrack, Level Devil et Short Life, multidoigts et réinitialisation à la pause.
 - Captures réelles des sept jeux. Les 173 fichiers scolaires et leur organisation restent inchangés.
+
+
+## Correction du chargement sur tablette (v15)
+
+- Le bouton de fermeture du lecteur de fichiers s’appelle désormais « Retour ».
+- Short Life, Subway Surfers, Drive Mad 200, Moto X3M, Stickman Hook et Level Devil chargent leurs ressources depuis ce dépôt : les CDN externes ne sont plus nécessaires à leur démarrage. Deux téléchargements Unity simultanés au maximum, assemblage des fichiers découpés et progression visible.
+- Le lecteur attend le vrai démarrage des moteurs Unity et Fancade avant d’activer la pause. Un échec produit une explication et un bouton Réessayer ; l’iframe arrêtée libère ses ressources. Les versions HTML en cache restent prises en charge. La résolution Unity est limitée à 1,5× pour réduire la charge graphique sur les tablettes Retina.
+- Level Devil dispose de Valider (Espace), pour entrer dans les niveaux sans clavier. Moto X3M dispose de grandes pédales et touches d’équilibre ; elles apparaissent en course et laissent les menus accessibles. Barre du lecteur corrigée à 768 px ; Short Life conserve une fenêtre de jeu en paysage en mode portrait.
+- Contrôle de démarrage des 40 entrées dans Chromium : 31 jeux historiques, 7 ajouts, Hill Climb et l’ancien Drive Mad externe. Short Life, Drive Mad, Moto X3M, Level Devil et Stickman Hook vérifiés en partie. Subway atteint son écran natif de date de naissance, sans information saisie pour le test. Le classement en ligne de PolyTrack peut rester indisponible sur ce domaine.
+- Tests : `node tests/game-ready.cjs`, `node tests/unity-loader.cjs`, `node tests/controls.cjs`, `node tests/runtime.cjs`, `node tests/course-files.cjs`. Les dimensions iPad sont vérifiées dans le navigateur ; aucun essai sur iPad physique n’est revendiqué.
+
+Les espaces de sauvegarde existants sont conservés. Les deux anciennes intégrations externes restent dépendantes de leur hébergeur.

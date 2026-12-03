@@ -80,3 +80,12 @@ Sept jeux originaux ajoutés avec leurs versions et auteurs dans SOURCES.json. P
 Moto X3M : sons OGG transcodés AAC pour Safari iPad, interception de leurs seules URL M4A. Les fichiers de jeu restent sous les droits de MadPuffers. PolyTrack, Level Devil et Short Life : commandes tactiles complémentaires, même moteur de jeu. Drive Mad : huit mondes contenus dans les données originales (Classic 200, Construction, Cyber, Medieval, Monster Trucks, Science, Space, Winter).
 
 Intégration : namespace stable par jeu pour localStorage et IndexedDB, copies locales et export/import JSON. La pause de consultation des fichiers conserve désormais les iframes des nouveaux jeux ; l’ancienne intégration externe garde sa carte afin de retrouver ses données. Aucune prétention de transfert automatique entre origines ni de sauvegarde de la position exacte en milieu de niveau.
+
+
+## v15 — démarrage et commandes tablette
+
+Ressources locales de Drive Mad 200, Short Life, Subway Surfers, Moto X3M, Stickman Hook et Level Devil, depuis les mêmes commits que v14. `games/shared/asset-sources.json` conserve les URL et empreintes des fichiers amont. Les gros fichiers Unity sont découpés sans changement de contenu puis réassemblés en Blob dans le navigateur. Les chemins CDN dans les scripts et CSS de Moto/Stickman sont remplacés par leurs équivalents locaux. Les polices Moto gardent uniquement le format WOFF effectivement disponible. Six arrière-plans absents des miroirs Stickman concernent des boutons de partage/classement/récompense : ces fonctions sans service correspondant sont masquées.
+
+Subway utilise un seul framework, celui de `4399.z.js` déjà utilisé dans v14, renommé `UnityModule`. Le chargeur Unity est harmonisé avec ce nom, les erreurs sont transmises au portail et les URL WASM locales sont résolues correctement. L’écran initial de date de naissance est conservé. Aucune saisie ni contournement de cet écran n’a été réalisé pendant les essais. La résolution Retina est plafonnée par le paramètre Module.devicePixelRatio.
+
+Les moteurs signalent la fin réelle de leur initialisation au lecteur avant d’autoriser sa pause ; données, gameplay, niveaux et espaces de sauvegarde sont conservés. Commandes ajoutées autour de Level Devil (validation Espace) et Moto X3M (flèches clavier, affichées uniquement dans l’état gameplay). Short Life conserve son cadrage paysage. Le code de ces adaptateurs reste sous MIT ; les droits des jeux restent ceux de leurs auteurs.

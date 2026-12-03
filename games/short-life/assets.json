@@ -1,0 +1,41 @@
+{
+  "dataUrl": {
+    "parts": [
+      "assets/short-life.data.0.bin",
+      "assets/short-life.data.1.bin",
+      "assets/short-life.data.2.bin",
+      "assets/short-life.data.3.bin",
+      "assets/short-life.data.4.bin",
+      "assets/short-life.data.5.bin",
+      "assets/short-life.data.6.bin",
+      "assets/short-life.data.7.bin"
+    ],
+    "bytes": 10832668,
+    "sha256": "11bbdb43f17fbb9ce4eb1f1fa828796df700bf3c23b612b7ee9866f27e65f5df"
+  },
+  "asmCodeUrl": {
+    "parts": [
+      "assets/short-life.asm.code.0.bin",
+      "assets/short-life.asm.code.1.bin",
+      "assets/short-life.asm.code.2.bin",
+      "assets/short-life.asm.code.3.bin",
+      "assets/short-life.asm.code.4.bin"
+    ],
+    "bytes": 6189108,
+    "sha256": "224098513206431d09dccfbaea3418ffac38bf0189d580fc3cfb80ef4fac85b9"
+  },
+  "asmMemoryUrl": {
+    "parts": [
+      "assets/short-life.asm.memory.0.bin"
+    ],
+    "bytes": 520715,
+    "sha256": "c90979a56ed91bee13ead4d49554286e2dea8ad1f9dd889515f7060e88c89037"
+  },
+  "asmFrameworkUrl": {
+    "parts": [
+      "assets/short-life.asm.framework.0.bin"
+    ],
+    "bytes": 93154,
+    "sha256": "0cb2e526d3393996378b5f993e2cfd3b17420a75ee1b1b800b75ef40f671d939"
+  }
+}

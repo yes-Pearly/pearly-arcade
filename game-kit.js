@@ -3,6 +3,8 @@
 (() => {
  'use strict';
  const script=document.currentScript,id=script.dataset.game;window.PearlyInput?.init();
+ const deferReady=script.dataset.ready==='runtime';let runtimeReady=!deferReady,domReady=false,readySent=false,pendingPause=false;
+ function signalReady(){if(!domReady||!runtimeReady||readySent)return;readySent=true;send('ready');if(pendingPause)setPaused(true);}
  const realNow=performance.now.bind(performance), realDate=Date.now.bind(Date);
  const native={raf:window.requestAnimationFrame.bind(window),caf:window.cancelAnimationFrame.bind(window),timeout:window.setTimeout.bind(window),clear:window.clearTimeout.bind(window)};
  let paused=false,muted=false,pauseAt=0,offset=0,sequence=0;const frames=new Map(),timers=new Map(),contexts=new Set(),gains=new WeakMap(),playingMedia=new Set(),mediaElements=new Set();
@@ -25,7 +27,7 @@
  const NativeAudio=window.Audio;
  if(NativeAudio){window.Audio=new Proxy(NativeAudio,{construct(Target,args){const media=Reflect.construct(Target,args);media.muted=muted;mediaElements.add(media);return media}})}
  function setMuted(value){muted=Boolean(value);for(const ctx of contexts){const g=gains.get(ctx);if(g)g.gain.setTargetAtTime(muted?0:1,ctx.currentTime,.015)}for(const media of [...mediaElements,...document.querySelectorAll('audio,video')])media.muted=muted;try{localStorage.setItem('pearly-muted',String(muted))}catch(_){}document.documentElement.dataset.muted=String(muted);send('muted',{muted});updateDock()}
- function setPaused(value){value=Boolean(value);if(value===paused)return;paused=value;document.documentElement.dataset.paused=String(paused);
+ function setPaused(value){value=Boolean(value);if(!runtimeReady){pendingPause=value;return;}if(value===paused)return;paused=value;document.documentElement.dataset.paused=String(paused);
   if(paused){pauseAt=realNow();window.dispatchEvent(new Event('pearly:release-controls'));for(const job of timers.values()){native.clear(job.native);job.remaining=Math.max(0,job.remaining-(pauseAt-job.started))}for(const ctx of contexts)if(ctx.state==='running')ctx.suspend().catch(()=>{});for(const media of [...mediaElements,...document.querySelectorAll('audio,video')])if(!media.paused){playingMedia.add(media);media.pause()}for(const [code,key,n] of [['ArrowLeft','ArrowLeft',37],['ArrowRight','ArrowRight',39],['ArrowUp','ArrowUp',38],['ArrowDown','ArrowDown',40],['Space',' ',32],['ShiftLeft','Shift',16]]){const e=new KeyboardEvent('keyup',{code,key,bubbles:true});Object.defineProperty(e,'keyCode',{get:()=>n});document.dispatchEvent(e)}}
   else{offset+=realNow()-pauseAt;for(const job of timers.values())schedule(job,job.remaining);for(const job of frames.values())if(job.waiting){job.waiting=false;runFrame(job)}for(const ctx of contexts)if(ctx.state==='suspended')ctx.resume().catch(()=>{});for(const media of playingMedia)media.play().catch(()=>{});playingMedia.clear();if(id==='hextris'&&window.gameState===-1&&typeof window.resumeGame==='function')window.resumeGame();if(id==='dino'&&window.Runner?.instance_&&!window.Runner.instance_.crashed)window.Runner.instance_.play()}
   send('paused',{paused});updateDock();
@@ -47,7 +49,7 @@
   const embedded=parent!==window;document.documentElement.classList.toggle('pearly-embedded',embedded);
   document.querySelectorAll('button').forEach(button=>{if(!button.getAttribute('aria-label')&&button.title)button.setAttribute('aria-label',button.title)});
   if(!embedded){dock=document.createElement('div');dock.className='pearly-game-dock';dock.innerHTML='<button data-pause>Pause</button><button data-sound>Son</button><div class="pearly-resume" hidden><strong>Partie en pause</strong><button>Reprendre</button></div>';document.body.appendChild(dock);dock.querySelector('[data-pause]').onclick=()=>setPaused(!paused);dock.querySelector('[data-sound]').onclick=()=>setMuted(!muted);dock.querySelector('.pearly-resume button').onclick=()=>setPaused(false);updateDock()}
-  setMuted(muted);native.timeout(()=>window.dispatchEvent(new Event('resize')),0);send('ready');
+  setMuted(muted);native.timeout(()=>window.dispatchEvent(new Event('resize')),0);domReady=true;signalReady();
  });
- window.PearlyGame={pause:setPaused,mute:setMuted,start,get paused(){return paused},get muted(){return muted}};
+ window.PearlyGame={pause:setPaused,mute:setMuted,start,ready(){runtimeReady=true;signalReady();},progress(value,message){send('progress',{progress:value,message});},fail(message){send('error',{message});},get paused(){return paused},get muted(){return muted}};
 })();
