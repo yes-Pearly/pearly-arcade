@@ -1,0 +1,25 @@
+{
+  "french": {
+    "name": "Lexique 3.83 — sélection OpenLexicon ortho/cgram/fréquence",
+    "authors": "Boris New, Christophe Pallier, Marc Brysbaert, Ludovic Ferrand et contributeurs",
+    "url": "https://raw.githubusercontent.com/chrplr/openlexicon/9009f488f664536940965453c127f43cf18b84a4/scripts/csv2sql/lexique383.db",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "82502c175b6e45e3d7f9c5ac5229b970741d3f0817809a150b0336b38083b12a"
+  },
+  "english": {
+    "name": "English Speller Database (ESDB / SCOWL), Kevin Atkinson et contributeurs",
+    "url": "https://raw.githubusercontent.com/en-wl/wordlist/f7f278cd811efadb2439be5e514b7eacfe099444/data/scowl-pre.txt",
+    "license": "Licence permissive ESDB/SCOWL et notices des sources conservées dans LICENSE-SCOWL.txt",
+    "licenseUrl": "https://github.com/en-wl/wordlist/blob/f7f278cd811efadb2439be5e514b7eacfe099444/Copyright",
+    "sha256": "a5fe3f11682a6ab9d31f2ea2a185833b1a01be7af83409c671bd0756a870f6c7"
+  },
+  "frequency": {
+    "name": "FrequencyWords — Hermit Dave, OpenSubtitles 2018 (OPUS)",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/525f9b560de45753a5ea01069454e72e9aa541c6/content/2018/en/en_50k.txt",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://github.com/hermitdave/FrequencyWords/blob/525f9b560de45753a5ea01069454e72e9aa541c6/README.md",
+    "sha256": "5351ff405b1126ef555791dd4d9798a48e3e9a501a9fc481a9da957752cfb458"
+  },
+  "changes": "Mots alphabétiques de cinq lettres ; accents neutralisés ; Œ/Æ deviennent OE/AE. Réponses sélectionnées par fréquence ; quelques termes injurieux ou sexuels écartés du tirage. Listes de validation plus étendues. La sélection française et les fréquences anglaises restent sous CC BY-SA 4.0. Anglais : entrées SCOWL de niveau 70 maximum, hors noms propres/abréviations ; réponses jusqu’au niveau 60."
+}

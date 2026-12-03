@@ -2,7 +2,7 @@
 
 **Jouer : https://yes-pearly.github.io/pearly-arcade/**
 
-40 jeux disponibles : 31 jeux libres déjà présents, sept nouveaux chargeurs de jeux originaux, ainsi que l’ancien Drive Mad et Hill Climb Racing Lite intégrés depuis des hébergements externes, plus 4 courts-métrages libres diffusés depuis Internet Archive. Aucune publicité ajoutée par le portail.
+44 jeux disponibles : 31 jeux libres déjà présents, sept chargeurs de jeux originaux, l’ancien Drive Mad et Hill Climb Racing Lite intégrés depuis des hébergements externes, quatre Wordle bilingues, plus 4 courts-métrages libres diffusés depuis Internet Archive. Aucune publicité ajoutée par le portail.
 
 ## Catalogue et iPad
 
@@ -110,3 +110,18 @@ Les espaces de sauvegarde existants sont conservés. Les deux anciennes intégra
 ## Commandes mobiles sans doublons (v16)
 
 Sur Level Devil, Moto X3M et PolyTrack, le portail ne crée plus de pavé de commandes supplémentaire. Leurs commandes tactiles intégrées restent seules disponibles. PolyTrack les active au premier contact tactile ; Moto X3M reconnaît aussi les iPad utilisant un agent utilisateur Mac. Les jeux sans boutons mobiles intégrés conservent leurs adaptateurs, notamment le joystick cardinal de Callisto et les touches de Short Life. Les moteurs et sauvegardes ne sont pas modifiés.
+
+
+## Wordle bilingue et variantes (v17)
+
+Quatre jeux : Wordle (1 mot / 6 essais), Duo (2 mots / 7 essais), Quatro (4 mots / 9 essais) et Octo (8 mots / 13 essais). Chacun possède une version française et une version anglaise, accessibles par FR / EN. Chaque proposition est appliquée à toutes les grilles non résolues. Le clavier suit la grille sélectionnée ; les numéros permettent de naviguer entre les grilles sur tablette et téléphone.
+
+Aucune limite quotidienne : chaque nouvelle partie tire des réponses aléatoires dans un sac mélangé, sans répétition avant épuisement, avec des mots distincts entre les grilles. Le mode Entraînement retire aussi la limite d’essais. La partie classique conserve les règles habituelles.
+
+Dictionnaires hébergés dans le dépôt : 5 036 propositions françaises (2 324 réponses courantes) et 7 247 propositions anglaises (3 000 réponses courantes). Les accents sont neutralisés, Œ = OE et Æ = AE. Validation avant de compter un essai, traitement exact des lettres répétées, clavier AZERTY / QWERTY et clavier physique.
+
+Les parties françaises et anglaises sont sauvegardées séparément par variante, y compris les lettres non encore validées. Statistiques séparées par langue et par mode classique/entraînement. Les espaces de stockage du portail et son export/import sont utilisés. Changer de langue reprend sa partie ; ouvrir Cours suspend le jeu sans la remplacer.
+
+Moteur MIT d’Alperen Erbay conservé dans `games/wordle/upstream/`. Interface et adaptateurs MIT propres au portail. Lexique 3.83 (français), ESDB/SCOWL (anglais), fréquences Hermit Dave / OpenSubtitles 2018 : attributions, révisions et licences dans `games/wordle/ABOUT.html` et `games/wordle/data/sources.json`. Le script `games/wordle/data/build.py` reproduit les sélections depuis les sources épinglées.
+
+Vérifications : `node tests/wordle.cjs` couvre les doublons, les deux dictionnaires, les quatre nombres de grilles, le tirage sans répétition, les budgets d’essais, l’entraînement et la restauration. Les captures du catalogue sont prises dans les jeux. Les essais navigateur aux dimensions tablette et téléphone ne remplacent pas un test sur iPad physique.

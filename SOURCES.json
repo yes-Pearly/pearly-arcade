@@ -237,5 +237,37 @@
     "retrieved": "2026-12-02",
     "integration": "Chargeur et ressources de jeu servis sur la même origine que le portail. Adaptation des chemins et du démarrage, règles du jeu inchangées. Droits des auteurs conservés.",
     "assetManifest": "games/shared/asset-sources.json"
+  },
+  "wordle": {
+    "repository": "https://github.com/ErbayAlperen/wordle",
+    "commit": "72ee514f9654af8ef3089965574f427ceee19bd9",
+    "author": "Alperen Erbay",
+    "license": "MIT (code upstream et adaptateurs). Dictionnaires : voir games/wordle/data/sources.json",
+    "integration": "Moteur upstream inchangé, interface bilingue et 1 grille(s). Parties aléatoires sans limite quotidienne, entraînement sans limite d’essais, état et statistiques locaux.",
+    "assetManifest": "games/wordle/data/sources.json"
+  },
+  "wordle-duo": {
+    "repository": "https://github.com/ErbayAlperen/wordle",
+    "commit": "72ee514f9654af8ef3089965574f427ceee19bd9",
+    "author": "Alperen Erbay",
+    "license": "MIT (code upstream et adaptateurs). Dictionnaires : voir games/wordle/data/sources.json",
+    "integration": "Moteur upstream inchangé, interface bilingue et 2 grille(s). Parties aléatoires sans limite quotidienne, entraînement sans limite d’essais, état et statistiques locaux.",
+    "assetManifest": "games/wordle/data/sources.json"
+  },
+  "wordle-quatro": {
+    "repository": "https://github.com/ErbayAlperen/wordle",
+    "commit": "72ee514f9654af8ef3089965574f427ceee19bd9",
+    "author": "Alperen Erbay",
+    "license": "MIT (code upstream et adaptateurs). Dictionnaires : voir games/wordle/data/sources.json",
+    "integration": "Moteur upstream inchangé, interface bilingue et 4 grille(s). Parties aléatoires sans limite quotidienne, entraînement sans limite d’essais, état et statistiques locaux.",
+    "assetManifest": "games/wordle/data/sources.json"
+  },
+  "wordle-octo": {
+    "repository": "https://github.com/ErbayAlperen/wordle",
+    "commit": "72ee514f9654af8ef3089965574f427ceee19bd9",
+    "author": "Alperen Erbay",
+    "license": "MIT (code upstream et adaptateurs). Dictionnaires : voir games/wordle/data/sources.json",
+    "integration": "Moteur upstream inchangé, interface bilingue et 8 grille(s). Parties aléatoires sans limite quotidienne, entraînement sans limite d’essais, état et statistiques locaux.",
+    "assetManifest": "games/wordle/data/sources.json"
   }
 }

@@ -94,3 +94,12 @@ Les moteurs signalent la fin réelle de leur initialisation au lecteur avant d�
 ## v16 — suppression des commandes en double
 
 Retrait du chargement de touch-controls.js dans les wrappers Level Devil, Moto X3M et PolyTrack, qui possèdent leurs propres commandes mobiles. L’adaptateur Moto devenu inutile est supprimé. Les fichiers des moteurs et leurs commandes natives restent inchangés. Consignes du catalogue et URL de version du lecteur actualisées.
+
+
+## v17 — Wordle français/anglais, Duo, Quatro et Octo
+
+Les fichiers game-engine.js et word-manager.js de Word Guess Game (Alperen Erbay, commit 72ee514f9654af8ef3089965574f427ceee19bd9, MIT) sont inclus sans changement dans games/wordle/upstream/. Leurs règles d’évaluation sont réutilisées par des sessions à 1, 2, 4 et 8 grilles. L’adaptateur conserve les grilles résolues et modifie uniquement le budget d’essais, le tirage pratique, la persistance et l’orchestration de plusieurs instances. Le mode quotidien upstream n’est pas utilisé.
+
+Nouvelle interface bilingue, claviers natifs au jeu (AZERTY/QWERTY), historique, couleurs accessibles, entraînement sans limite d’essais et sauvegardes par langue. Aucune surcouche touch-controls.js. Les sélections lexicales de cinq lettres et leurs transformations sont documentées dans games/wordle/data/sources.json : français Lexique 3.83, anglais ESDB/SCOWL, fréquences anglaises Hermit Dave / OpenSubtitles. Licences des données conservées séparément de la licence MIT du code.
+
+Aucun moteur, document scolaire ou espace de sauvegarde existant n’est modifié. Catalogue de 44 jeux, nouvelles captures authentiques et liens de version actualisés.

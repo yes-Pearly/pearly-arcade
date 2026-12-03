@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/ErbayAlperen/wordle",
+  "commit": "72ee514f9654af8ef3089965574f427ceee19bd9",
+  "license": "MIT",
+  "author": "Alperen Erbay",
+  "files": {
+    "game-engine.js": "d7ae7bc6e7fdc9b331eb907e4c6db8042b5b39093b5a0d15ae2ef69122cba191",
+    "word-manager.js": "282d7cec2c924836bce3cfbf29e1e0127b3018e0e54e176db223262b823f4f17"
+  },
+  "changes": "Les deux fichiers du moteur sont conservés sans modification. Adaptateurs bilingue/multigrille, stockage et interface Pearly séparés."
+}
