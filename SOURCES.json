@@ -269,5 +269,16 @@
     "license": "MIT (code upstream et adaptateurs). Dictionnaires : voir games/wordle/data/sources.json",
     "integration": "Moteur upstream inchangé, interface bilingue et 8 grille(s). Parties aléatoires sans limite quotidienne, entraînement sans limite d’essais, état et statistiques locaux.",
     "assetManifest": "games/wordle/data/sources.json"
+  },
+  "fruit-drop": {
+    "author": "Pearly Arcade",
+    "code": "Original MIT simulation orchestration, interface and SVG fruit illustrations",
+    "physics": {
+      "repository": "https://github.com/liabru/matter-js",
+      "revision": "0.20.0",
+      "license": "MIT",
+      "sha256": "72d30be0f579eb02ce1e0b6f9d359a4f392e6837e5a26ba8be5dbee7f88e24ae"
+    },
+    "note": "Independent merge game; no Watermelon Drop code or textures copied. Beta, not tested enough yet."
   }
 }

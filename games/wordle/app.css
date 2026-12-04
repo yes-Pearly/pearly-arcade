@@ -7,3 +7,5 @@
 .pearly-game-dock{display:none}.history-group{padding-bottom:14px;border-bottom:1px solid var(--line)}.history-group .letter-row{margin:8px 0;align-items:center}.solo .scroll-region{display:flex}.solo .boards{margin:auto}
 
 .duo .tile{font-size:max(15px,calc(var(--tile)*.51))}
+
+.beta-note{flex:none;font-size:11px;line-height:1.4;margin:6px 0 0;padding:5px 9px;border:1px solid #e6d5aa;border-radius:8px;background:#fff0d6;color:#745621;text-align:center}

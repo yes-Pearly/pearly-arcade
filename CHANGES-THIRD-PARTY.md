@@ -107,3 +107,7 @@ Aucun moteur, document scolaire ou espace de sauvegarde existant n’est modifi�
 ## v18 — Dossier Wordle
 
 Regroupement des quatre variantes sous une seule carte et fenêtre de choix. Navigation Modes dans le lecteur. Aucun moteur, dictionnaire ou espace de sauvegarde modifié.
+
+## v21 — Fruit Drop en bêta
+
+Nouveau jeu indépendant. Matter.js 0.20.0 conservé sans modification, avec sa licence MIT. Mécaniques, interface, sauvegarde et onze illustrations SVG écrites pour Pearly Arcade. Aucun asset propriétaire repris. Indications bêta ajoutées aux trois modes Wordle multiples sans réécriture de leurs moteurs.

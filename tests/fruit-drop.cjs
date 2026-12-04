@@ -1,0 +1,10 @@
+const assert=require('node:assert/strict');const {Game,radii}=require('../games/fruit-drop/core.js');
+const tick=(g,n)=>{for(let i=0;i<n;i++)g.step();};
+let g=new Game(123);assert(g.drop());assert(!g.drop());tick(g,130);assert(g.drop());assert(g.bodies.every(b=>Number.isFinite(b.position.x)&&Number.isFinite(b.position.y)));
+g=new Game(2);let a=g.add(0,170,500),b=g.add(0,195,500),c=g.add(0,218,500);tick(g,1);assert.equal(g.bodies.length,2,'one fruit cannot take part in two simultaneous merges');assert.equal(g.score,1);assert.equal(g.bodies.filter(b=>b.level===1).length,1);
+g=new Game(4);a=g.add(10,110,500);b=g.add(10,300,500);assert(g.merge(a,b));assert.equal(g.bodies.length,0);assert.equal(g.score,66);assert(!g.merge(a,b),'removed bodies cannot merge twice');
+g=new Game(6);assert(g.nudge(-1));for(let i=0;i<4;i++)assert(g.nudge(-1));assert(!g.nudge(-1));assert.equal(g.pushes[1],5);
+g=new Game(12);a=g.add(2,150,500);tick(g,120);g.setAim(270);const snapshot=g.snapshot(),restored=Game.restore(snapshot);assert(restored);assert.deepEqual(restored.snapshot(),snapshot);assert.equal(restored.random(),g.random());assert.equal(Game.restore({...snapshot,fruits:[{...snapshot.fruits[0],x:NaN}]}),null);assert.equal(Game.restore({...snapshot,seed:0}),null);assert.equal(Game.restore({...snapshot,current:11}),null);
+g=new Game(2);a=g.add(0,200,75);require('../games/fruit-drop/vendor/matter.min.js').Body.setStatic(a,true);tick(g,190);assert.equal(g.status,'playing','overflow has a grace period');tick(g,220);assert.equal(g.status,'over');const before=g.time;tick(g,30);assert.equal(g.time,before);
+g=new Game(753);for(let n=0;n<100;n++){g.setAim(60+(n*79)%300);g.drop();tick(g,90);if(g.status==='over')break;}for(const b of g.bodies){assert(Number.isFinite(b.position.x)&&Number.isFinite(b.position.y));assert(b.position.y<660,'floor contains fruits');assert(b.level>=0&&b.level<radii.length);}assert(Game.restore(g.snapshot()));
+console.log(JSON.stringify({physics:true,atomicMerges:true,finalFruit:true,cooldown:true,nudgeLimit:true,saveRestore:true,invalidSaves:true,overflowGrace:true,simulation:true}));

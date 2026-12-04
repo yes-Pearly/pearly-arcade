@@ -2,7 +2,7 @@
 
 **Jouer : https://yes-pearly.github.io/pearly-arcade/**
 
-41 jeux dans le catalogue : 31 jeux libres déjà présents, sept chargeurs de jeux originaux, l’ancien Drive Mad et Hill Climb Racing Lite intégrés depuis des hébergements externes, un dossier Wordle bilingue regroupant quatre modes, plus 4 courts-métrages libres diffusés depuis Internet Archive. Aucune publicité ajoutée par le portail.
+42 jeux dans le catalogue : 31 jeux libres déjà présents, sept chargeurs de jeux originaux, l’ancien Drive Mad et Hill Climb Racing Lite intégrés depuis des hébergements externes, un dossier Wordle bilingue regroupant quatre modes, Fruit Drop en bêta, plus 4 courts-métrages libres diffusés depuis Internet Archive. Aucune publicité ajoutée par le portail.
 
 ## Catalogue et iPad
 
@@ -129,3 +129,9 @@ Vérifications : `node tests/wordle.cjs` couvre les doublons, les deux dictionna
 ## Dossier Wordle (v18)
 
 Une seule carte Wordle ouvre une fenêtre de dossier avec Solo, Duo, Quatro et Octo. Les autres cartes Wordle sont masquées du catalogue ; la recherche et les anciens favoris retrouvent le dossier. Le bouton Modes dans le lecteur retourne au choix des quatre variantes. Les liens directs, sauvegardes et statistiques de chaque mode restent compatibles.
+
+## Fruit Drop et indications bêta (v21)
+
+Jeu de fusion indépendant avec illustrations SVG originales et physique Matter.js 0.20.0 (MIT), entièrement local et sans publicité. Onze tailles de fruits, fusions en chaîne, prochain fruit, cinq poussées par direction et sauvegarde des positions. Ce jeu ne reprend pas les textures ou le code de Watermelon Drop. Les règles ne prétendent pas reproduire exactement une version propriétaire.
+
+Fruit Drop, Wordle Duo, Quatro et Octo portent un avertissement visible : bêta, pas encore assez testé. Les contrôles automatisés et essais navigateur restent limités ; aucun test sur iPad physique.

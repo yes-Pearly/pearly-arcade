@@ -51,6 +51,26 @@
     }
   },
   {
+    "id": "fruit-drop",
+    "title": "Fruit Drop · Bêta",
+    "tag": "Réflexion",
+    "desc": "Vise, lâche et fusionne les fruits jusqu’à la pastèque. Création indépendante en bêta, pas encore assez testée.",
+    "author": "Pearly Arcade · physique Matter.js de Liam Brummitt",
+    "source": "https://github.com/yes-Pearly/pearly-arcade/tree/main/games/fruit-drop",
+    "license": "MIT",
+    "licensePath": "LICENSE",
+    "path": "games/fruit-drop/",
+    "orientation": "any",
+    "controls": "native",
+    "firstPartySave": true,
+    "beta": true,
+    "hint": "Glisse le doigt pour viser et relâche pour lâcher le fruit, ou touche Lâcher. Deux fruits identiques fusionnent. Cinq poussées par direction. Bêta : pas encore assez testé.",
+    "keyboardHint": "Flèches gauche/droite pour viser, espace pour lâcher. Partie mémorisée sur cet appareil.",
+    "thumb": "assets/screens/fruit-drop.jpg?v=21",
+    "thumbFit": "cover",
+    "thumbPosition": "50% 50%"
+  },
+  {
     "id": "wordle-duo",
     "title": "Wordle Duo · 2 mots",
     "tag": "Réflexion",
@@ -70,7 +90,8 @@
     "thumb": "assets/screens/wordle-duo.jpg?v=17",
     "thumbFit": "cover",
     "thumbPosition": "50% 50%",
-    "parent": "wordle"
+    "parent": "wordle",
+    "beta": true
   },
   {
     "id": "wordle-quatro",
@@ -92,7 +113,8 @@
     "thumb": "assets/screens/wordle-quatro.jpg?v=17",
     "thumbFit": "cover",
     "thumbPosition": "50% 50%",
-    "parent": "wordle"
+    "parent": "wordle",
+    "beta": true
   },
   {
     "id": "wordle-octo",
@@ -114,7 +136,8 @@
     "thumb": "assets/screens/wordle-octo.jpg?v=17",
     "thumbFit": "cover",
     "thumbPosition": "50% 50%",
-    "parent": "wordle"
+    "parent": "wordle",
+    "beta": true
   },
   {
     "id": "drive-mad-200",

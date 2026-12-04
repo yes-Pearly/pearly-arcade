@@ -6,7 +6,7 @@ const arrow='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 9 7-9 7Z"
 const cards=document.getElementById('cards'),search=document.getElementById('search'),filterRow=document.getElementById('filters');
 let items=[],allItems=[],category='Tout',favorites=[];
 try{favorites=JSON.parse(localStorage.getItem('pearly-favorites')||'[]');if(!Array.isArray(favorites))favorites=[];}catch(_){}
-const playLink=g=>'play.html?game='+g.id+'&v=18';
+const playLink=g=>'play.html?game='+g.id+'&v=21';
 const linkFor=g=>isFilm?'watch.html?film='+g.id:g.folder?'./?collection='+g.id:playLink(g);
 let folderDialog=null,folderTrigger=null;
 function attachLink(link,game){
@@ -18,7 +18,7 @@ function attachLink(link,game){
 function openCollection(game,trigger){
  if(!folderDialog){
   folderDialog=document.createElement('dialog');folderDialog.className='game-folder';folderDialog.setAttribute('aria-labelledby','folder-title');folderDialog.setAttribute('aria-describedby','folder-description');
-  folderDialog.innerHTML='<header class="folder-bar"><button type="button" class="folder-back">Tous les jeux</button><span class="folder-path">Jeux / Wordle</span><button type="button" class="folder-close" aria-label="Fermer le dossier">✕</button></header><div class="folder-content"><div class="folder-heading"><svg viewBox="0 0 48 40" aria-hidden="true"><path d="M3 9a5 5 0 0 1 5-5h12l5 6h15a5 5 0 0 1 5 5v17a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5Z"/></svg><div><h2 id="folder-title"></h2><p id="folder-description">Choisis ton mode · français et anglais</p></div></div><div class="folder-grid"></div><p class="folder-note">Chaque mode conserve sa partie. Nouvelles parties illimitées.</p></div>';
+  folderDialog.innerHTML='<header class="folder-bar"><button type="button" class="folder-back">Tous les jeux</button><span class="folder-path">Jeux / Wordle</span><button type="button" class="folder-close" aria-label="Fermer le dossier">✕</button></header><div class="folder-content"><div class="folder-heading"><svg viewBox="0 0 48 40" aria-hidden="true"><path d="M3 9a5 5 0 0 1 5-5h12l5 6h15a5 5 0 0 1 5 5v17a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5Z"/></svg><div><h2 id="folder-title"></h2><p id="folder-description">Choisis ton mode · français et anglais</p></div></div><div class="folder-grid"></div><p class="folder-note">Duo, Quatro et Octo sont en bêta et pas encore assez testés. Chaque mode conserve sa partie.</p></div>';
   for(const button of folderDialog.querySelectorAll('button'))button.onclick=()=>folderDialog.close();
   folderDialog.addEventListener('click',event=>{if(event.target===folderDialog){const r=folderDialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)folderDialog.close();}});
   folderDialog.addEventListener('close',()=>{document.body.classList.remove('folder-open');const url=new URL(location.href);if(url.searchParams.has('collection')){url.searchParams.delete('collection');history.replaceState(null,'',url);}folderTrigger?.focus();});
@@ -33,7 +33,7 @@ function openCollection(game,trigger){
   link.appendChild(photo(child));const copy=document.createElement('div');copy.className='folder-mode-copy';
   const title=document.createElement('h3');title.textContent=mode.label;
   const detail=document.createElement('p');detail.textContent=mode.words+' mot'+(mode.words>1?'s':'')+' · '+mode.attempts+' essais';
-  const badge=document.createElement('span');badge.className='folder-language';badge.textContent='FR / EN';copy.append(title,detail,badge);link.appendChild(copy);grid.appendChild(link);
+  const badge=document.createElement('span');badge.className='folder-language';badge.textContent=child.beta?'FR / EN · Bêta':'FR / EN';copy.append(title,detail,badge);link.appendChild(copy);grid.appendChild(link);
  }
  document.body.classList.add('folder-open');if(!folderDialog.open)folderDialog.showModal();
 }
@@ -49,7 +49,7 @@ function render(){
   const card=document.createElement('article');card.className='game-card';
   const a=document.createElement('a');attachLink(a,g);a.className='card-link';
   const picture=photo(g);const overlay=document.createElement('span');overlay.className='photo-action';overlay.innerHTML=g.folder?'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h7l3 3h8v12H3Z"/></svg>':arrow;picture.appendChild(overlay);
-  const badge=document.createElement('span');badge.className='photo-label';badge.textContent=isFilm?g.duration:(g.folder?g.folder.modes.length+' modes':g.external?'Hébergé ailleurs':g.adaptation?'Adaptation amateur':'');if(badge.textContent)picture.appendChild(badge);
+  const badge=document.createElement('span');badge.className='photo-label';badge.textContent=isFilm?g.duration:(g.beta?'Bêta · pas encore assez testé':g.folder?g.folder.modes.length+' modes':g.external?'Hébergé ailleurs':g.adaptation?'Adaptation amateur':'');if(badge.textContent)picture.appendChild(badge);
   const body=document.createElement('div');body.className='card-copy';
   const title=document.createElement('h3');title.textContent=g.title;
   const meta=document.createElement('p');meta.className=isFilm?'':'card-purpose';meta.textContent=isFilm?g.tag:g.desc;
@@ -68,7 +68,7 @@ function feature(main,side){
 }
 search.addEventListener('input',render);document.getElementById('reset').onclick=()=>{search.value='';choose('Tout');search.focus();};
 document.querySelector('[data-nav="'+view+'"]').setAttribute('aria-current','page');
-fetch((isFilm?'films.json':'games.json')+'?v=18').then(r=>{if(!r.ok)throw Error();return r.json();}).then(data=>{
+fetch((isFilm?'films.json':'games.json')+'?v=21').then(r=>{if(!r.ok)throw Error();return r.json();}).then(data=>{
  allItems=data;items=data.filter(g=>!g.parent).map(g=>g.folder?{...g,title:g.folder.title,desc:g.folder.desc}:g);
  if(!isFilm){favorites=[...new Set(favorites.map(id=>data.find(g=>g.id===id)?.parent||id))];try{localStorage.setItem('pearly-favorites',JSON.stringify(favorites));}catch(_){}}
  document.getElementById('total-count').textContent=items.length;
