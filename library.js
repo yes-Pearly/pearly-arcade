@@ -6,7 +6,7 @@ const arrow='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 9 7-9 7Z"
 const cards=document.getElementById('cards'),search=document.getElementById('search'),filterRow=document.getElementById('filters');
 let items=[],allItems=[],category='Tout',favorites=[];
 try{favorites=JSON.parse(localStorage.getItem('pearly-favorites')||'[]');if(!Array.isArray(favorites))favorites=[];}catch(_){}
-const playLink=g=>'play.html?game='+g.id+'&v=21';
+const playLink=g=>'play.html?game='+g.id+'&v=21.1';
 const linkFor=g=>isFilm?'watch.html?film='+g.id:g.folder?'./?collection='+g.id:playLink(g);
 let folderDialog=null,folderTrigger=null;
 function attachLink(link,game){
@@ -68,7 +68,7 @@ function feature(main,side){
 }
 search.addEventListener('input',render);document.getElementById('reset').onclick=()=>{search.value='';choose('Tout');search.focus();};
 document.querySelector('[data-nav="'+view+'"]').setAttribute('aria-current','page');
-fetch((isFilm?'films.json':'games.json')+'?v=21').then(r=>{if(!r.ok)throw Error();return r.json();}).then(data=>{
+fetch((isFilm?'films.json':'games.json')+'?v=21.1').then(r=>{if(!r.ok)throw Error();return r.json();}).then(data=>{
  allItems=data;items=data.filter(g=>!g.parent).map(g=>g.folder?{...g,title:g.folder.title,desc:g.folder.desc}:g);
  if(!isFilm){favorites=[...new Set(favorites.map(id=>data.find(g=>g.id===id)?.parent||id))];try{localStorage.setItem('pearly-favorites',JSON.stringify(favorites));}catch(_){}}
  document.getElementById('total-count').textContent=items.length;
