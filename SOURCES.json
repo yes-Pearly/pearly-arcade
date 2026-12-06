@@ -280,5 +280,35 @@
       "sha256": "72d30be0f579eb02ce1e0b6f9d359a4f392e6837e5a26ba8be5dbee7f88e24ae"
     },
     "note": "Independent merge game; no Watermelon Drop code or textures copied. Beta, not tested enough yet."
+  },
+  "krillion": {
+    "engine": {
+      "repository": "https://github.com/ailingqu/krillion-game",
+      "commit": "1fe4d464aa451d4ae3190db279cc22953eb19485",
+      "license": "MIT"
+    },
+    "minecraftBank": {
+      "repository": "https://github.com/songshiqiang/krillion-game-public",
+      "commit": "7f9a13f664f3a636d846ec67b4f117d924290c4c",
+      "license": "MIT",
+      "source": "src/data/pack-minecraft.ts"
+    },
+    "integration": "Independent editions: fixed editorial rarity, English reference banks, no official APIs/accounts/ads. Local pause and periodic remaining-time saves. Native touch input; local assets only."
+  },
+  "minellion": {
+    "engine": {
+      "repository": "https://github.com/ailingqu/krillion-game",
+      "commit": "1fe4d464aa451d4ae3190db279cc22953eb19485",
+      "license": "MIT"
+    },
+    "minecraftBank": {
+      "repository": "https://github.com/songshiqiang/krillion-game-public",
+      "commit": "7f9a13f664f3a636d846ec67b4f117d924290c4c",
+      "license": "MIT",
+      "source": "src/data/pack-minecraft.ts"
+    },
+    "integration": "Independent editions: fixed editorial rarity, English reference banks, no official APIs/accounts/ads. Local pause and periodic remaining-time saves. Native touch input; local assets only.",
+    "bank": "90 curated Minecraft prompts, 10 ambiguous categories excluded",
+    "art": "Original Pearly Arcade pickaxe SVG; no Minecraft textures copied"
   }
 }

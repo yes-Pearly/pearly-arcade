@@ -2,7 +2,7 @@
 
 **Jouer : https://yes-pearly.github.io/pearly-arcade/**
 
-42 jeux dans le catalogue : 31 jeux libres déjà présents, sept chargeurs de jeux originaux, l’ancien Drive Mad et Hill Climb Racing Lite intégrés depuis des hébergements externes, un dossier Wordle bilingue regroupant quatre modes, Fruit Drop en bêta, plus 4 courts-métrages libres diffusés depuis Internet Archive. Aucune publicité ajoutée par le portail.
+44 jeux dans le catalogue : 31 jeux libres déjà présents, sept chargeurs de jeux originaux, l’ancien Drive Mad et Hill Climb Racing Lite intégrés depuis des hébergements externes, un dossier Wordle bilingue regroupant quatre modes, Fruit Drop en bêta, plus 4 courts-métrages libres diffusés depuis Internet Archive. Aucune publicité ajoutée par le portail.
 
 ## Catalogue et iPad
 
@@ -135,3 +135,7 @@ Une seule carte Wordle ouvre une fenêtre de dossier avec Solo, Duo, Quatro et O
 Jeu de fusion indépendant avec illustrations SVG originales et physique Matter.js 0.20.0 (MIT), entièrement local et sans publicité. Onze tailles de fruits, fusions en chaîne, prochain fruit, cinq poussées par direction et sauvegarde des positions. Ce jeu ne reprend pas les textures ou le code de Watermelon Drop. Les règles ne prétendent pas reproduire exactement une version propriétaire.
 
 Fruit Drop, Wordle Duo, Quatro et Octo portent un avertissement visible : bêta, pas encore assez testé. Les contrôles automatisés et essais navigateur restent limités ; aucun test sur iPad physique.
+
+### Krillion & Minellion — éditions indépendantes
+
+Deux adaptations locales, sans publicité, du format à réponses rares. Moteur MIT de Cubes 2048 ; banque générale et banque Minecraft indépendantes des services originaux. Questions en anglais, 7 manches de 25 secondes, défi quotidien, entraînement illimité et sauvegardes distinctes avec export/import. Rareté fixe, sans statistiques en temps réel. Sources et reproduction du build : `games/krillion/ABOUT.html`.

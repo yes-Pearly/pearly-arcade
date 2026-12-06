@@ -1,0 +1,25 @@
+
+/* Pearly tablet layout: native input, generous hit targets, compact embedded height. */
+html,body,#root{min-height:100dvh}.game,.ocean,.play-content{min-height:100dvh}
+.icon-button{width:48px;height:48px}.utility{top:16px;flex-direction:row;gap:8px}.menu-toggle{top:16px}
+.home-content{padding-top:90px;padding-bottom:30px}.title-block .logo{font-size:clamp(46px,8vw,82px);margin-bottom:14px}
+.subtitle{font-size:22px;margin-bottom:12px}.edition-note{font:14px/1.5 system-ui;color:#162f48;margin-bottom:12px}
+.tagline{font-size:16px;color:#294a69;letter-spacing:.3px}.sky{height:320px}.water,.ruler{top:320px}.boat{top:221px}
+.home-actions{margin-top:100px}.home-links{flex-wrap:wrap;font-size:14px}.home-links button,.small-link,.text-button{min-height:48px;font-size:14px}
+.home-links button{font-size:14px;letter-spacing:.4px}.bank-count,.quiet,.input-hint{font-size:14px}.home-friend{top:410px}
+.play-content{padding:80px 24px 30px}.hud{min-height:72px}.stat small,.progress small{font-size:13px;letter-spacing:1px}
+.prompt-panel{margin-top:22px;min-height:115px}.prompt-panel h1{font-size:clamp(24px,3vw,34px);margin-bottom:12px}.eyebrow{margin-bottom:12px}
+.answer-area{margin-top:42px}.reveal-actions{margin-top:38px}.answer-area input{font-size:22px;min-height:60px}.answer-area .pixel-button{min-height:60px}
+.prompt-note{font-size:14px}.reveal-message{font-size:16px}.game.scanlines:after{opacity:.3}.home-links>span{flex-basis:100%}
+html[data-edition=minellion]{--pink:#91e68b;--blue:#8de7a4}
+html[data-edition=minellion] .sky{background:linear-gradient(#a6d9cd,#deeed0)}
+html[data-edition=minellion] .boat,html[data-edition=minellion] .fish,html[data-edition=minellion] .wave{display:none}
+html[data-edition=minellion] .water{border-top:14px solid #6c9854;background:repeating-linear-gradient(90deg,transparent 0 62px,#142a2622 62px 64px),repeating-linear-gradient(0deg,#223733 0 62px,#182b29 62px 64px)}
+html[data-edition=minellion] .underwater .water{border-top:0;background:radial-gradient(ellipse at 30% 20%,#2f5945,#101e21 80%)}
+html[data-edition=minellion] .bubble{border-radius:0;border-color:#94eb95;opacity:.5}
+html[data-edition=minellion] .title-block .logo{text-shadow:-4px 4px #385d3c,4px -4px #83dfb9}
+html[data-edition=minellion] .home-friend span{display:none}
+.sea-note{display:none}.boat{left:8%}.underwater .diver{opacity:.35}
+@media(max-height:650px){.home-content{padding-top:78px}.title-block .logo{font-size:58px}.subtitle{font-size:18px;margin-bottom:8px}.home-actions{margin-top:48px}.sky{height:260px}.water,.ruler{top:260px}.boat{top:161px}.home-friend{top:350px}.begin{min-height:60px}.howto{margin-bottom:14px}.bank-count{margin-top:15px}.play-content{padding-top:76px}.hud{min-height:60px}.stat{padding:7px 12px}.stat strong{font-size:26px}.prompt-panel{margin-top:14px;min-height:90px}.prompt-panel h1{font-size:27px}.answer-area,.reveal-actions{margin-top:22px}.timer{font-size:30px;margin-bottom:12px}.sea-note{display:none}}
+@media(max-width:700px){.utility{right:12px;top:12px}.menu-toggle{left:12px;top:12px}.icon-button{width:44px;height:44px}.home-content{padding:86px 18px 24px}.title-block .logo{font-size:clamp(38px,11vw,70px)}.tagline{font-size:15px}.edition-note{font-size:14px}.home-actions{margin-top:90px}.hud{padding:0;gap:10px}.hud .stat small,.progress small{font-size:12px}.progress{padding-top:10px}.progress i{width:10px}.progress>div{gap:4px}.hud .stat{min-width:72px}.play-content{padding:76px 15px 26px}.prompt-panel{margin-top:24px}.prompt-panel h1{font-size:26px}.answer-area{margin-top:36px}.input-hint{font-size:14px}.home-links button{font-size:14px;white-space:normal}.home-links>span{font-size:14px}.bank-count{font-size:14px}.small-link{font-size:14px}}
+@media(max-height:450px){.game,.ocean,.play-content{min-height:100dvh}.play-content{padding-top:68px}.hud{min-height:44px}.hud .stat strong{font-size:21px}.prompt-panel{min-height:0;margin-top:12px}.prompt-panel h1{font-size:22px}.prompt-note{display:none}.eyebrow{margin-bottom:5px}.answer-area,.reveal-actions{margin-top:15px}.timer{font-size:24px;display:flex;align-items:center;gap:12px;margin-bottom:8px}.timer-track{flex:1}.answer-area form{margin:0}.input-hint{margin-bottom:0}.diver{display:none}}

@@ -111,3 +111,9 @@ Regroupement des quatre variantes sous une seule carte et fenêtre de choix. Nav
 ## v21 — Fruit Drop en bêta
 
 Nouveau jeu indépendant. Matter.js 0.20.0 conservé sans modification, avec sa licence MIT. Mécaniques, interface, sauvegarde et onze illustrations SVG écrites pour Pearly Arcade. Aucun asset propriétaire repris. Indications bêta ajoutées aux trois modes Wordle multiples sans réécriture de leurs moteurs.
+
+## Krillion et Minellion — 6 décembre 2026
+
+Deux éditions indépendantes sans publicité : moteur React/TypeScript MIT de Cubes 2048 (ailingqu/krillion-game), banque générale incluse ; banque Minecraft de songshiqiang/krillion-game-public. Questions et noms en anglais. Aucun compte, SDK publicitaire ou appel aux serveurs des jeux originaux. Les scores de rareté sont éditoriaux et fixes ; les réponses sont une liste de référence, non exhaustive. Les parties et statistiques sont séparées de krillion.io et minellion.io.
+
+Ajouts Pearly : iframe et pause réelle, commandes tactiles natives et boutons de 44–60 px, disposition compacte, deux espaces de sauvegarde avec export/import, sauvegarde périodique du temps restant pour reprendre après rechargement, thème de mine et illustration de pioche originaux. Sources modifiables et script de build dans games/krillion. Notices MIT des dépendances et OFL conservées. Aucune texture Minecraft copiée.
