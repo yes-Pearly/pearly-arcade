@@ -1,10 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" role="img" aria-label="PearlyStudio">
  <defs>
-  <radialGradient id="l" cx="30%" cy="20%" r="82%"><stop stop-color="#f8ffff"/><stop offset=".18" stop-color="#a9f6fc"/><stop offset=".5" stop-color="#5989ff"/><stop offset=".83" stop-color="#562be3"/><stop offset="1" stop-color="#c5a2ff"/></radialGradient>
-  <radialGradient id="s" cx="28%" cy="15%" r="85%"><stop stop-color="#fff"/><stop offset=".55" stop-color="#effaff"/><stop offset=".87" stop-color="#b3c5ff"/><stop offset="1" stop-color="#ebe1ff"/></radialGradient>
+  <radialGradient id="glass" cx="30%" cy="17%" r="86%">
+   <stop stop-color="#f8ffff"/><stop offset=".14" stop-color="#aff7ff"/><stop offset=".38" stop-color="#72afff"/><stop offset=".62" stop-color="#526df3"/><stop offset=".85" stop-color="#5430e5"/><stop offset="1" stop-color="#9458ff"/>
+  </radialGradient>
+  <linearGradient id="rim" x1="25%" x2="73%" y1="13%" y2="100%"><stop stop-color="#748fff" stop-opacity="0"/><stop offset=".68" stop-color="#797cfa" stop-opacity="0"/><stop offset="1" stop-color="#d5afff"/></linearGradient>
+  <linearGradient id="wave" x1="40%" x2="60%" y1="0%" y2="100%"><stop stop-color="#a1cfff" stop-opacity=".33"/><stop offset=".68" stop-color="#d1d5ff" stop-opacity=".22"/><stop offset="1" stop-color="white" stop-opacity=".26"/></linearGradient>
  </defs>
- <circle cx="32" cy="32" r="31" fill="url(#l)"/>
- <path d="M4 37Q18 49 35 26T61 25A29 29 0 0 1 4 37" fill="#aec8ff" opacity=".38"/>
- <circle cx="32" cy="32" r="17" fill="url(#s)"/>
- <ellipse cx="22" cy="10" rx="8" ry="2.7" fill="#fff" opacity=".85" transform="rotate(-23 22 10)"/>
+ <circle cx="626" cy="624" r="612" fill="url(#glass)"/>
+ <circle cx="626" cy="624" r="612" fill="url(#rim)"/>
+ <path d="M75 718C228 854 407 850 594 534C831 135 1186 226 1206 569C1226 929 970 1183 629 1180C349 1178 148 1018 75 718Z" fill="url(#wave)"/>
+ <ellipse cx="431" cy="195" rx="159" ry="52" transform="rotate(-23 431 195)" fill="#fff" opacity=".82"/>
+ <path fill="#fff" d="M515 527C383 581 299 697 334 805C371 928 504 1007 630 1003C758 999 856 923 874 827C844 888 784 919 764 906C731 886 730 780 793 666C840 583 781 534 765 484C754 444 799 437 820 423C833 414 837 393 833 378C831 371 841 362 823 358C789 352 794 321 744 313C739 292 728 263 723 255Q718 240 703 273L690 307L664 276Q655 265 649 281C634 315 625 355 630 378C614 418 625 448 646 474C663 497 651 535 595 579C559 608 491 635 452 708C409 799 466 883 552 916C440 897 385 783 400 704C413 621 459 566 515 527Z"/>
 </svg>

@@ -67,11 +67,7 @@ Les 31 jeux locaux ont été lancés dans l’aperçu aux dimensions iPad (1024�
 
 Vérification : `node tests/courses.cjs` couvre les packs et le catalogue ; `node tests/course-files.cjs` vérifie les 173 fichiers, les formats, les chemins et les liens. Navigation, choix avant le jeu, vidéos, activité interactive et adaptation iPad/téléphone vérifiés dans le navigateur.
 
-## Cinéma
-
-Big Buck Bunny (10 min), Sintel (15 min), Elephants Dream (11 min) et Tears of Steel (12 min). Films intégraux avec génériques, lecture native en ligne, sans publicité ajoutée. Les langues sont indiquées dans le catalogue. Les vidéos restent hébergées par Internet Archive et peuvent être indisponibles si ce service ne répond pas ou est inaccessible sur le réseau utilisé. Un lien vers la copie autorisée est proposé en cas d’échec.
-
-Blender Foundation et les auteurs conservent leurs droits. Elephants Dream est sous CC BY 2.5 ; les trois autres sous CC BY 3.0. Les sources officielles, copies et attributions figurent dans films.json et credits.html. Les images proviennent des projets officiels Blender Studio ; les films ne sont pas modifiés.
+Les courts-métrages et leurs crédits sont désormais sur [Pearly Cinema](https://sites.google.com/view/pearly-cinema/catalogue). Les anciennes adresses du cinéma y renvoient. Les affiches de Blender Foundation et des auteurs restent sous CC BY 3.0, sauf Elephants Dream sous CC BY 2.5.
 
 ## Droits et provenance
 
