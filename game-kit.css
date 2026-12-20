@@ -73,3 +73,35 @@ html,body{overscroll-behavior:none!important;-webkit-user-select:none;user-selec
 .pearly-embedded[data-game=cross-road] .pearly-canvas-root{width:min(calc(100dvh - 146px),calc(100vw - 28px))!important}.pearly-embedded[data-game=cross-road] .dpad{width:min(600px,calc(100vw - 36px))!important}.pearly-embedded[data-game=cross-road] .dpad button{background:#263e59!important;border:1px solid #fff2!important;color:#c9def6!important;box-shadow:none!important}
 @media(min-aspect-ratio:6/5){.pearly-embedded[data-game=cross-road] .board-col{flex-direction:row!important;gap:24px!important}.pearly-embedded[data-game=cross-road] .pearly-canvas-root{width:min(calc(100dvh - 32px),calc(100vw - 246px))!important}.pearly-embedded[data-game=cross-road] .dpad{width:180px!important;margin:0!important}}
 @media(pointer:coarse),(max-width:1100px){[data-game=mario] #wrap{bottom:90px!important}}
+
+/* PearlyStudio · surfaces partagées. Les dimensions du plateau restent propres à chaque moteur. */
+:root{--surface:#22242e;--edge:#ffffff26;--muted:#c0c6d6;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+body{background:radial-gradient(ellipse at 50% 0%,color-mix(in srgb,var(--accent) 12%,#161823),#101116 78%)!important;color:#f5f6fb}
+.panel{background:#1d1f29!important;border-color:#ffffff12!important;box-shadow:0 10px 40px #02041540!important}
+.stat,.hud-item{background:#2c2f3c!important;border-color:transparent!important;border-radius:14px!important}
+.hud-item{background:#1d202fec!important;backdrop-filter:none}
+.stat small,.hud-item small{font-size:11px!important;color:#c7cadd!important;letter-spacing:.045em!important}
+.stat span,.hud-item span{font-weight:680!important;color:white!important}
+.btn-primary,.start-btn{border-radius:24px!important;font-weight:650!important;box-shadow:none!important}
+.btn-ghost,.actions button:not(.btn-primary),.modes button:not(.active),.over-btns .btn-ghost,.btn-row .btn-ghost{background:#313442!important;color:#f1f3fc!important;border-color:transparent!important;border-radius:22px!important}
+button:focus-visible,select:focus-visible{outline:3px solid #9ed5ff!important;outline-offset:3px}
+[data-game="2048"] .game-container{background:#252941!important;border-radius:26px!important}
+[data-game="2048"] .grid-cell{background:#ffffff16!important;border-radius:16px!important}
+[data-game="2048"] .tile-inner{font-family:inherit!important;font-weight:720!important;letter-spacing:-.05em;border-radius:16px!important}
+[data-game="2048"] .score-container,[data-game="2048"] .best-container{background:#2c3045!important;border-radius:14px!important;color:white!important}
+[data-game="2048"] .score-container:after,[data-game="2048"] .best-container:after{color:#d8dbef!important}
+[data-game="2048"] .game-intro{font-size:15px!important;color:#d4d7e9!important}
+[data-game="2048"] .restart-button{background:white!important;color:#181720!important;font-size:15px!important;border-radius:24px}
+[data-game="2048"] .tile-2 .tile-inner{background:#fff6ff!important;color:#38204a!important}
+[data-game="2048"] .tile-4 .tile-inner{background:#f9cdf3!important;color:#521642!important}
+[data-game="2048"] .tile-8 .tile-inner{background:#ed94c1!important;color:#4f1032!important}
+[data-game="2048"] .tile-16 .tile-inner{background:#bd316d!important;color:white!important}
+[data-game="2048"] .tile-32 .tile-inner{background:#8c217f!important;color:white!important}
+[data-game="2048"] .tile-64 .tile-inner{background:#782caf!important;color:white!important}
+[data-game="2048"] .tile-128 .tile-inner{background:#412cae!important;color:white!important}
+[data-game="2048"] .tile-256 .tile-inner{background:#2062c5!important;color:white!important}
+[data-game="2048"] .tile-512 .tile-inner{background:#86c9ff!important;color:#102852!important}
+[data-game="2048"] .tile-1024 .tile-inner{background:#ffc789!important;color:#4b2703!important}
+[data-game="2048"] .tile-2048 .tile-inner{background:#ffe366!important;color:#4b2703!important}
+@media(prefers-reduced-motion:reduce){.panel button,.stat,.hud-item,.game-message,.tile,.tile-inner,.btn-primary,.start-btn{transition:none!important;animation:none!important}}
+@media(prefers-reduced-transparency:reduce){.hud-item{background:#1d202f!important}}

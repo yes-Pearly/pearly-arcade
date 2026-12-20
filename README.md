@@ -1,5 +1,7 @@
 # Pearly Arcade
 
+Une création de [PearlyStudio](https://overdrive-arcade.gionoarwani.chatgpt.site/pearly-studio).
+
 **[Jouer sur le nouveau site de Pearly Arcade](https://sites.google.com/view/pearly-arcade/jeux)**
 
 Google Sites affiche le catalogue de jeux en pleine page. Le [site d’origine sur GitHub Pages](https://yes-pearly.github.io/pearly-arcade/) reste accessible et héberge le catalogue. Selon ton navigateur, tes favoris et tes sauvegardes peuvent être séparés entre les deux sites.

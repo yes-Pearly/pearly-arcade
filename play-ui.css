@@ -1,0 +1,98 @@
+/* Shared game player */
+:root{color-scheme:dark;--player:#111216;--surface:#24252c;--secondary:#c8cad5;--focus:#9acbff}
+html,body{background:var(--player);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;color:#f8f8fb;letter-spacing:-.012em}
+.studio-bar{background:var(--player);border:0;height:74px;padding:12px 22px;gap:16px}
+.back,.tool,.to-studio,.studio .tools .course-launch{min-height:44px!important;min-width:44px!important;padding:0 15px;border:none!important;border-radius:24px!important;box-shadow:none!important;font:590 15px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif!important;color:#f7f8ff!important;background:var(--surface)!important}
+.to-studio{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;gap:8px;white-space:nowrap;background:transparent!important;padding:0 6px}
+.game-name h1{font-size:18px;margin:0 0 2px;letter-spacing:-.025em}
+.game-name p,.studio-foot,.studio-foot b,.studio-foot button{color:var(--secondary);font-size:13px;letter-spacing:0}
+.game-name p{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tool[aria-pressed=true]{background:#e2ecff!important;color:#0f2863!important}
+.studio-main{padding:0 16px}
+.game-shell{border:0;background:#11131b;border-radius:24px;box-shadow:none}
+.launch-panel{background:#191d2c;align-items:safe center}
+.launch-panel:after{background:linear-gradient(110deg,#090b1980,#090a12ba)}
+.launch-backdrop{filter:blur(40px) saturate(1.35);opacity:.56}
+.launch-card{max-width:1100px;width:100%;grid-template-columns:1.08fr 1fr;gap:6%}
+.launch-art{display:block;width:100%;aspect-ratio:1.45;object-fit:contain;background:#10121d;border-radius:26px;box-shadow:0 18px 65px #01081733}
+[data-art] .launch-art{aspect-ratio:1.4;object-fit:contain;box-shadow:none;background:none;border:0}
+[data-art] .launch-backdrop{display:none}
+[data-art] .launch-panel:after{background:radial-gradient(ellipse at 18% 36%,var(--halo),transparent 63%),#10121b}
+[data-art=fruit]{--halo:#047859}
+[data-art=tiles]{--halo:#962e70}
+[data-art=words]{--halo:#324cb0}
+.eyebrow,.modal-label{letter-spacing:.065em;font-weight:650;font-size:13px;color:#dde2f7;margin-bottom:12px}
+.launch-copy h2{font-size:clamp(34px,4.4vw,64px);letter-spacing:-.05em;line-height:1.04;text-wrap:balance;overflow-wrap:anywhere}
+.launch-desc,.modal-card p,.drawer>p{font-size:17px;line-height:1.5;color:#e1e4ed;text-wrap:pretty}
+.control-tip{border:0;border-left:3px solid #fff6;padding:0 0 0 14px;background:none;border-radius:0;color:#d9dce6;font-size:15px;line-height:1.5}
+.primary,.secondary{min-height:48px;color:white;font-size:16px;font-weight:610;background:#343640;border:0;border-radius:26px;padding:10px 24px}
+.primary{color:#121318;background:white}
+#launch{padding:12px 30px}
+.studio-foot{padding:1px 24px;min-height:47px}
+.studio-foot button{min-height:44px;color:#b9daff;font-weight:600}
+.modal-card,.drawer{background:#202127;box-shadow:0 20px 70px #0005;border:1px solid #fff2;border-radius:26px}
+.modal-card h2,.drawer h2{letter-spacing:-.04em}
+.drawer .controls-preferences{background:#ffffff08;border:0;border-radius:16px}
+.drawer .controls-preferences select{font-size:16px;min-height:44px;background:var(--surface);color:white;border-color:#fff3}
+.drawer dl,.drawer a,.drawer .author,.drawer .controls-preferences label,.drawer #controls-status{font-size:14px;line-height:1.5;color:#d8dce9}
+.drawer a{display:inline-flex;align-items:center;min-height:44px;color:#a8cdff}
+.veil{background:#070811b3;backdrop-filter:blur(12px);overflow:auto;align-items:safe center}
+:where(button,a,select):focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+@media(hover:hover){.primary:hover,.secondary:hover,.to-studio:hover,.tool:enabled:hover,.back:hover{filter:brightness(.9)}}
+@media(max-width:1180px){
+  .tool .label,.to-studio span{display:none}
+  .tool,.back,.to-studio{padding:0 10px}
+  .studio-bar{gap:10px;padding:8px 12px;height:64px}
+  .launch-card{gap:4%}
+}
+@media(max-width:850px){
+  .back span,.studio .tools .course-launch span{display:none!important}
+  .studio .tools .course-launch{padding:0 10px}
+  .launch-desc{font-size:16px}
+  .game-name h1{font-size:16px}
+  .game-name p,.studio-foot,.studio-foot button{font-size:12px}
+  .studio-foot b{display:none}
+  .studio-main{padding:0 8px}
+  .game-shell{border-radius:16px}
+}
+@media(max-width:660px) and (orientation:portrait){
+  .studio-bar,.focus-mode .studio-bar{height:auto;min-height:0;padding:5px 10px 8px;gap:6px;flex-wrap:wrap}
+  .game-name{flex:1;min-width:0;margin:0}
+  .to-studio{padding:0}
+  .studio .tools{width:100%;display:flex;gap:5px}
+  .studio .tools .tool,.studio .tools .course-launch{flex:1;min-width:44px!important;min-height:44px!important;padding:0}
+  .studio .tools .label{display:none}
+  .launch-card{display:flex;flex-direction:column;gap:14px;text-align:center;max-width:440px}
+  .launch-panel{padding:18px}
+  .launch-art,[data-art] .launch-art{height:clamp(110px,25vh,220px);margin:0;width:100%}
+  .launch-copy h2{font-size:clamp(29px,8vw,40px);margin-bottom:10px}
+  .eyebrow{margin-bottom:7px}
+  .launch-desc{margin-bottom:14px}
+  .control-tip{padding:0;text-align:center;border:0;font-size:14px;margin-bottom:18px}
+  .studio-foot{padding-inline:14px;gap:4px}
+  .studio-foot span{max-width:42%}
+  .modal-actions{flex-wrap:wrap;justify-content:center}
+  .modal-card{padding:21px}
+}
+@media(max-height:500px) and (orientation:landscape){
+ .studio-bar,.focus-mode .studio-bar{height:54px;padding:4px 8px;gap:5px}
+ .tools{gap:4px}.game-name{min-width:0}
+ .launch-panel{padding:15px 20px}
+ .launch-card{grid-template-columns:36% minmax(0,1fr);gap:5%}
+ .launch-art,[data-art] .launch-art{max-height:200px}
+ .launch-copy h2{font-size:28px;margin-bottom:6px}
+ .launch-desc,.control-tip,.eyebrow{font-size:13px;line-height:1.35;margin-bottom:9px}
+ .modal-card{padding:15px}.modal-card h2{margin:5px 0}
+ .veil{padding:10px}.studio-main{padding:0}
+}
+@media(max-width:560px) and (orientation:landscape){.game-name p,.game-name h1{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::after,*::before{transition:none!important;animation:none!important}}
+@media(prefers-reduced-transparency:reduce){.veil{background:#17181d;backdrop-filter:none}}
+.launch-copy .caption{color:#c3c6d3;font-size:13px;line-height:1.4}
+@media(min-width:375px) and (max-width:660px) and (orientation:portrait){
+  .to-studio span{display:inline;font-size:14px}
+}
+@media(max-width:520px) and (orientation:portrait){
+  .studio-foot>span{display:none}
+  .studio-foot{justify-content:center}
+}

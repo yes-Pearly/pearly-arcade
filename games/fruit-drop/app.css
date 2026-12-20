@@ -5,3 +5,27 @@
    inside its allocated height; the optional sidebar may scroll independently. */
 .layout{grid-template-rows:minmax(0,1fr)}.stage{height:100%}aside{min-height:0;overflow:auto;overscroll-behavior:contain}
 @media(max-height:700px){header{min-height:58px}.beta{padding:5px 10px}.actions{padding-top:7px}footer{padding-bottom:0}aside{gap:12px}.next-card{padding:10px}.next-card img{width:45px;height:45px}.ladder p{margin-bottom:8px}#evolution img{width:27px;height:27px}}
+
+/* PearlyStudio · Fruit Drop */
+:root{--ink:#112b25;--muted:#465f58;--line:#d1e4dc}
+body{background:radial-gradient(ellipse at 40% 15%,#fafffa,#e5f6ef);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+header h1,.scores strong{letter-spacing:-.045em;font-weight:720}
+.eyebrow{letter-spacing:.055em;font-size:11px}
+.scores strong{color:#005d48}
+h1 span,.beta{color:#71410e;background:#fff2d6;border:0}
+button{border-radius:26px;background:#006951;font-weight:630}
+button:focus-visible,canvas:focus-visible{outline-color:#1758cc}
+.small,button.secondary,.next-card,.over,dialog{background:white;color:var(--ink);border:0;box-shadow:0 2px 6px #143c2910,0 8px 20px #3357410a}
+.small{border-radius:50%}
+.stage{background:#ffffff70;border-radius:24px}
+.next-card,dialog,.over{border-radius:22px}
+.actions button:not(#drop){color:#144438;background:#d3eae3}
+.actions button#drop{background:#006951;color:white}
+.note,.ladder p,footer p{color:var(--muted)}
+@media(prefers-reduced-motion:reduce){button,.over,dialog{animation:none;transition:none}}
+.pearly-embedded header>div:first-child,.pearly-embedded .beta{display:none}
+.pearly-embedded .scores{flex:auto;justify-content:space-evenly;align-items:center;margin-left:0}
+.pearly-embedded .scores>div{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:550}
+.pearly-embedded .actions button:not(#drop) span{width:20px;line-height:20px;margin:2px auto}
+@media(min-width:660px){.pearly-embedded .actions button:not(#drop) span{margin-left:5px}}
+@media(max-height:500px){.pearly-embedded .actions button{min-height:44px}}

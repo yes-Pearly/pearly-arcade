@@ -9,3 +9,27 @@
 .duo .tile{font-size:max(15px,calc(var(--tile)*.51))}
 
 .beta-note{flex:none;font-size:11px;line-height:1.4;margin:6px 0 0;padding:5px 9px;border:1px solid #e6d5aa;border-radius:8px;background:#fff0d6;color:#745621;text-align:center}
+
+/* PearlyStudio · le contraste des lettres reste identique dans les quatre modes. */
+:root{--paper:#f4f6fd;--ink:#141a30;--muted:#535e77;--line:#dce1f0;--correct:#067252;--present:#ffd367;--absent:#56617a}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+.game-heading h1{letter-spacing:-.05em}
+.game-mark{background:#2954ce;color:#fff}
+.language-switch{background:#e2e7f3;border-radius:16px}
+.language-switch button{border-radius:12px}
+.icon-button{background:white;border:0;border-radius:50%;box-shadow:0 1px 5px #12244818}
+.new-button,.board-tabs button[aria-pressed=true]{background:#244fc6;color:white;border:0;box-shadow:none}
+.new-button{border-radius:24px}
+.board.is-active{background:#fff;border-color:#b9c9f4}
+.tile{border-color:#d6dcec;border-radius:min(10px,calc(var(--tile)*.19));background:white}
+.tile.filled{border-color:#5066b2}
+.keyboard-area{background:var(--paper)}
+.keyboard-row button{background:white;color:var(--ink);box-shadow:0 1px 3px #12244b22,0 1px 0 #ced4e5}
+.keyboard-row .action-key{color:#153b98;background:#d7e4ff}
+.keyboard-row button:is(.correct,.present,.absent){box-shadow:0 1px 2px #12244b1f}
+button:focus-visible,a:focus-visible{outline-color:#2354cd}
+@media(prefers-reduced-motion:reduce){.letter-row.latest .tile,.tile,.keyboard-row button{animation:none!important;transition:none!important}}
+.pearly-embedded .game-heading h1,.pearly-embedded .game-mark{display:none}
+.pearly-embedded .game-heading p{letter-spacing:0;font-size:14px;font-weight:550;color:var(--ink);line-height:1.35}
+@media(max-width:360px){.pearly-embedded .game-heading p{font-size:12px}}
+@media(min-height:600px){.language-switch button,.new-button{min-height:44px}}
