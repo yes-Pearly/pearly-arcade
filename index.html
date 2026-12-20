@@ -13,17 +13,23 @@
   <link rel="icon" href="icon.svg">
   <link rel="manifest" href="app.webmanifest">
   <link rel="stylesheet" href="courses.css?v=13">
-  <link rel="stylesheet" href="arcade.css?v=3">
+  <link rel="stylesheet" href="arcade.css?v=4">
   <script>
     // The player can return to the catalogue without the original query string.
     if (self !== top || new URLSearchParams(location.search).get('site') === 'google')
       document.documentElement.classList.add('arcade-embed');
   </script>
-  <script defer src="arcade.js?v=1"></script>
+  <script defer src="assets/studio/carousel.js"></script>
+  <script defer src="arcade.js?v=2"></script>
   <script defer src="course-store.js?v=13"></script>
   <script defer src="courses.js?v=17.1"></script>
-  <script defer src="studio-account.js"></script>
+  <script defer src="studio-account.js?v=2"></script>
   <script defer src="studio-visit.js"></script>
+<link rel="stylesheet" href="assets/studio/preferences.css">
+<link rel="stylesheet" href="assets/studio/surface.css">
+<script>try{document.documentElement.dataset.pearl=/^(light|ocean|lavender)$/.test(JSON.parse(localStorage.getItem('pearly.ui.v2'))?.theme)?'light':'dark'}catch{document.documentElement.dataset.pearl='dark'}</script>
+<script defer src="assets/studio/preferences.js" data-site="arcade"></script>
+<script defer src="assets/studio/locale.js"></script>
 </head>
 <body data-view="games">
   <a class="skip" href="#content">Aller au catalogue</a>
@@ -34,20 +40,17 @@
     <div class="header-inner wrap">
       <h1><a class="wordmark" href="./"><img src="icon.svg" width="36" height="36" alt="">Pearly Arcade</a></h1>
       <nav class="main-nav" aria-label="Navigation principale"><a href="films.html">Cinéma</a></nav>
-      <a class="studio-link" aria-label="PearlyStudio, le studio" href="https://overdrive-arcade.gionoarwani.chatgpt.site/pearly-studio" target="_blank" rel="noopener">
+      <a class="studio-link" aria-label="PearlyStudio, le studio" href="https://sites.google.com/view/pearlystudio/studio" target="_blank" rel="noopener">
         <img src="assets/studio/pearl.svg" alt="" width="24" height="24"><span>PearlyStudio</span>
       </a>
       <a id="studio-account" href="https://overdrive-arcade.gionoarwani.chatgpt.site/pearly-studio/compte" aria-label="Mon compte PearlyStudio" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="9" r="3.3"/><path d="M5 19a7.5 7.5 0 0 1 14 0"/></svg><span>Mon compte</span></a>
+      <button type="button" class="ps-icon" data-ps="settings" aria-label="Réglages"></button>
     </div>
   </header>
   <main class="wrap">
     <section class="showcase" aria-label="À la une" aria-roledescription="carrousel" hidden>
       <div id="feature" aria-live="polite" aria-atomic="true"></div>
-      <div class="pager">
-        <button id="prev" aria-label="Jeu précédent"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
-        <span id="position" aria-hidden="true"></span>
-        <button id="next" aria-label="Jeu suivant"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
-      </div>
+      <div class="pearl-pager"><div class="pearl-dots"></div><button class="pearl-toggle" type="button" aria-label="Suspendre le défilement"></button></div>
     </section>
     <a id="resume" class="resume" hidden></a>
     <section id="content" class="catalogue" aria-labelledby="catalogue-title" tabindex="-1">
@@ -66,10 +69,11 @@
     </section>
   </main>
   <footer class="wrap app-footer">
-    <a href="https://overdrive-arcade.gionoarwani.chatgpt.site/pearly-studio" target="_blank" rel="noopener"><img src="assets/studio/pearl.svg" width="22" height="22" alt="">PearlyStudio</a>
+    <a href="https://sites.google.com/view/pearlystudio/studio" target="_blank" rel="noopener"><img src="assets/studio/pearl.svg" width="22" height="22" alt="">PearlyStudio</a>
     <a href="https://overdrive-arcade.gionoarwani.chatgpt.site/pearly-studio#confidentialite" target="_blank" rel="noopener">Confidentialité</a><span>Sans publicité</span>
     <a href="credits.html" target="_blank" rel="noopener">Sources et licences</a>
     <a href="https://github.com/yes-Pearly/pearly-arcade" target="_blank" rel="noopener">GitHub</a>
+    <button data-ps="write" type="button">Envoyer un signalement</button>
   </footer>
   <dialog id="folder" aria-labelledby="folder-title" aria-describedby="folder-intro">
     <form method="dialog"><h2 id="folder-title"></h2><button class="folder-close" aria-label="Fermer le dossier"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button></form>

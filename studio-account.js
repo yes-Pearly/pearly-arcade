@@ -26,5 +26,5 @@
   if(linked){dispatchEvent(new Event('pearly:linked'));target.close()}
  });
  function check(){try{profile(sessionStorage.getItem(storage))}catch{}}
- addEventListener('focus',check);check();
+ addEventListener('focus',check);addEventListener('pearly:linked',check);check();
 })();

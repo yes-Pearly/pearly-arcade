@@ -88,11 +88,10 @@ function highlight(offset) {
   link.append(copy,picture);
   slot.parentElement.dataset.art = art;
   slot.replaceChildren(link);
-  byId('position').replaceChildren(...highlights.map((_,i)=>node('i',i===featureIndex?'current':'')));
+
   slot.parentElement.hidden = false;
 }
-byId('prev').onclick = () => highlight(-1);
-byId('next').onclick = () => highlight(1);
+
 
 function favoriteControl(game) {
   const button = node('button','favorite');
@@ -147,7 +146,7 @@ function render() {
 function select(value) {
   category = value;
   for (const filter of byId('filters').children)
-    filter.setAttribute('aria-pressed',String(filter.textContent===value));
+    filter.setAttribute('aria-pressed',String(filter.dataset.category===value));
   render();
 }
 
@@ -177,13 +176,17 @@ async function start() {
   } catch {}
   for (const value of ['Tout','Mes favoris',...new Set(visibleGames.map(g=>g.tag))]) {
     const button = node('button','filter',value);
+    button.dataset.category=value;
     button.onclick = () => select(value);
     byId('filters').append(button);
   }
   search.oninput = render;
   byId('reset').onclick = () => {search.value = ''; select('Tout');byId('filters').scrollLeft=0;search.focus()};
   select('Tout');
-  highlight(0);
+  pearlCarousel(document.querySelector('.showcase'),highlights.map(item=>item[2]),(idx,playing)=>{
+    byId('feature').setAttribute('aria-live',playing?'off':'polite');
+    highlight(idx-featureIndex);
+  });
   const collection = games.get(new URLSearchParams(location.search).get('collection'));
   if (collection?.folder) showFolder(collection);
 }

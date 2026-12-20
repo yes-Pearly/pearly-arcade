@@ -41,7 +41,8 @@
   const home=!subject&&!query;$('course-subjects').hidden=!home;list.hidden=home;$('course-up').disabled=!subject;$('course-grid').setAttribute('aria-pressed',String(view==='grid'));$('course-list-view').setAttribute('aria-pressed',String(view==='list'));
   $('course-picker-title').textContent=folder.at(-1)||s?.title||'Fichiers';$('course-intro').textContent=beforePlay?'Choisis un fichier à garder prêt pendant ta partie.':home?'Ouvre une matière pour retrouver ses dossiers et ses fichiers.':'';$('course-intro').hidden=!$('course-intro').textContent;
   $('course-breadcrumbs').replaceChildren();breadcrumb('Fichiers',()=>navigate(null),!subject);if(s){breadcrumb(s.title,()=>navigate(subject),!folder.length);folder.forEach((name,i)=>breadcrumb(name,()=>navigate(subject,folder.slice(0,i+1)),i===folder.length-1));}
-  $('course-search').placeholder=subject?'Rechercher dans '+s.title:'Rechercher dans toutes les matières';
+  const caption=window.Pearly?.lang||((fr)=>fr);
+  $('course-search').placeholder=subject?caption('Dans ','In ','En ')+s.title:caption('Tous les fichiers','All files','Todos los archivos');
   if(home){$('course-item-count').textContent='3 matières';return;}
   const children=query?[]:(s?.folders||[]).filter(f=>f.length===folder.length+1&&folder.every((v,i)=>v===f[i]));
   for(const chain of children){const b=document.createElement('button');b.className='course-folder';b.innerHTML='<span class="course-file-art">'+svg('folder')+'</span>';const text=document.createElement('span'),title=document.createElement('strong'),count=document.createElement('small');title.textContent=chain.at(-1);const n=docsIn(subject,chain).length;count.textContent=n+' fichier'+(n>1?'s':'');text.append(title,count);b.appendChild(text);b.onclick=()=>navigate(subject,chain);list.appendChild(b);}
