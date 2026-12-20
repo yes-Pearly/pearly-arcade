@@ -1,6 +1,8 @@
 # Pearly Arcade
 
-**Jouer : https://yes-pearly.github.io/pearly-arcade/**
+**[Jouer sur le nouveau site de Pearly Arcade](https://sites.google.com/view/pearly-arcade/jeux)**
+
+Google Sites affiche le catalogue de jeux en pleine page. Le [site d’origine sur GitHub Pages](https://yes-pearly.github.io/pearly-arcade/) reste accessible et héberge le catalogue. Selon ton navigateur, tes favoris et tes sauvegardes peuvent être séparés entre les deux sites.
 
 44 jeux dans le catalogue : 31 jeux libres déjà présents, sept chargeurs de jeux originaux, l’ancien Drive Mad et Hill Climb Racing Lite intégrés depuis des hébergements externes, un dossier Wordle bilingue regroupant quatre modes, Fruit Drop en bêta, plus 4 courts-métrages libres diffusés depuis Internet Archive. Aucune publicité ajoutée par le portail.
 
