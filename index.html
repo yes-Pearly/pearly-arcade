@@ -13,7 +13,7 @@
   <link rel="icon" href="icon.svg">
   <link rel="manifest" href="app.webmanifest">
   <link rel="stylesheet" href="courses.css?v=13">
-  <link rel="stylesheet" href="arcade.css?v=2">
+  <link rel="stylesheet" href="arcade.css?v=3">
   <script>
     // The player can return to the catalogue without the original query string.
     if (self !== top || new URLSearchParams(location.search).get('site') === 'google')
@@ -22,6 +22,8 @@
   <script defer src="arcade.js?v=1"></script>
   <script defer src="course-store.js?v=13"></script>
   <script defer src="courses.js?v=17.1"></script>
+  <script defer src="studio-account.js"></script>
+  <script defer src="studio-visit.js"></script>
 </head>
 <body data-view="games">
   <a class="skip" href="#content">Aller au catalogue</a>
@@ -35,6 +37,7 @@
       <a class="studio-link" aria-label="PearlyStudio, le studio" href="https://overdrive-arcade.gionoarwani.chatgpt.site/pearly-studio" target="_blank" rel="noopener">
         <img src="assets/studio/pearl.svg" alt="" width="24" height="24"><span>PearlyStudio</span>
       </a>
+      <a id="studio-account" href="https://overdrive-arcade.gionoarwani.chatgpt.site/pearly-studio/compte" aria-label="Mon compte PearlyStudio" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="9" r="3.3"/><path d="M5 19a7.5 7.5 0 0 1 14 0"/></svg><span>Mon compte</span></a>
     </div>
   </header>
   <main class="wrap">
@@ -64,7 +67,7 @@
   </main>
   <footer class="wrap app-footer">
     <a href="https://overdrive-arcade.gionoarwani.chatgpt.site/pearly-studio" target="_blank" rel="noopener"><img src="assets/studio/pearl.svg" width="22" height="22" alt="">PearlyStudio</a>
-    <span>Sans publicité</span>
+    <a href="https://overdrive-arcade.gionoarwani.chatgpt.site/pearly-studio#confidentialite" target="_blank" rel="noopener">Confidentialité</a><span>Sans publicité</span>
     <a href="credits.html" target="_blank" rel="noopener">Sources et licences</a>
     <a href="https://github.com/yes-Pearly/pearly-arcade" target="_blank" rel="noopener">GitHub</a>
   </footer>
