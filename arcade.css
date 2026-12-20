@@ -96,6 +96,19 @@ dialog form {display:flex;align-items:center;justify-content:space-between}
   .card-link:hover img,.folder-mode:hover img {transform:scale(1.035)}
   .hero-link:hover .play,.filter[aria-pressed=false]:hover,.favorite:hover {filter:brightness(.93)}
 }
+/* Keep the categories visible with a mouse or a keyboard. */
+@media(min-width:801px) {
+  #filters {flex-wrap:wrap;overflow:visible}
+  .filter {padding-inline:clamp(12px,calc(3.2vw - 26px),17px)}
+}
+@media(min-width:801px) and (max-width:1139px) {
+  #filters {max-width:840px}
+  .filter {padding-inline:16px}
+}
+@media(max-width:800px) {
+  #filters {scrollbar-width:none;scroll-padding-inline:6px}
+  #filters::-webkit-scrollbar {display:none}
+}
 @media(max-width:1100px) {.cards {grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:800px) {
   .wrap {width:93%}
