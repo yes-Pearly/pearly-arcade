@@ -45,3 +45,8 @@ body{background:var(--ps-bg);color:var(--ps-fg)}
 #courses-root .course-folder .course-file-art{background:none}
 #courses-root .course-picker-card{border-radius:26px;box-shadow:0 24px 96px #0005}
 #courses-root .course-picker{background:#0304109e;backdrop-filter:blur(16px)}
+@media(min-width:741px){
+ .app-header .studio-link img{display:none}
+ .app-header .studio-link{gap:4px;color:var(--ps-dim)}
+ .app-header .studio-link::after{content:"↗";font-weight:500}
+}

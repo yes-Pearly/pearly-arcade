@@ -47,6 +47,10 @@
   const frame=document.createElement('iframe');
   const url=new URL('/pearly-studio/connexion',origin);
   if(self!==top||arcade)url.searchParams.set('site','google');
+  const root=document.documentElement;
+  url.searchParams.set('theme',root.dataset.pearl||'dark');
+  url.searchParams.set('lang',root.lang||'fr');
+  url.searchParams.set('calm',root.dataset.calm||'no');
   if(register)url.searchParams.set('mode','register');
   if(arcade)url.searchParams.set('app','arcade');
   frame.title=t('Compte PearlyStudio','PearlyStudio account','Cuenta de PearlyStudio');
