@@ -23,22 +23,24 @@
   <script defer src="arcade.js?v=2"></script>
   <script defer src="course-store.js?v=13"></script>
   <script defer src="courses.js?v=17.1"></script>
-  <script defer src="studio-account.js?v=2"></script>
+  <script defer src="studio-account.js?v=3"></script>
   <script defer src="studio-visit.js"></script>
 <link rel="stylesheet" href="assets/studio/preferences.css">
 <link rel="stylesheet" href="assets/studio/surface.css">
 <script>try{document.documentElement.dataset.pearl=/^(light|ocean|lavender)$/.test(JSON.parse(localStorage.getItem('pearly.ui.v2'))?.theme)?'light':'dark'}catch{document.documentElement.dataset.pearl='dark'}</script>
 <script defer src="assets/studio/preferences.js" data-site="arcade"></script>
 <script defer src="assets/studio/locale.js"></script>
+<link rel="stylesheet" href="assets/studio/identity.css">
+<script defer src="assets/studio/identity.js"></script>
 </head>
-<body data-view="games">
+<body data-product="arcade" data-view="games">
   <a class="skip" href="#content">Aller au catalogue</a>
   <a class="site-notice" href="https://sites.google.com/view/pearly-arcade/jeux">
     <strong>Pearly Arcade a un nouveau site !</strong><span>Jouer sur Google Sites</span>
   </a>
   <header class="app-header">
     <div class="header-inner wrap">
-      <h1><a class="wordmark" href="./"><img src="icon.svg" width="36" height="36" alt="">Pearly Arcade</a></h1>
+      <h1><a class="wordmark" href="./"><img src="assets/studio/pearl.svg" width="36" height="36" alt="">Pearly Arcade</a></h1>
       <a class="studio-link" aria-label="PearlyStudio, le studio" href="https://sites.google.com/view/pearlystudio/studio" target="_blank" rel="noopener">
         <img src="assets/studio/pearl.svg" alt="" width="24" height="24"><span>PearlyStudio</span>
       </a>
