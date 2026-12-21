@@ -37,7 +37,7 @@
   const dialog=modal(title),content=document.createElement('article');
   const heading=document.createElement('h2'),copy=document.createElement('p');
   heading.textContent=title;
-  copy.textContent=t('Pendant 30 jours, le studio conserve la page visitée, les heures de visite, la durée estimée, les informations sur l’appareil et le navigateur, ainsi que l’adresse IP si elle est disponible. Ton compte peut être associé à la visite. Seul l’administrateur a accès au journal.','For 30 days, the studio keeps the page, time and approximate duration of each visit, browser, device and available IP address. Visits may be linked to your account. Only the administrator can read this log.','El estudio conserva durante 30 días la página visitada, la hora, la duración aproximada, el dispositivo, el navegador y la IP disponible. La visita puede asociarse a tu cuenta. Solo el administrador tiene acceso al registro.');
+  copy.textContent=t('Un identifiant aléatoire regroupe les pages du même site dans ce navigateur et se renouvelle après 30 minutes d’inactivité. Pendant 30 jours, le studio conserve la page visitée, les heures de visite, la durée estimée, les informations sur l’appareil et le navigateur, ainsi que l’adresse IP si elle est disponible. Ton compte peut être associé à la visite. Seul l’administrateur a accès au journal.','A random ID groups pages of this site in your browser and resets after 30 minutes of inactivity. For 30 days, the studio keeps the page, time and approximate duration of each visit, browser, device and available IP address. Visits may be linked to your account. Only the administrator can read this log.','Un identificador aleatorio agrupa las páginas de este sitio en tu navegador y se renueva tras 30 minutos de inactividad. El estudio conserva durante 30 días la página visitada, la hora, la duración aproximada, el dispositivo, el navegador y la IP disponible. La visita puede asociarse a tu cuenta. Solo el administrador tiene acceso al registro.');
   content.append(heading,copy);dialog.append(content);dialog.showModal();
  }
  function signIn(register=false){
@@ -71,7 +71,8 @@
    dialog.close();
    if(product==='overdrive'){
     window.ODRefreshAccount?.();dispatchEvent(new Event('pearly:auth'));
-   }else location.reload();
+   }else if(product==='studio')dispatchEvent(new Event('pearly:auth'));
+   else location.reload();
   }
   addEventListener('message',receive);
   dialog.addEventListener('close',()=>removeEventListener('message',receive),{once:true});

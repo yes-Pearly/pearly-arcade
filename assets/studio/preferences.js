@@ -12,8 +12,14 @@ let prefs={theme:'dark',language:'fr',reduceMotion:media.matches},revision=0,con
 const valid=p=>p&&['dark','light','ocean','lavender'].includes(p.theme)&&['fr','en','es'].includes(p.language)&&typeof p.reduceMotion==='boolean';
 const fromOD=({language,theme,reduceMotion})=>({language,theme:({white:'light',black:'dark'})[theme]||theme,reduceMotion});
 try{const local=JSON.parse(get('localStorage',store));if(valid(local))prefs=local;else if(od&&window.ODPrefs)prefs=fromOD(ODPrefs.get())}catch{}
+const accountSheet=embedded&&document.body.dataset.sheet==='yes';
+if(accountSheet){
+ const query=new URLSearchParams(location.search);
+ const parentPrefs={theme:query.get('theme'),language:query.get('lang'),reduceMotion:query.get('calm')==='yes'};
+ if(valid(parentPrefs))prefs=parentPrefs;
+}
 const lang=(fr,en,es)=>({fr,en,es})[prefs.language];
-const names={studio:'PearlyStudio',arcade:'Pearly Arcade',overdrive:'2048 Overdrive',passerelle:'Passerelle'};
+const names={studio:'PearlyStudio',arcade:'Pearly Arcade',overdrive:'2048 Overdrive',passerelle:'Passerelle',echo:'Pearly Écho',cinema:'Pearly Cinema'};
 const $=s=>document.getElementById('ps-'+s);
 const el=(tag,cls,content)=>{const a=document.createElement(tag);if(cls)a.className=cls;if(content)a.textContent=content;return a};
 const sheet=el('dialog','ps-sheet');sheet.id='ps-sheet';sheet.setAttribute('aria-labelledby','ps-title');
@@ -63,44 +69,55 @@ function render(){
    if(!button.classList.contains('ps-icon'))button.textContent=title;
  });
 }
+let applied;
 function apply(next){
  if(!valid(next))return;
  prefs={language:next.language,theme:next.theme,reduceMotion:next.reduceMotion};
  root.lang=prefs.language;root.dataset.pearl=prefs.theme==='dark'?'dark':'light';
  root.dataset.calm=prefs.reduceMotion||media.matches?'yes':'no';
+ for(const meta of document.querySelectorAll('meta[name="theme-color"]'))meta.content=root.dataset.pearl==='light'?'#f5f5f7':'#0d0e12';
+ const signature=JSON.stringify([prefs,root.dataset.calm]);
+ const changed=signature!==applied;applied=signature;
  if(od&&window.ODPrefs){
    applying=true;
    try{if(JSON.stringify(fromOD(ODPrefs.get()))!==JSON.stringify(prefs))ODPrefs.set({...prefs,theme:({dark:'black',light:'white'})[prefs.theme]||prefs.theme})}finally{applying=false}
  }
  render();
- dispatchEvent(new CustomEvent('pearly:settings',{detail:{...prefs}}));
- return put('localStorage',store,JSON.stringify(prefs));
+ if(changed)dispatchEvent(new CustomEvent('pearly:settings',{detail:{...prefs}}));
+ if(accountSheet)return true;
+ const serialized=JSON.stringify(prefs);
+ return get('localStorage',store)===serialized||put('localStorage',store,serialized);
 }
 function syncInputs(){
  options.elements.theme.value=root.dataset.pearl;options.elements.language.value=prefs.language;
  options.elements.reduceMotion.checked=prefs.reduceMotion;
 }
 function show(next){
- window.PearlyGamePause?.();
+ if(arcade)window.PearlyGamePause?.();
  mode=next;render();note.textContent='';options.hidden=next!=='settings';feedback.hidden=!options.hidden;
  syncInputs();if(!sheet.open)sheet.showModal();sheet.scrollTop=0;
 }
 async function request(action,data){
  const local=pass&&action==='settings',out=arcade||pass;
  const url=local?'/api/arcade/settings':(out?host:'')+'/api/studio/'+action;
- const response=await fetch(url,{signal:AbortSignal.timeout(7000),method:local?'PUT':'POST',credentials:out&&!local?'omit':'same-origin',referrerPolicy:'strict-origin',headers:{'Content-Type':out&&!local?'text/plain;charset=UTF-8':'application/json'},body:JSON.stringify(data)});
+ const response=await fetch(url,{signal:window.AbortSignal?.timeout?.(10000),method:local?'PUT':'POST',credentials:out&&!local?'omit':'same-origin',referrerPolicy:'strict-origin',headers:{'Content-Type':out&&!local?'text/plain;charset=UTF-8':'application/json'},body:JSON.stringify(data)});
  const result=await response.json();
  if(local&&response.status===401)return {connected:false};
  if(!response.ok)throw Object.assign(new Error(result.error||'Service indisponible.'),{status:response.status});
  return result;
 }
 const readKey=()=>get('sessionStorage',sessionKey);
+// Focus, pageshow and visibilitychange often arrive together. Authentication
+// events always invalidate an earlier request, including an anonymous one.
+let reading=0,lastSync=-Infinity;
 async function refresh(force=false){
- if(busy||(!force&&sheet.open))return;
- const mark=++epoch;
+ if(accountSheet||busy||(!force&&sheet.open))return;
+ if(!force&&(reading||performance.now()-lastSync<1500))return;
+ const mark=++epoch;reading=mark;
  try{
   const result=await request('settings',{key:readKey()});
   if(mark!==epoch||busy)return;
+  lastSync=performance.now();
   revision=result.settings?.revision||0;connected=result.connected;
   if(result.settings)apply(result.settings);
   else{
@@ -108,7 +125,8 @@ async function refresh(force=false){
    if(valid(local))apply(local);else render();
   }
   if(force)syncInputs();
- }catch{if(mark===epoch){connected=false;render()}}
+ }catch{if(mark===epoch)render()}
+ finally{if(reading===mark)reading=0}
 }
 async function save(next){
  if(busy)return;
@@ -124,7 +142,7 @@ async function save(next){
   if(connected&&odNote)odNote.textContent=lang('Enregistré sur PearlyStudio','Saved to PearlyStudio','Guardado en PearlyStudio');
  }catch(e){
   retry=e.status===409;
-  if(!connected&&!e.status&&e instanceof TypeError){
+  if(!connected&&!e.status&&(e instanceof TypeError||e.name==='TimeoutError')){
    const ok=apply(next);if(ok&&sheet.open)sheet.close();
   }
   note.textContent=e.message;
@@ -155,7 +173,7 @@ $('connect').onclick=()=>{
 addEventListener('message',e=>{
  if(!popup||e.source!==popup||e.origin!==(arcade?host:location.origin)||e.data?.type!==(arcade?'studio:arcade':'studio:google')||!/^[a-f0-9]{64}$/.test(e.data.key))return;
  put('sessionStorage',sessionKey,e.data.key);popup.close();popup=null;
- refresh(true);dispatchEvent(new Event('pearly:linked'));
+ dispatchEvent(new Event('pearly:linked'));
 });
 document.addEventListener('click',e=>{const target=e.target.closest('[data-ps]');if(target){e.preventDefault();show(target.dataset.ps)}});
 const paths='<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></svg>';
@@ -170,7 +188,16 @@ if(od)window.addEventListener('od:preferences',e=>{
 });
 window.Pearly={open:show,refresh,get:()=>({...prefs}),lang};
 media.addEventListener('change',()=>apply(prefs));
-for(const event of ['focus','pageshow','od:account','pearly:linked','pearly:auth'])addEventListener(event,()=>refresh(event==='pearly:linked'));
+for(const event of ['focus','pageshow'])addEventListener(event,()=>refresh());
+for(const event of ['pearly:linked','pearly:auth'])addEventListener(event,()=>refresh(true));
+let odAccount;
+if(od)addEventListener('od:account',e=>{
+ const id=e.detail?.id??null;
+ if(id!==odAccount){odAccount=id;refresh(true)}
+});
+// Read local preferences on focus. A storage event can be from a different
+// signed-in account in another tab, so never echo its settings back.
+addEventListener('storage',e=>{if(e.key===store)lastSync=-Infinity});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
 apply(prefs);refresh();
 })();

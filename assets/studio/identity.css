@@ -151,3 +151,29 @@ body[data-product=admin] :is(.admin-tabs button,.filters button){border-radius:9
  body[data-product] *,body[data-product] *::before,body[data-product] *::after{animation-duration:.01ms!important;transition-duration:0s!important;scroll-behavior:auto!important;animation-iteration-count:1!important}
 }
 :root[data-calm=yes] body[data-product] *{animation-duration:.01ms!important;transition-duration:0s!important;scroll-behavior:auto!important;animation-iteration-count:1!important}
+body[data-product] :is(button.ps-icon,header .account,#profile.pill,#studio-account,.pearl-account){flex-shrink:0}
+body[data-product] :is(header .account,#profile.pill,#studio-account){text-overflow:ellipsis}
+body[data-product=studio] header .account,body[data-product=admin] header .account{display:block;line-height:42px}
+body[data-product=admin] header .account{margin-left:auto}
+body[data-product] :is(.pearl-pager,#ps-sheet){font-variant-numeric:tabular-nums}
+body[data-product] :is(#ps-sheet,.pearl-sheet,.mail-step){overscroll-behavior:contain}
+body[data-product] :is(#ps-sheet input,#ps-sheet select,#ps-sheet textarea,.mail-step input){font-size:16px}
+body[data-product=studio] .reel{min-width:0}
+body[data-product=studio] .reel .window img{margin:0}
+body[data-product=studio] #caption{pointer-events:none}
+body[data-product=studio] :is(.title-row a,#faq summary){min-height:44px}
+body[data-product=studio] .title-row a{white-space:normal}
+:root[data-calm=yes] .reveal.pending{opacity:1;transform:none}
+@media(max-width:480px){
+ body[data-product=studio] .title-row{gap:0 16px}
+ body[data-product=studio] .title-row a{font-size:14px}
+ body[data-product=studio] .title-row a:first-of-type{max-width:75%}
+ body[data-product=studio] .reel output{top:9px;left:9px;padding:5px 10px}
+ body[data-product=account] .intro p{font-size:16px}
+}
+@media(max-width:360px){
+ body[data-product=studio] .reel .pearl-pager{gap:4px}
+ body[data-product=studio] .reel .pearl-dots{padding-inline:4px}
+ body[data-product=studio] .reel .pearl-dots button[aria-current=true]{width:40px}
+ body[data-product=studio] .reel .pearl-dots button[aria-current=true]::before{width:31px}
+}
