@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pearly Arcade Extended</title>
+<meta name="theme-color" content="#0b0c12">
+<meta name="description" content="Six jeux indépendants à découvrir dans le navigateur, sur tablette et ordinateur. Une sélection de Pearly Arcade.">
+<link rel="icon" href="../assets/studio/pearl.svg">
+<style>
+:root{color-scheme:dark;font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;color:#f7f7ff;background:#0b0c12;--dim:#b4b5c6;--line:#ffffff1c;--glass:#1a1b26;--accent:#b4aaff}
+*{box-sizing:border-box}body,h1,h2,h3,p{margin:0}body{min-height:100vh;background:radial-gradient(ellipse 70% 490px at 63% 0,#24204366,transparent);padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+a,button{color:inherit;font:inherit;cursor:pointer;text-decoration:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button,.pill{display:inline-flex;gap:9px;align-items:center;justify-content:center;background:var(--glass);border:1px solid var(--line);border-radius:40px;font-weight:620;font-size:.9rem;min-height:44px;padding:0 18px}
+button:active,.pill:active{filter:brightness(.8)}:focus-visible{outline:3px solid #c2afff;outline-offset:3px}
+[hidden]{display:none!important}.wrap{width:min(92%,1190px);margin:auto}
+header,footer,.row,.playerNav,.brand,.actions,.score{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding:24px 0}.brand{font-size:clamp(17px,2.4vw,24px);font-weight:720;letter-spacing:-.045em;gap:10px}
+.brand b{color:var(--accent);font-weight:570}.logo{width:36px;height:36px}
+small,.muted,footer{color:var(--dim);font-size:.86rem}
+i{font-style:normal}.hero{position:relative;border-radius:26px;isolation:isolate;overflow:hidden;display:flex;align-items:center;min-height:clamp(310px,33vw,414px);box-shadow:inset 0 0 0 1px var(--line);background:#121b33}
+.art{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:cover}
+.hero .art{z-index:-2}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#080a1af5 0%,#0b0c20d9 24%,#0e0c2099 43%,transparent 73%);z-index:-1}
+#spot{width:100%}.feature{width:min(58%,550px);padding:clamp(24px,4.4vw,62px)}
+.eyebrow{font-size:.73rem;text-transform:uppercase;letter-spacing:.16em;font-weight:760;color:#d1c8ff}
+.feature h2{font-size:clamp(42px,6.4vw,86px);letter-spacing:-.065em;line-height:.98;margin:16px 0}
+.feature p{color:#e1e2f3;font-size:clamp(15px,1.45vw,18px);max-width:365px}.actions{margin-top:24px;justify-content:flex-start;flex-wrap:wrap}
+.cta{color:#100d20;background:#faf9ff;border:0;min-height:48px;padding:0 24px;font-size:1rem;font-weight:730}
+.circle{width:46px;height:46px;padding:0;background:#121124ba;border:1px solid #ffffff33}
+svg.ui{width:20px;height:20px;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;fill:none}
+[aria-pressed=true].circle{color:#e0c9ff}.circle[aria-pressed=true] svg{fill:currentColor}
+.pager{position:absolute;right:18px;bottom:15px;display:flex;align-items:center;gap:8px}
+.pager span{font-size:.8rem;font-weight:650;font-variant-numeric:tabular-nums;text-shadow:0 1px 5px #000}
+.row{margin:32px 0 18px;flex-wrap:wrap}.row h2{font-size:1.55rem;letter-spacing:-.04em}
+nav{display:flex;gap:7px;flex-wrap:wrap}nav button{color:var(--dim);background:transparent;border-color:transparent;padding:0 15px}
+nav [aria-pressed=true]{background:#29263f;color:#e2dfff;border-color:#9b8cf333}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 20px}
+.tile{position:relative;min-width:0}.tile .cover{overflow:hidden;aspect-ratio:1.86;position:relative;border-radius:19px;border:1px solid #ffffff18}
+.cover .art{transition:transform .32s ease}.cover .badge{position:absolute;left:12px;bottom:12px;background:#090b19dc;border:1px solid #ffffff19;padding:5px 10px;font-size:.73rem;border-radius:30px;font-weight:680}
+.tile .circle{position:absolute;right:10px;top:10px;z-index:1;width:44px;height:44px}
+.tile h3{margin:12px 2px 4px;letter-spacing:-.03em;font-size:1.16rem}
+.tile h3 button,.tile h3 a{padding:0;min-height:0;border-radius:4px;font-size:inherit;background:none;border:0;font-weight:inherit;letter-spacing:inherit;display:flex;gap:6px;align-items:center;text-align:left}
+.tile h3 :is(button,a):after{content:"";position:absolute;inset:0;border-radius:19px}
+.tile p{color:var(--dim);font-size:.91rem;margin:0 2px;max-width:52ch}
+@media(hover:hover){.tile:hover .art{transform:scale(1.045)}button:hover,.pill:hover{filter:brightness(1.19)}.tile h3 :is(a,button):hover{color:#c4baff}}
+footer{padding:22px 0 29px;border-top:1px solid var(--line);margin-top:36px;flex-wrap:wrap}footer a,footer button{font:inherit;color:inherit;background:none;border:none;padding:0}
+#empty{padding:40px 0;color:var(--dim)}
+dialog{color:inherit;background:#171724;border:1px solid #ffffff25;border-radius:22px;width:min(92%,540px);padding:26px;max-height:88dvh}dialog::backdrop{background:#03030cbb}
+dialog p{color:#d1d1df;margin:13px 0}dialog a{text-decoration:underline}dialog button{margin-top:12px}
+#player{position:fixed;inset:0;z-index:5;background:#080911;display:flex;flex-direction:column;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+.playerNav{padding:8px 2.4%;border-bottom:1px solid var(--line);flex:none}.playerNav strong{text-align:center;letter-spacing:-.025em}
+.playerNav div{display:flex;gap:6px}.playerNav button,.playerNav .pill{padding:0 14px;font-size:.85rem}
+#stage{position:relative;flex:1;min-height:0;overflow:auto;overscroll-behavior:contain}
+iframe{border:0;width:100%;height:100%;display:block;background:#000}#stage .pico{width:min(100%,max(320px,calc((100dvh - 68px)*1.21)));margin:auto}
+#orbit{display:block;width:100%;height:100%;touch-action:none;user-select:none;-webkit-user-select:none;cursor:crosshair}
+#forge{max-width:780px;margin:auto;padding:clamp(12px,3vh,26px) 4%;text-align:center}
+.score{margin-bottom:14px;font-size:.9rem;color:#d4ccec;flex-wrap:wrap}.score b{color:#ff98a5}
+#enemy{position:relative;isolation:isolate;overflow:hidden;padding:17px 12px;border-radius:17px;background:#25192a}
+#enemy .art{z-index:-2}#enemy:before{content:"";position:absolute;inset:0;background:#08071199;z-index:-1}
+#enemy h2{font-size:1.65rem;letter-spacing:-.03em}
+progress{width:min(85%,340px);display:block;margin:9px auto;height:10px;border:0;background:#100f1e;border-radius:10px;overflow:hidden}
+progress::-webkit-progress-bar{background:#100f1e}progress::-webkit-progress-value{background:#ff997f}
+#hand{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(4px,1.5vw,13px);padding:22px 0 10px}
+.rune{display:flex;flex-direction:column;gap:5px;padding:10px 0;border-radius:13px;min-height:clamp(94px,20vh,155px);background:linear-gradient(155deg,var(--tint),#18162a);border:1px solid var(--glow);font-size:.79rem;transition:transform .14s}
+.rune em{font:700 clamp(24px,4vw,36px)/1 system-ui;color:var(--glow);font-style:normal}
+.rune span{font-size:1.5rem}.rune[aria-pressed=true]{transform:translateY(-10px);box-shadow:0 0 0 2px #fff}
+#forge .actions{margin:12px 0;justify-content:center}button:disabled{opacity:.45;cursor:default}
+#outcome{padding:24px 0}#outcome p{margin:12px 0}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.brand{gap:7px}.feature h2{font-size:clamp(34px,6.2vw,55px)}.feature{padding:28px}.wrap{width:93%}}
+@media(max-width:640px){header{padding:16px 0}.logo{width:28px;height:28px}.brand{font-size:17px;gap:5px}.home span{display:none}.home{width:44px;padding:0}.hero{min-height:378px;align-items:flex-end}.hero:before{background:linear-gradient(0deg,#090a1afb,#090a1ab0 45%,transparent 90%)}.feature{width:100%;padding:22px 18px 19px}.feature p{font-size:14px;max-width:95%}.feature h2{margin:10px 0;font-size:38px}.pager{bottom:20px;right:12px}.pager span{display:none}.hero .art{transform:translateX(-26%);width:136%}.circle{width:44px;height:44px}.cta{padding:0 16px}.row{margin:24px 0 14px}.row h2{font-size:1.35rem}nav button{padding:0 11px;min-height:40px}.grid{grid-template-columns:1fr}.playerNav{gap:4px}.playerNav button,.playerNav .pill{padding:0 11px}.playerNav strong{font-size:.9rem}.rune{font-size:.68rem}.score{gap:4px}.playerNav .wide{display:none}}
+@media(max-height:540px){#forge{padding:6px 3%}.score{margin:3px}#enemy{padding:6px}#enemy h2{font-size:1.1rem}#hand{padding:12px 0 3px}.rune{min-height:72px;gap:1px;padding:4px}.rune span{font-size:1rem}#forge .actions{margin:4px}#forge p{font-size:.8rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="library" class="wrap">
+<header><h1 class="brand"><img class="logo" src="../assets/studio/pearl.svg" alt=""><span>Pearly Arcade <b>Extended</b></span></h1>
+<a class="pill home" href="https://sites.google.com/view/pearly-arcade/jeux" target="_blank" rel="noopener" aria-label="Retour à Pearly Arcade"><i data-icon="left"></i><span>Pearly Arcade</span></a></header>
+<main>
+<section class="hero" aria-label="Jeux à la une"><div id="spot"></div><div class="pager"><span id="number"></span><button class="circle" aria-label="Jeu précédent" id="prev" data-icon="left"></button><button class="circle" aria-label="Jeu suivant" id="next" data-icon="right"></button></div></section>
+<div class="row"><h2>La collection</h2><nav aria-label="Filtrer les jeux"><button aria-pressed="true" data-filter="all">Tous</button><button aria-pressed="false" data-filter="local">Jeux intégrés</button><button aria-pressed="false" data-filter="saved">Favoris</button></nav></div>
+<section class="grid" id="games" aria-label="Jeux"></section><p id="empty" hidden>Appuie sur le cœur d’un jeu pour le retrouver ici.</p>
+</main>
+<footer><a href="https://sites.google.com/view/pearlystudio/studio" target="_blank" rel="noopener">PearlyStudio ↗</a><button id="about">Jeux et crédits</button></footer></div>
+<section id="player" hidden aria-label="Lecteur de jeu">
+<div class="playerNav"><button id="back" aria-label="Retour à la collection"><i data-icon="left"></i><span class="wide">Collection</span></button><strong id="title"></strong><div><button id="help" aria-label="Comment jouer">?</button><a class="pill" id="source" aria-label="Ouvrir dans un nouvel onglet" target="_blank" rel="noopener"><span class="wide">Agrandir</span><i data-icon="link"></i></a></div></div>
+<div id="stage"></div>
+</section>
+<dialog id="info" aria-labelledby="heading"><h2 id="heading"></h2><div id="copy"></div><button id="dismiss" class="cta">Fermer</button></dialog>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const icons={left:'M19 12H5m6-6-6 6 6 6',right:'M5 12h14m-6-6 6 6-6 6',link:'M6 18 18 6M6 6h12v12',heart:'M12 21 3.5 12.5C-2 6.4 6 .4 12 6.5 18 .4 26 6.4 20.5 12.5Z',play:'M6 4 19 12 6 20Z'};
+function icon(key){return '<svg class="ui" aria-hidden="true" viewBox="0 0 24 24"><path d="'+icons[key]+'" '+(key==='play'?'style="fill:currentColor"':'')+'/></svg>'}
+document.querySelectorAll('[data-icon]').forEach(x=>x.innerHTML=icon(x.dataset.icon));
+const get=(key,fallback)=>{try{return JSON.parse(localStorage.getItem('pearly.ext.1.'+key))??fallback}catch{return fallback}};
+function put(key,value){try{localStorage.setItem('pearly.ext.1.'+key,JSON.stringify(value))}catch{}}
+const games=[
+{id:'orbit',title:'Apogée',kind:'Adresse',by:'PearlyStudio',tag:'Original',desc:'Quitte une orbite au bon moment et rejoins les douze balises du voyage.',help:'Touche l’écran ou appuie sur Espace quand la ligne pointillée vise l’anneau suivant. Chaque planète attire ta capsule dans sa zone lumineuse. En cas d’échec, réessaie depuis la dernière orbite.'},
+{id:'lani',title:'Celeste Classic 2',kind:'Plateforme',tag:'PICO-8',by:'Maddy Thorson, Noel Berry et Lena Raine',desc:'Traverse les falaises enneigées de Lani’s Trek à l’aide de ton grappin.',url:'https://www.lexaloffle.com/bbs/widget.php?pid=celeste_classic_2',site:'https://maddymakesgamesinc.itch.io/celeste-classic-2',help:'Appuie sur le bouton de lecture du lecteur PICO-8. Utilise la croix pour courir et les deux boutons pour sauter et lancer le grappin. Au clavier, utilise les flèches, X et C. Si les commandes sont masquées, ouvre la page du jeu avec la flèche en haut à droite.'},
+{id:'forge',title:'Les Arcanes',kind:'Cartes',tag:'Original',by:'PearlyStudio',desc:'Associe trois runes par tour pour traverser huit salles et vaincre le dernier gardien.',help:'Choisis trois cartes. Les lames blessent, les écus bloquent les dégâts du tour et les soins restaurent ta vie. Deux cartes de même famille doublent leur total, trois le triplent. Trois familles différentes ajoutent 5 dégâts. Un adversaire vaincu ne riposte pas. Tu peux renouveler ta main une fois par salle.'},
+{id:'room',title:'A Dark Room',kind:'Aventure',tag:'En français',by:'Doublespeak Games',desc:'Un feu à rallumer, une cabane à reconstruire et un monde à explorer.',url:'https://adarkroom.doublespeakgames.com/?lang=fr',help:'Allume le feu, puis entretiens-le. De nouvelles actions apparaissent progressivement. Sur petit écran, essaie le mode paysage. Si le jeu ou la sauvegarde ne fonctionne pas ici, utilise la flèche en haut à droite pour jouer sur le site du studio.'},
+{id:'vampire',title:'Vampire Survivors',kind:'Survie',tag:'Démo web',by:'poncle',desc:'Survis jusqu’à l’aube dans la démo tactile officielle à un niveau.',site:'https://poncle.itch.io/vampire-survivors',external:true},
+{id:'classic',title:'Celeste Classic',kind:'Plateforme',tag:'PICO-8',by:'Maddy Thorson et Noel Berry',desc:'Escalade la montagne dans le jeu original de 2015 qui a inspiré Celeste.',site:'https://maddymakesgamesinc.itch.io/celesteclassic',external:true}
+];
+
+// Scènes vectorielles originales des couvertures.
+function cover(id,wide=false){
+ const k=id+(wide?'wide':'card'),u=n=>'url(#'+k+n+')';
+ const palettes={orbit:['#090d32','#6131af','#ff9971','#f5da9d'],forge:['#14091e','#842b50','#fd835c','#ffe0a4'],room:['#071923','#1e5867','#65c1b8','#ffce83'],classic:['#261451','#a44083','#ff9275','#ffe398'],lani:['#0f2351','#3b7db3','#91e7ed','#fcf2d8'],vampire:['#150a21','#661035','#ec4751','#ffcb8b']};
+ const [a,b,c,d]=palettes[id];
+ let seed=31;const r=()=>((seed=seed*16807%2147483647)/2147483647);
+ let g='<defs><linearGradient id="'+k+'sky" x2="0%" y2="100%"><stop stop-color="'+a+'"/><stop offset=".62" stop-color="'+b+'"/><stop offset="1" stop-color="'+c+'"/></linearGradient><linearGradient id="'+k+'moon" x2="30%" y2="100%"><stop stop-color="'+d+'"/><stop offset="1" stop-color="'+c+'"/></linearGradient><radialGradient id="'+k+'light"><stop stop-color="'+c+'" stop-opacity=".5"/><stop offset="1" stop-color="'+c+'" stop-opacity="0"/></radialGradient></defs>';
+ const path=(p,f,att='')=>'<path d="'+p+'" fill="'+f+'" '+att+'/>';
+ const circle=(x,y,s,f,att='')=>'<circle cx="'+x+'" cy="'+y+'" r="'+s+'" fill="'+f+'" '+att+'/>';
+ g+='<rect width="960" height="440" fill="'+u('sky')+'"/>';
+ for(let i=0;i<130;i++)g+=circle(~~(960*r()),~~(335*r()),i%12?1:2.2,'white','opacity="'+(.2+r()*.7).toFixed(1)+'"');
+ const cx=wide?695:480;
+ g+=circle(cx,195,242,u('light'));
+ function ridge(base,tone,jitter){
+ let p='M-10 450';for(let i=-10;i<1030;i+=24)p+=' L'+i+' '+~~(base-55*Math.sin(i*.012+base)-r()*jitter);return path(p+'V460Z',tone)}
+ if(id==='orbit'){
+ let planet=circle(0,0,109,u('moon'))+path('M-102 -39Q-10 33 106 -23Q35 135 -87 63Z','#ec5969','opacity=".58"')+path('M-98 48 Q19 90 108 -7 A109 109 0 0 1 -98 48','#6e318c','opacity=".65"');
+ g+='<g transform="translate('+cx+' 196) rotate(-21)"><ellipse rx="210" ry="42" fill="none" stroke="#ffd3d8" stroke-width="5"/>'+planet+path('M-210 0 A210 42 0 0 0 210 0','none','stroke="#fff1d9" stroke-width="7"')+circle(-164,26,12,'white')+'<ellipse rx="245" ry="68" fill="none" stroke="#fff" stroke-opacity=".38" stroke-dasharray="6 9" stroke-width="2"/></g>';
+ g+=circle(cx-200,94,25,'#d0c3ff')+circle(cx-193,89,22,'#433384')+ridge(433,'#371f65',50)+ridge(482,a,45)
+ }else if(id==='forge'){
+ for(let j=-1;j<2;j++)g+='<g transform="translate('+(cx+j*111)+' '+(209+Math.abs(j)*27)+') rotate('+(j*19)+')"><rect x="-71" y="-110" width="142" height="220" rx="14" fill="'+a+'" stroke="'+d+'" stroke-width="4"/><rect x="-61" y="-100" width="122" height="200" rx="10" fill="none" stroke="'+c+'"/>'+circle(0,0,46,b)+path(['M0 -64L12 0L6 17H23V23H6V43H-6V23H-23V17H-6L-12 0Z','M0 -62 33 0 0 62 -33 0Z M0 -30 -12 0 0 30 12 0Z','M0 -43 35 -32Q36 25 0 48Q-36 25 -35 -32Z'][j+1],u('moon'),'fill-rule="evenodd"')+circle(-46,-84,4,d)+circle(46,84,4,d)+'</g>';
+ }else{
+ g+=circle(cx+82,143,87,u('moon'))+ridge(315,b,58);
+ if(id==='room'||id==='vampire'){
+ g+=ridge(350,'#101825',36);
+ for(let j=0;j<40;j++){let x=~~(r()*960);if(Math.abs(cx-x)<139)continue;let y=~~(70+r()*180);g+=path('M'+x+' '+y+'l-38 154h18l-38 82h116l-38 -82h18Z',a)}
+ if(id==='room')g+='<g transform="translate('+cx+' 300)">'+path('M-90 59V-12L-115 0 -15 -107 85 -7 69 -12V59Z','#09151f')+path('M-40 57V-21H-4V57M23 -25H49V4H23Z',d)+path('M-40 51 -184 161H51L-4 51Z','#ffb048','opacity=".55"')+'</g>';
+ else for(let i=-2;i<=2;i++){let height=[243,180,103,164,224][i+2];g+=path('M'+(cx+i*52-24)+' 360V'+height+'l-9 0 33 -69 33 69h-9V360Z',a)+path('M'+(cx+i*52-4)+' '+(height+14)+'h8v29h-8Z',d)}
+ g+=ridge(437,a,45)
+ }else{
+ for(let [off,y,size] of [[-180,161,.84],[223,184,.8],[0,62,1.16]]){
+ g+='<g transform="translate('+(cx+off)+' '+y+') scale('+size+')">'+path('M-280 330 -97 135 -79 124 0 0 41 67 55 73 235 330Z',b)+path('M0 0 41 67 55 73 235 330 -18 330 26 203 -17 133 9 89Z',a)+path('M-117 155 -79 124 0 0 41 67 55 73 113 156 56 122 42 133 14 81 -26 144 -24 95 -76 148 -72 130Z','#f7edff')+path('M0 0 41 67 55 73 113 156 56 122 42 133 14 81Z',c)+'</g>'}
+ g+=ridge(412,a,48);for(let j=0;j<36;j++){let x=~~(r()*960);g+=path('M'+x+' '+~~(295+r()*101)+'l-28 119h56Z',a)}
+ }}
+ return '<svg class="art" aria-hidden="true" viewBox="0 0 960 440" preserveAspectRatio="xMidYMid slice">'+g+'</svg>'
+}
+let saved=new Set(get('favorites',[])),filter='all',index=0,focusBefore,dispose=()=>{},current;
+function heart(g){return '<button class="circle" data-save="'+g.id+'" aria-label="Favori · '+g.title+'" aria-pressed="'+saved.has(g.id)+'">'+icon('heart')+'</button>'}
+function launch(g,label,hero=false){return g.external?'<a class="'+(hero?'pill cta':'')+'" href="'+g.site+'" target="_blank" rel="noopener" aria-label="'+g.title+' sur itch.io, nouvel onglet">'+label+icon('link')+'</a>':'<button class="'+(hero?'cta':'')+'" data-game="'+g.id+'">'+(hero?icon('play'):'')+label+'</button>'}
+function spotlight(){
+ const g=games[index];
+ $('spot').innerHTML=cover(g.id,true)+'<div class="feature"><div class="eyebrow">'+g.kind+' · '+g.tag+'</div><h2>'+g.title+'</h2><p>'+g.desc+'</p><div class="actions">'+launch(g,g.external?'itch.io':'Jouer',true)+heart(g)+'</div></div>';
+ $('number').textContent=(index+1)+' / '+games.length
+}
+function cards(){
+ const rows=games.filter(g=>filter==='all'||(filter==='saved'?saved.has(g.id):!g.external));
+ $('empty').hidden=!!rows.length;
+ $('games').innerHTML=rows.map(g=>'<article class="tile"><div class="cover">'+cover(g.id)+'<span class="badge">'+(g.external?'itch.io · '+g.tag:g.kind+' · '+g.tag)+'</span></div>'+heart(g)+'<h3>'+launch(g,g.title)+'</h3><p>'+g.desc+'</p></article>').join('')
+}
+$('prev').onclick=()=>{index=(index+games.length-1)%games.length;spotlight()};
+$('next').onclick=()=>{index=(index+1)%games.length;spotlight()};
+function details(title,html){$('heading').textContent=title;$('copy').innerHTML=html;$('info').showModal()}
+$('dismiss').onclick=()=>$('info').close();
+$('about').onclick=()=>details('Jeux et crédits',games.map(g=>'<p><strong>'+g.title+'</strong> · '+g.by+((g.site||g.url)?' · <a target="_blank" rel="noopener" href="'+(g.site||g.url)+'">Site du jeu ↗</a>':'')+'</p>').join('')+'<p>Les jeux marqués ↗ s’ouvrent sur le site de leur créateur. Celeste Classic 2 utilise le lecteur de Lexaloffle. Les services externes gèrent leurs propres sauvegardes. Les favoris et les deux jeux Pearly utilisent le stockage de ce navigateur, si disponible.</p>');
+$('library').onclick=e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.save){let k=b.dataset.save;if(saved.has(k))saved.delete(k);else saved.add(k);put('favorites',[...saved]);document.querySelectorAll('[data-save="'+k+'"]').forEach(t=>t.setAttribute('aria-pressed',saved.has(k)));if(filter==='saved')cards()}
+ if(b.dataset.filter){filter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(t=>t.setAttribute('aria-pressed',t===b));cards()}
+ if(b.dataset.game){focusBefore=b;openGame(b.dataset.game)}
+};
+function openGame(id){
+ current=games.find(g=>g.id===id&&!g.external);if(!current)return;
+ const g=current;$('title').textContent=g.title;
+ $('player').hidden=false;$('library').inert=true;document.body.style.overflow='hidden';
+ $('source').href=g.site||g.url||location.href.split('#')[0]+'#'+id;
+ $('source').hidden=!g.url&&window.self===window.top;
+ $('help').onclick=()=>details(g.title,'<p>'+g.help+'</p><p>'+g.by+'</p>');
+ $('back').focus({preventScroll:true});
+ if(g.url){
+ const frame=document.createElement('iframe');frame.title=g.title;frame.allowFullscreen=true;
+ frame.referrerPolicy='strict-origin-when-cross-origin';frame.className=id==='lani'?'pico':'';
+ frame.src=g.url;$('stage').append(frame);
+ }else dispose=id==='orbit'?orbit():forge();
+}
+function closeGame(){
+ dispose();dispose=()=>{};$('stage').replaceChildren();$('player').hidden=true;$('library').inert=false;document.body.style.overflow='';
+ current=null;if(location.hash)try{history.replaceState(null,'',location.href.split('#')[0])}catch{}
+ focusBefore?.focus({preventScroll:true})
+}
+$('back').onclick=closeGame;
+window.addEventListener('keydown',e=>{if(e.key==='Escape'&&current&&!$('info').open)closeGame()});
+
+// Apogée. La capsule part sur la tangente à l'orbite.
+function orbit(){
+ const canvas=document.createElement('canvas');canvas.id='orbit';canvas.tabIndex=0;canvas.setAttribute('aria-label','Apogée. Touche l’écran ou appuie sur Espace pour lancer la capsule.');
+ $('stage').append(canvas);
+ const ctx=canvas.getContext('2d'),pi=Math.PI,tau=2*pi;
+ const saved=get('orbit',{});let n=saved.n||0,miss=saved.miss||0,record=saved.record??null;
+ let a=0,flight=null,flash=0,t=0,raf,last=0,W,H,ox,oy,scale,trail=[];
+ const save=()=>put('orbit',{n,miss,record});
+ const stars=Array.from({length:135},()=>[Math.random(),Math.random(),Math.random()*1.5+.3]);
+ function size(){
+ W=canvas.clientWidth;H=canvas.clientHeight;const ratio=Math.min(2,devicePixelRatio||1);canvas.width=W*ratio;canvas.height=H*ratio;ctx.setTransform(ratio,0,0,ratio,0,0);
+ scale=Math.min(W/400,(H-108)/460);ox=W/2;oy=H/2+4
+ }
+ const ro=new ResizeObserver(size);ro.observe(canvas);size();
+ const sy=()=>150, track=[-72,75,-25,76,-88,64,12,-78,72,0,-92,83,-12], sx=()=>track[n];
+ const target=()=>track[n+1];
+ const radius=()=>Math.max(42,68-n*2.2),range=()=>Math.max(42,68-(n+1)*2.2);
+ const dir=()=>n%2?1:-1;
+ function dot(x,y,r,color){ctx.fillStyle=color;ctx.beginPath();ctx.arc(x,y,r,0,tau);ctx.fill()}
+ function planet(x,y,r,h){
+ let glow=ctx.createRadialGradient(x,y,0,x,y,r*1.57);glow.addColorStop(0,'hsla('+h+',90%,64%,.55)');glow.addColorStop(1,'hsla('+h+',80%,60%,0)');
+ dot(x,y,r*1.57,glow);ctx.lineWidth=1.5;ctx.strokeStyle='hsla('+h+',95%,85%,.84)';ctx.beginPath();ctx.arc(x,y,r,0,tau);ctx.stroke();
+ let body=ctx.createLinearGradient(x-r*.4,y-r*.6,x+r*.4,y+r*.6);
+ body.addColorStop(0,'hsl('+h+',100%,88%)');body.addColorStop(.55,'hsl('+(h+24)+',86%,63%)');body.addColorStop(1,'hsl('+(h+50)+',64%,24%)');
+ dot(x,y,r*.68,body);dot(x-r*.22,y-r*.24,r*.1,'#ffffff44');dot(x+r*.24,y+r*.24,r*.15,'#29033b30')
+ }
+ function label(str,x,y,font,c='#fff',align='center'){
+ ctx.font=font+' system-ui';ctx.fillStyle=c;ctx.textAlign=align;ctx.textBaseline='middle';ctx.fillText(str,x,y,Math.max(80,W-28))
+ }
+ function pos(){return {x:sx()+radius()*Math.cos(a),y:sy()+radius()*Math.sin(a),vx:-dir()*Math.sin(a),vy:dir()*Math.cos(a)}}
+ function launchBall(){
+ if($('info').open||document.hidden)return;
+ if(n>=12){n=0;miss=0;a=0;save();return}
+ if(!flight){flight=pos();flash=0;trail=[]}
+ }
+ const tap=e=>{e.preventDefault();canvas.focus({preventScroll:true});launchBall()};
+ const key=e=>{if(e.code==='Space'&&!e.repeat&&!$('info').open&&document.activeElement===canvas){e.preventDefault();launchBall()}};
+ canvas.onpointerdown=tap;window.addEventListener('keydown',key);
+ canvas.focus({preventScroll:true});
+ function frame(now){
+ raf=requestAnimationFrame(frame);
+ if($('info').open||document.hidden){last=0;return}
+ const dt=last?Math.min(.04,(now-last)/1000):0;last=now;t+=dt;flash-=dt;
+ const bg=ctx.createLinearGradient(0,0,W,H);bg.addColorStop(0,'#080d21');bg.addColorStop(1,'#241445');ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
+ for(let [x,y,r] of stars)dot(x*W,(y*H+4*t*r)%H,r,'#cec3ff80');
+ if(n>=12){
+ label('Voyage terminé',W/2,H/2-48,'760 34px');
+ label(miss+' échec'+(miss===1?'':'s')+'   ·   Record : '+record,W/2,H/2,'600 17px','#ffdfa1');
+ label('Touche pour rejouer',W/2,H/2+55,'600 17px');return
+ }
+ label('Orbite '+(n+1)+' / 12',21,28,'650 17px','#fff','left');label('Échecs · '+miss,W-21,28,'600 15px','#cec3fe','right');
+ ctx.save();ctx.translate(ox,oy);ctx.scale(scale,scale);
+ if(!flight)a+=dt*dir()*(1.25+n*.107);
+ const x=target(),y=-150;
+ planet(sx(),sy(),radius(),205+n*23);planet(x,y,range(),18+n*23);
+ const ball=flight||pos();
+ if(!flight){
+ const dx=x-ball.x,dy=y-ball.y,straight=dx*ball.vx+dy*ball.vy>0&&Math.abs(dx*ball.vy-dy*ball.vx)<range();
+ const length=straight?Math.hypot(dx,dy)-range()*.7:105;
+ for(let i=12;i<length;i+=11)dot(ball.x+i*ball.vx,ball.y+i*ball.vy,straight?2.4:1.7,straight?'#99ffdf':'#ffffff80');
+ }else{
+ trail.push([ball.x,ball.y]);if(trail.length>20)trail.shift();trail.forEach(([tx,ty],i)=>dot(tx,ty,5*i/trail.length,'#effeff8c'));
+ ball.x+=dt*440*ball.vx;ball.y+=dt*440*ball.vy;
+ if(Math.hypot(ball.x-x,ball.y-y)<=range()){
+ n++;a=Math.atan2(ball.y-y,ball.x-x);flight=null;flash=0;if(n===12)record=Math.min(record??miss,miss);save()
+ }else if(Math.abs(ball.x)>230||Math.abs(ball.y)>253){flight=null;flash=1.1;miss++;save()}
+ }
+ dot(ball.x,ball.y,12,'#ffffff40');dot(ball.x,ball.y,6,'#fff');ctx.restore();
+ label(flash>0?'Raté ! Essaie encore.':flight?'En vol…':'Touche quand la trajectoire devient verte',W/2,H-28,'600 16px',flash>0?'#ffb0ab':'#d5d3f6')
+ }
+ raf=requestAnimationFrame(frame);
+ return ()=>{ro.disconnect();cancelAnimationFrame(raf);window.removeEventListener('keydown',key)}
+}
+// Les Arcanes. Le tirage est rééquilibré si la main ne contient aucune attaque.
+const enemies=['La Sentinelle','Le Masque','Les Jumeaux','Le Veilleur','La Brume','Le Colosse','La Chimère','Le Roi de verre'];
+const runes=[['Lame','⚔','#ffb9a8','#833649'],['Écu','◇','#99e6ff','#235880'],['Soin','✚','#afffc4','#18634f']];
+function drawHand(){
+ const hand=Array.from({length:5},()=>({type:[0,0,0,1,1,2][Math.floor(Math.random()*6)],value:2+Math.floor(Math.random()*5)}));
+ if(!hand.some(x=>x.type===0))hand[0].type=0;
+ return hand
+}
+function effects(hand,choices){
+ const counts=[0,0,0],sum=[0,0,0];
+ for(let i of choices){const {type,value}=hand[i];counts[type]++;sum[type]+=value}
+ return sum.map((v,i)=>v*counts[i]+(i===0&&counts.every(Boolean)?5:0))
+}
+function safe(str){return String(str).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')}
+function forge(){
+ const create=()=>({room:0,hp:36,enemy:19,turn:0,hand:drawHand(),used:false,note:'Choisis trois cartes. Associe les symboles pour multiplier leur force.'});
+ let state=get('forge',null)||create(),chosen=[],best=get('forgeBest',0);
+ const host=$('stage');
+ const save=()=>{put('forge',state);put('forgeBest',best)};
+ const damage=()=>5+state.room+state.turn%3;
+ function render(){
+ const s=state;
+ const end=s.hp<=0||s.room===8;
+ let html='<div id="forge"><div class="score"><span>Salle '+Math.min(8,s.room+1)+' / 8</span><b>♥ '+safe(s.hp)+' / 36</b><span>Record · '+safe(best)+' / 8</span></div>';
+ if(end)html+='<div id="outcome"><h2>'+(s.hp<=0?'La tour résiste':'Le royaume est libre !')+'</h2><p>'+safe(s.room)+' salle'+(s.room===1?'':'s')+' franchie'+(s.room===1?'':'s')+' sur 8</p><button id="retry" class="cta">Rejouer</button></div>';
+ else html+='<div id="enemy">'+cover('forge',true).replaceAll('forgewide','boardwide')+'<h2>'+enemies[s.room]+'</h2><progress max="'+(19+6*s.room)+'" value="'+safe(s.enemy)+'"></progress><div>'+safe(s.enemy)+' PV · Riposte de '+safe(damage())+'</div></div><div id="hand">'+s.hand.map(({type,value},i)=>{
+ const [name,icon,color,tint]=runes[type];return '<button class="rune" style="--glow:'+color+';--tint:'+tint+'" data-card="'+i+'" aria-pressed="false"><span aria-hidden="true">'+icon+'</span><em>'+safe(value)+'</em>'+name+'</button>'
+ }).join('')+'</div><p id="preview" aria-live="polite"></p><div class="actions"><button id="swap" '+(s.used?'disabled':'')+'>Renouveler</button><button class="cta" id="turn" disabled>Jouer le tour</button></div><p class="muted" role="status">'+safe(s.note)+'</p>';
+ host.innerHTML=html+'</div>';save();
+ if(end){$('retry').onclick=()=>{state=create();chosen=[];render()};return}
+ function preview(){
+ const [hit,block,heal]=effects(s.hand,chosen);
+ $('preview').textContent=chosen.length?hit+' dégâts · '+block+' parade · '+heal+' soin'+(chosen.length<3?' ('+chosen.length+'/3)':''):'Choisis trois runes';
+ $('turn').disabled=chosen.length!==3;
+ document.querySelectorAll('[data-card]').forEach(b=>{const picked=chosen.includes(+b.dataset.card);b.setAttribute('aria-pressed',picked);b.disabled=!picked&&chosen.length===3})
+ }
+ $('hand').onclick=e=>{const btn=e.target.closest('[data-card]');if(!btn||btn.disabled)return;const i=+btn.dataset.card;if(chosen.includes(i))chosen=chosen.filter(j=>j!==i);else if(chosen.length<3)chosen.push(i);preview()};
+ $('swap').onclick=()=>{if(s.used)return;s.hand=drawHand();s.used=true;chosen=[];s.note='Nouvelle main. Le renouvellement revient à la prochaine salle.';render()};
+ $('turn').onclick=()=>{
+ if(chosen.length!==3)return;
+ const [hit,block,heal]=effects(s.hand,chosen);s.enemy-=hit;s.hp=Math.min(36,s.hp+heal);
+ if(s.enemy<=0){s.room++;s.enemy=19+s.room*6;s.hp=Math.min(36,s.hp+4);s.used=false;s.turn=0;best=Math.max(best,s.room);s.note='Victoire ! Tu récupères jusqu’à 4 PV.'}
+ else{const loss=Math.max(0,damage()-block);s.hp=Math.max(0,s.hp-loss);s.turn++;s.note='Tu infliges '+hit+' dégâts et perds '+loss+' PV. Les cartes identiques renforcent leur famille.'}
+ chosen=[];s.hand=drawHand();render()
+ };
+ preview()
+ }
+ render();return ()=>{}
+}
+spotlight();cards();
+if(location.hash)openGame(location.hash.slice(1));
+</script>
+</body>
+</html>
